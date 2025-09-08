@@ -5,6 +5,17 @@ const nextConfig: NextConfig = {
   experimental: {
     mdxRs: true,
   },
+  // Optimasi untuk production build
+  poweredByHeader: false,
+  reactStrictMode: true,
+  compiler: {
+    removeConsole: process.env.NODE_ENV === 'production',
+  },
+  // Image optimization
+  images: {
+    domains: ['alatlacak.com'],
+    formats: ['image/avif', 'image/webp'],
+  },
 };
 
 export default nextConfig;

@@ -11,14 +11,14 @@ import { notFound } from "next/navigation";
 import DateFormatter from "@/components/date-formatter";
 import DataTableFromJson from "@/components/mdx/DataTableFromJson";
 
-interface BlogPostPageProps {
+interface PageProps {
   params: Promise<{
     slug: string;
   }>;
-  searchParams?: {
+  searchParams: Promise<{
     page?: string;
     q?: string;
-  };
+  }>;
 }
 
 export async function generateStaticParams() {
@@ -28,7 +28,7 @@ export async function generateStaticParams() {
   }));
 }
 
-export async function generateMetadata({ params }: BlogPostPageProps) {
+export async function generateMetadata({ params }: PageProps) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
   
@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: BlogPostPageProps) {
   };
 }
 
-export default async function BlogPostPage({ params }: BlogPostPageProps) {
+export default async function BlogPostPage({ params }: PageProps) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
   

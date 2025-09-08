@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useMemo } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent } from "@/components/ui/card";
@@ -15,6 +15,18 @@ interface HLRResult {
   latitude: string;
   longitude: string;
   isValid: boolean;
+}
+
+interface ProviderInfo {
+  provider: string;
+  location: string;
+  description: string;
+  latitude: string;
+  longitude: string;
+}
+
+interface ProviderData {
+  [prefix: string]: ProviderInfo;
 }
 
 export default function HLRLookup() {
@@ -45,7 +57,7 @@ export default function HLRLookup() {
   }, [phoneNumber, error]);
 
   // Simulasi data provider Indonesia dengan lokasi yang lebih detail
-  const providerData: { [key: string]: { provider: string; location: string; description: string; latitude: string; longitude: string } } = {
+  const providerData = useMemo<ProviderData>(() => ({
     "0811": { provider: "Telkomsel", location: "Jakarta & Sekitarnya", description: "Kartu AS, Simpati, Loop", latitude: "-6.2088", longitude: "106.8456" },
     "0812": { provider: "Telkomsel", location: "Jakarta & Sekitarnya", description: "Kartu AS, Simpati, Loop", latitude: "-6.2088", longitude: "106.8456" },
     "0813": { provider: "Telkomsel", location: "Jakarta & Sekitarnya", description: "Kartu AS, Simpati, Loop", latitude: "-6.2088", longitude: "106.8456" },
@@ -71,7 +83,7 @@ export default function HLRLookup() {
     "0832": { provider: "Axis", location: "Jakarta & Sekitarnya", description: "Axis, XL", latitude: "-6.2088", longitude: "106.8456" },
     "0833": { provider: "Axis", location: "Jakarta & Sekitarnya", description: "Axis, XL", latitude: "-6.2088", longitude: "106.8456" },
     "0838": { provider: "Axis", location: "Kalimantan", description: "Axis, XL", latitude: "-0.0263", longitude: "109.3425" },
-  };
+  }), []);
 
   const normalizePhoneNumber = useCallback((input: string): string => {
     // Remove all non-digit characters except + at the beginning
@@ -140,7 +152,7 @@ export default function HLRLookup() {
     return () => clearTimeout(timeoutId);
   }, [phoneNumber, normalizePhoneNumber, validatePhoneNumber, getProviderInfo]);
 
-  const handleKeyPress = useCallback((e: React.KeyboardEvent) => {
+  const handleKeyPress = useCallback((e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter") {
       handleSearch();
     }

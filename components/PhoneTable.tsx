@@ -84,7 +84,7 @@ export default function PhoneTable({ data }: { data: PhoneRecord[] }) {
             {paginated.length === 0 && (
               <tr>
                 <td className="px-4 py-8 text-center text-muted-foreground" colSpan={4}>
-                  Tidak ada hasil untuk "{query}"
+                  Tidak ada hasil untuk &quot;{query}&quot;
                 </td>
               </tr>
             )}

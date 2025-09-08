@@ -27,7 +27,7 @@ export default function DateFormatter({ dateString, className = "" }: DateFormat
         });
       };
       setFormattedDate(formatDate(dateString));
-    } catch (error) {
+    } catch {
       // Fallback to ISO date if formatting fails
       setFormattedDate(new Date(dateString).toISOString().split('T')[0]);
     }

@@ -3,6 +3,7 @@
 import { motion } from "motion/react";
 import {
   ComponentPropsWithoutRef,
+  useCallback,
   useEffect,
   useId,
   useRef,
@@ -39,15 +40,13 @@ export function AnimatedGridPattern({
   const containerRef = useRef(null);
   const [dimensions, setDimensions] = useState({ width: 0, height: 0 });
   const [squares, setSquares] = useState(() => {
-    // Initialize with safe dimensions to prevent NaN
-    const safeDimensions = { width: 100, height: 100 };
     return Array.from({ length: numSquares }, (_, i) => ({
       id: i,
       pos: [Math.floor(i * 10), Math.floor(i * 10)], // Simple initial positions
     }));
   });
 
-  function getPos(seed: number) {
+  const getPos = useCallback((seed: number) => {
     // Use a simple pseudo-random function with seed for consistent results
     // Ensure dimensions are valid to prevent NaN
     const safeWidth = dimensions.width || 100;
@@ -58,15 +57,15 @@ export function AnimatedGridPattern({
     const x = Math.floor((seed * 9301 + 49297) % 233280 / 233280 * safeWidth / safeSquareWidth);
     const y = Math.floor((seed * 9301 + 49297) % 233280 / 233280 * safeHeight / safeSquareHeight);
     return [x, y];
-  }
+  }, [dimensions, width, height]);
 
   // Adjust the generateSquares function to return objects with an id, x, and y
-  function generateSquares(count: number) {
+  const generateSquares = useCallback((count: number) => {
     return Array.from({ length: count }, (_, i) => ({
       id: i,
       pos: getPos(i),
     }));
-  }
+  }, [getPos]);
 
   // Function to update a single square's position
   const updateSquarePosition = (id: number) => {
@@ -87,10 +86,11 @@ export function AnimatedGridPattern({
     if (dimensions.width > 0 && dimensions.height > 0) {
       setSquares(generateSquares(numSquares));
     }
-  }, [dimensions, numSquares]);
+  }, [dimensions, numSquares, generateSquares]);
 
   // Resize observer to update container dimensions
   useEffect(() => {
+    const element = containerRef.current;
     const resizeObserver = new ResizeObserver((entries) => {
       for (const entry of entries) {
         setDimensions({
@@ -100,16 +100,16 @@ export function AnimatedGridPattern({
       }
     });
 
-    if (containerRef.current) {
-      resizeObserver.observe(containerRef.current);
+    if (element) {
+      resizeObserver.observe(element);
     }
 
     return () => {
-      if (containerRef.current) {
-        resizeObserver.unobserve(containerRef.current);
+      if (element) {
+        resizeObserver.unobserve(element);
       }
     };
-  }, [containerRef]);
+  }, []);
 
   return (
     <svg

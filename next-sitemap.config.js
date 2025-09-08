@@ -1,32 +1,16 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: process.env.SITE_URL || 'https://shadcn-landing-page.vercel.app',
+  siteUrl: process.env.SITE_URL || "https://alatlacak.com",
   generateRobotsTxt: true,
-  generateIndexSitemap: false,
-  exclude: ['/admin/*'],
-  additionalPaths: async (config) => {
-    const result = [];
-    
-    // Add blog posts to sitemap
-    const { getAllPosts } = await import('./lib/posts');
-    const posts = getAllPosts();
-    
-    posts.forEach((post) => {
-      result.push({
-        loc: `/blog/${post.slug}`,
-        lastmod: post.date,
-        changefreq: 'weekly',
-        priority: 0.7,
-      });
-    });
-    
-    return result;
-  },
+  changefreq: "daily",
+  priority: 0.7,
+  exclude: ["/404", "/500", "/admin/*"],
   robotsTxtOptions: {
     policies: [
       {
-        userAgent: '*',
-        allow: '/',
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/404", "/500", "/admin/*"],
       },
     ],
   },

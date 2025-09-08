@@ -5,7 +5,9 @@ import Link from "next/link";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 
-type GenericRecord = Record<string, unknown>;
+type GenericRecord = {
+  [key: string]: unknown;
+};
 
 export interface DataTableProps<T extends GenericRecord> {
   data: T[];

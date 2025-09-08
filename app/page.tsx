@@ -5,7 +5,6 @@ import Footer from "@/components/footer";
 import Hero from "@/components/hero";
 import HLRLookup from "@/components/hlr-lookup";
 import { Navbar } from "@/components/navbar";
-import Pricing from "@/components/pricing";
 import Testimonials from "@/components/testimonials";
 import Section from "@/components/section";
 import CardPost from "@/components/card-post";
