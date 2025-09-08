@@ -131,11 +131,34 @@ export default function DataTable<T extends GenericRecord>({
           Halaman {safePage} dari {computedTotalPages}
         </div>
         <div className="flex gap-2">
-          <Button asChild variant="outline" disabled={safePage === 1}>
-            <Link aria-disabled={safePage === 1} href={prevHref} prefetch={false}>Sebelumnya</Link>
+          <Button 
+            asChild 
+            variant="outline" 
+            disabled={safePage === 1}
+            className="hover:bg-muted"
+          >
+            <Link 
+              aria-disabled={safePage === 1} 
+              href={prevHref} 
+              prefetch={false}
+              className="text-foreground"
+            >
+              Sebelumnya
+            </Link>
           </Button>
-          <Button asChild disabled={safePage === computedTotalPages}>
-            <Link aria-disabled={safePage === computedTotalPages} href={nextHref} prefetch={false}>Berikutnya</Link>
+          <Button 
+            asChild 
+            variant="default" 
+            disabled={safePage === computedTotalPages}
+            className="bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-700 dark:hover:bg-blue-800"
+          >
+            <Link 
+              aria-disabled={safePage === computedTotalPages} 
+              href={nextHref} 
+              prefetch={false}
+            >
+              Berikutnya
+            </Link>
           </Button>
         </div>
       </div>

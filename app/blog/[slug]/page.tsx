@@ -9,7 +9,6 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { notFound } from "next/navigation";
 import DateFormatter from "@/components/date-formatter";
-import DataTableFromJson from "@/components/mdx/DataTableFromJson";
 
 interface PageProps {
   params: Promise<{
@@ -124,12 +123,6 @@ export default async function BlogPostPage({ params }: PageProps) {
               <div className="prose prose-lg max-w-none dark:prose-invert" itemProp="articleBody">
                 <MDXContent source={mdxSource} />
               </div>
-
-              {(slug === "samsung" || slug === "tiktok") && (
-                <section className="mt-8">
-                  <DataTableFromJson src={slug as "samsung" | "tiktok"} />
-                </section>
-              )}
             </article>
 
             {relatedPosts.length > 0 && (
