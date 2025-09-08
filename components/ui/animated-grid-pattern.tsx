@@ -38,20 +38,33 @@ export function AnimatedGridPattern({
   const id = useId();
   const containerRef = useRef(null);
   const [dimensions, setDimensions] = useState({ width: 0, height: 0 });
-  const [squares, setSquares] = useState(() => generateSquares(numSquares));
+  const [squares, setSquares] = useState(() => {
+    // Initialize with safe dimensions to prevent NaN
+    const safeDimensions = { width: 100, height: 100 };
+    return Array.from({ length: numSquares }, (_, i) => ({
+      id: i,
+      pos: [Math.floor(i * 10), Math.floor(i * 10)], // Simple initial positions
+    }));
+  });
 
-  function getPos() {
-    return [
-      Math.floor((Math.random() * dimensions.width) / width),
-      Math.floor((Math.random() * dimensions.height) / height),
-    ];
+  function getPos(seed: number) {
+    // Use a simple pseudo-random function with seed for consistent results
+    // Ensure dimensions are valid to prevent NaN
+    const safeWidth = dimensions.width || 100;
+    const safeHeight = dimensions.height || 100;
+    const safeSquareWidth = width || 10;
+    const safeSquareHeight = height || 10;
+    
+    const x = Math.floor((seed * 9301 + 49297) % 233280 / 233280 * safeWidth / safeSquareWidth);
+    const y = Math.floor((seed * 9301 + 49297) % 233280 / 233280 * safeHeight / safeSquareHeight);
+    return [x, y];
   }
 
   // Adjust the generateSquares function to return objects with an id, x, and y
   function generateSquares(count: number) {
     return Array.from({ length: count }, (_, i) => ({
       id: i,
-      pos: getPos(),
+      pos: getPos(i),
     }));
   }
 
@@ -62,7 +75,7 @@ export function AnimatedGridPattern({
         sq.id === id
           ? {
               ...sq,
-              pos: getPos(),
+              pos: getPos(id + Date.now()), // Use id + timestamp for unique seed
             }
           : sq
       )
@@ -71,7 +84,7 @@ export function AnimatedGridPattern({
 
   // Update squares to animate in
   useEffect(() => {
-    if (dimensions.width && dimensions.height) {
+    if (dimensions.width > 0 && dimensions.height > 0) {
       setSquares(generateSquares(numSquares));
     }
   }, [dimensions, numSquares]);
@@ -111,41 +124,49 @@ export function AnimatedGridPattern({
       <defs>
         <pattern
           id={id}
-          width={width}
-          height={height}
+          width={Number.isFinite(width) ? width : 40}
+          height={Number.isFinite(height) ? height : 40}
           patternUnits="userSpaceOnUse"
-          x={x}
-          y={y}
+          x={Number.isFinite(x) ? x : -1}
+          y={Number.isFinite(y) ? y : -1}
         >
           <path
-            d={`M.5 ${height}V.5H${width}`}
+            d={`M.5 ${Number.isFinite(height) ? height : 40}V.5H${Number.isFinite(width) ? width : 40}`}
             fill="none"
             strokeDasharray={strokeDasharray}
           />
         </pattern>
       </defs>
       <rect width="100%" height="100%" fill={`url(#${id})`} />
-      <svg x={x} y={y} className="overflow-visible">
-        {squares.map(({ pos: [x, y], id }, index) => (
-          <motion.rect
-            initial={{ opacity: 0 }}
-            animate={{ opacity: maxOpacity }}
-            transition={{
-              duration,
-              repeat: 1,
-              delay: index * 0.1,
-              repeatType: "reverse",
-            }}
-            onAnimationComplete={() => updateSquarePosition(id)}
-            key={`${x}-${y}-${index}`}
-            width={width - 1}
-            height={height - 1}
-            x={x * width + 1}
-            y={y * height + 1}
-            fill="currentColor"
-            strokeWidth="0"
-          />
-        ))}
+      <svg x={Number.isFinite(x) ? x : -1} y={Number.isFinite(y) ? y : -1} className="overflow-visible">
+        {squares.map(({ pos: [squareX, squareY], id }, index) => {
+          // Ensure values are valid numbers to prevent NaN
+          const safeX = Number.isFinite(squareX) ? squareX : 0;
+          const safeY = Number.isFinite(squareY) ? squareY : 0;
+          const safeWidth = Number.isFinite(width) ? width : 10;
+          const safeHeight = Number.isFinite(height) ? height : 10;
+          
+          return (
+            <motion.rect
+              initial={{ opacity: 0 }}
+              animate={{ opacity: maxOpacity }}
+              transition={{
+                duration,
+                repeat: 1,
+                delay: index * 0.1,
+                repeatType: "reverse",
+              }}
+              onAnimationComplete={() => updateSquarePosition(id)}
+              key={`${safeX}-${safeY}-${index}`}
+              width={Math.max(1, safeWidth - 1)}
+              height={Math.max(1, safeHeight - 1)}
+              x={safeX * safeWidth + 1}
+              y={safeY * safeHeight + 1}
+              fill="currentColor"
+              strokeWidth="0"
+            />
+          );
+        })}
       </svg>
     </svg>
   );

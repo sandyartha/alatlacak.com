@@ -1,66 +1,165 @@
-# PureLanding - Beautiful Shadcn UI Landing Page
+# PureLanding - Next.js 15 + Tailwind CSS 4 Blog & Landing Page
 
-A modern, responsive landing page template built with Next.js, Tailwind CSS, and Shadcn UI, and Shadcn UI Blocks.
+Sebuah website landing page dan blog yang dibangun dengan Next.js 15, Tailwind CSS 4, dan Shadcn UI. Project ini menggunakan App Router dan mendukung MDX untuk konten blog.
 
-## Demo
+## 🚀 Fitur
 
-[Live Demo](https://pure-landing-shadcnui-template.vercel.app/)
+### Halaman Statis
+- **Landing Page** (`/`) - Hero section dengan daftar artikel terbaru
+- **About** (`/about`) - Deskripsi singkat tentang perusahaan
+- **Contact** (`/contact`) - Form kontak sederhana
 
-## Preview
+### Blog System
+- **Blog Listing** (`/blog`) - Daftar semua artikel dengan filter dan pencarian
+- **Blog Detail** (`/blog/[slug]`) - Halaman detail artikel dengan MDX rendering
+- **Konten MDX** - Menggunakan frontmatter untuk metadata (title, date, author, tags)
 
-![Preview](./public/preview.png)
+### SEO & Struktur Data
+- **Meta Tags** - Menggunakan next-seo untuk optimasi SEO
+- **Sitemap** - Otomatis generated dengan next-sitemap
+- **RSS Feed** - Feed RSS sederhana di `/rss.xml`
+- **Open Graph** - Meta tags untuk social media sharing
 
-## Features
+## 🛠️ Tech Stack
 
-- 🎨 Modern and clean design
-- 📱 Fully responsive layout
-- 🎯 Built with Next.js 15
-- 💅 Styled with Tailwind CSS `3.4` & `4.0`
-- 🧩 Built with [Shadcn UI](https://ui.shadcn.com) and [Shadcn UI Blocks](https://shadcnui-blocks.com)
-- 🌙 Dark mode support
+- **Next.js 15** - React framework dengan App Router
+- **Tailwind CSS 4** - Utility-first CSS framework
+- **Shadcn UI** - Komponen UI yang dapat dikustomisasi
+- **MDX** - Markdown dengan JSX untuk konten blog
+- **TypeScript** - Type safety
+- **next-seo** - SEO optimization
+- **next-sitemap** - Sitemap generation
+- **gray-matter** - Frontmatter parsing
 
-## Getting Started
+## 📁 Struktur Project
 
-1. Clone the repository:
-
-```bash
-git clone https://github.com/akash3444/pure-landing-shadcnui-template.git
-cd pure-landing-shadcnui-template
+```
+├── app/
+│   ├── page.tsx                 # Landing page
+│   ├── about/page.tsx           # Halaman about
+│   ├── contact/page.tsx         # Halaman contact
+│   ├── blog/
+│   │   ├── page.tsx            # Blog listing
+│   │   └── [slug]/page.tsx     # Blog detail
+│   ├── rss.xml/route.ts        # RSS feed
+│   └── layout.tsx              # Root layout
+├── components/
+│   ├── section.tsx             # Komponen Section wrapper
+│   ├── card-post.tsx           # Card untuk artikel blog
+│   ├── seo.tsx                 # Komponen SEO
+│   ├── ui/                     # Shadcn UI components
+│   └── ...                     # Komponen UI lainnya
+├── content/
+│   └── blog/                   # File MDX artikel
+├── lib/
+│   ├── posts.ts               # Logic untuk handling blog posts
+│   ├── mdx.ts                 # MDX configuration
+│   └── utils.ts               # Utility functions
+└── next-sitemap.config.js     # Konfigurasi sitemap
 ```
 
-2. To use Tailwind CSS v4.0:
+## 🚀 Getting Started
 
-- Ensure you’re using Node.js 20 or higher.
-- Switch to the tailwind-v4 branch:
+### Prerequisites
+- Node.js 18+ 
+- npm atau yarn
 
+### Installation
+
+1. Clone repository
 ```bash
-git checkout tailwind-v4
+git clone <repository-url>
+cd alatlacak
 ```
 
-3. Install dependencies:
-
+2. Install dependencies
 ```bash
 npm install
 ```
 
-4. Start the development server:
-
+3. Run development server
 ```bash
 npm run dev
 ```
 
-5. Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) di browser
 
-## Customization
+### Build untuk Production
 
-1. Replace the placeholder images with your own content.
-2. Modify the text and styles in the components to match your brand and messaging.
-3. Add your own features and sections as needed.
+```bash
+npm run build
+npm start
+```
 
-## Why this template?
+## 📝 Menambah Artikel Blog
 
-This project is a base template for a landing page. It is built with Next.js, Tailwind CSS, Shadcn UI, and Shadcn UI Blocks. It is a great starting point for a landing page. You can customized the content and media files as per your needs. It is not intended to be a complete solution for a landing page. It is intended to be a starting point for a landing page.
+1. Buat file baru di `content/blog/` dengan ekstensi `.mdx`
+2. Tambahkan frontmatter di awal file:
 
-## Contributing
+```mdx
+---
+title: "Judul Artikel"
+date: "2024-01-15"
+author: "Nama Penulis"
+tags: ["tag1", "tag2"]
+excerpt: "Deskripsi singkat artikel"
+---
 
-If you have any suggestions or improvements, please create an issue or submit a pull request.
+# Konten Artikel
+
+Isi artikel dalam format Markdown...
+```
+
+3. File akan otomatis muncul di halaman blog
+
+## 🎨 Kustomisasi
+
+### Komponen UI
+Project menggunakan Shadcn UI yang dapat dikustomisasi melalui:
+- `components/ui/` - Komponen dasar
+- `app/globals.css` - Styling global dan CSS variables
+
+### Styling
+- Menggunakan Tailwind CSS 4 dengan custom CSS variables
+- Dark mode support dengan next-themes
+- Responsive design dengan mobile-first approach
+
+### SEO
+- Edit `components/seo.tsx` untuk kustomisasi meta tags
+- Update `next-sitemap.config.js` untuk konfigurasi sitemap
+- RSS feed dapat dikustomisasi di `app/rss.xml/route.ts`
+
+## 📱 Responsive Design
+
+Website fully responsive dengan breakpoints:
+- Mobile: < 768px
+- Tablet: 768px - 1024px  
+- Desktop: > 1024px
+
+## 🌙 Dark Mode
+
+Mendukung dark mode dengan toggle di navbar menggunakan next-themes.
+
+## 🔍 SEO Features
+
+- Meta tags otomatis untuk setiap halaman
+- Open Graph tags untuk social media
+- Structured data untuk blog posts
+- Sitemap XML otomatis generated
+- RSS feed untuk blog updates
+
+## 📄 License
+
+MIT License - lihat file LICENSE untuk detail.
+
+## 🤝 Contributing
+
+1. Fork project
+2. Create feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to branch (`git push origin feature/AmazingFeature`)
+5. Open Pull Request
+
+## 📞 Support
+
+Jika ada pertanyaan atau masalah, silakan buat issue di repository atau hubungi tim development.

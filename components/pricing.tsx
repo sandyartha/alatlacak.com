@@ -14,56 +14,56 @@ import { CircleCheck, CircleHelp } from "lucide-react";
 import { useState } from "react";
 
 const tooltipContent = {
-  styles: "Choose from a variety of styles to suit your preferences.",
-  filters: "Choose from a variety of filters to enhance your portraits.",
-  credits: "Use these credits to retouch your portraits.",
+  styles: "Termasuk jumlah kueri HLR per paket.",
+  filters: "Batas kecepatan dan prioritas antrian proses.",
+  credits: "Kredit tambahan untuk kueri massal.",
 };
 
 const YEARLY_DISCOUNT = 20;
 const plans = [
   {
     name: "Starter",
-    price: 20,
+    price: 0,
     description:
-      "Get 20 AI-generated portraits with 2 unique styles and filters.",
+      "Cek dasar untuk kebutuhan pribadi. Termasuk 50 kueri/bulan.",
     features: [
-      { title: "5 hours turnaround time" },
-      { title: "20 AI portraits" },
-      { title: "Choice of 2 styles", tooltip: tooltipContent.styles },
-      { title: "Choice of 2 filters", tooltip: tooltipContent.filters },
-      { title: "2 retouch credits", tooltip: tooltipContent.credits },
+      { title: "50 kueri HLR/bulan" },
+      { title: "Deteksi provider otomatis" },
+      { title: "Dukungan format nomor umum", tooltip: tooltipContent.styles },
+      { title: "Kebijakan rate-limit standar", tooltip: tooltipContent.filters },
+      { title: "Dasbor ringkas" },
     ],
-    buttonText: "Get 20 portraits in 5 hours",
+    buttonText: "Mulai Gratis",
   },
   {
-    name: "Advanced",
-    price: 40,
+    name: "Bisnis",
+    price: 19,
     isRecommended: true,
     description:
-      "Get 50 AI-generated portraits with 5 unique styles and filters.",
+      "Untuk tim dan UKM. 5.000 kueri/bulan + prioritas dukungan.",
     features: [
-      { title: "3 hours turnaround time" },
-      { title: "50 AI portraits" },
-      { title: "Choice of 5 styles", tooltip: tooltipContent.styles },
-      { title: "Choice of 5 filters", tooltip: tooltipContent.filters },
-      { title: "5 retouch credits", tooltip: tooltipContent.credits },
+      { title: "5.000 kueri HLR/bulan" },
+      { title: "API akses untuk integrasi" },
+      { title: "Analitik & ringkasan laporan" },
+      { title: "Prioritas antrian proses", tooltip: tooltipContent.filters },
+      { title: "Kredit kueri tambahan", tooltip: tooltipContent.credits },
     ],
-    buttonText: "Get 50 portraits in 3 hours",
+    buttonText: "Coba Paket Bisnis",
     isPopular: true,
   },
   {
-    name: "Premium",
-    price: 80,
+    name: "Enterprise",
+    price: 99,
     description:
-      "Get 100 AI-generated portraits with 10 unique styles and filters.",
+      "Volume tinggi dan SLA. Kuota fleksibel & dukungan khusus.",
     features: [
-      { title: "1-hour turnaround time" },
-      { title: "100 AI portraits" },
-      { title: "Choice of 10 styles", tooltip: tooltipContent.styles },
-      { title: "Choice of 10 filters", tooltip: tooltipContent.filters },
-      { title: "10 retouch credits", tooltip: tooltipContent.credits },
+      { title: "Kuota kustom sesuai kebutuhan" },
+      { title: "SLA & dukungan prioritas" },
+      { title: "Fitur keamanan tingkat lanjut" },
+      { title: "Integrasi khusus & onboarding" },
+      { title: "Akses laporan mendalam" },
     ],
-    buttonText: "Get 100 portraits in 1 hour",
+    buttonText: "Hubungi Penjualan",
   },
 ];
 
@@ -76,7 +76,7 @@ const Pricing = () => {
       className="flex flex-col items-center justify-center py-12 xs:py-20 px-6"
     >
       <h1 className="text-3xl xs:text-4xl md:text-5xl font-bold text-center tracking-tight">
-        Pricing
+        Paket Harga
       </h1>
       <Tabs
         value={selectedBillingPeriod}
@@ -85,10 +85,10 @@ const Pricing = () => {
       >
         <TabsList className="h-11 px-1.5 rounded-full bg-primary/5">
           <TabsTrigger value="monthly" className="py-1.5 rounded-full">
-            Monthly
+            Bulanan
           </TabsTrigger>
           <TabsTrigger value="yearly" className="py-1.5 rounded-full">
-            Yearly (Save {YEARLY_DISCOUNT}%)
+            Tahunan (Hemat {YEARLY_DISCOUNT}%)
           </TabsTrigger>
         </TabsList>
       </Tabs>
@@ -102,17 +102,17 @@ const Pricing = () => {
           >
             {plan.isPopular && (
               <Badge className="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2">
-                Most Popular
+                Paling Populer
               </Badge>
             )}
             <h3 className="text-lg font-medium">{plan.name}</h3>
             <p className="mt-2 text-4xl font-bold">
-              $
+              Rp
               {selectedBillingPeriod === "monthly"
                 ? plan.price
                 : plan.price * ((100 - YEARLY_DISCOUNT) / 100)}
               <span className="ml-1.5 text-sm text-muted-foreground font-normal">
-                /month
+                /bulan
               </span>
             </p>
             <p className="mt-4 font-medium text-muted-foreground">

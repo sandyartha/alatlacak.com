@@ -9,49 +9,48 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "PureLanding - Beautiful Shadcn UI Landing Page",
+  metadataBase: new URL('https://alatlacak.com'),
+  title: "Lacak Lokasi Nomor HP Lewat HLR - AlatLacak.com",
   description:
-    "A beautiful landing page built with Shadcn UI, Next.js 15, Tailwind CSS, and Shadcn UI Blocks.",
+    "Layanan cek nomor HLR untuk menampilkan perkiraan lokasi registrasi kartu SIM dan asal operator. Bukan lokasi GPS real-time.",
   keywords: [
-    "PureLanding",
-    "PureLanding Landing Page",
-    "PureLanding Landing Page Template",
-    "PureLanding Page",
-    "Shadcn UI Landing Page",
-    "Shadcn UI Blocks",
-    "Shadcn UI",
-    "Landing Page",
-    "Tailwind CSS Landing Page",
-    "Beautiful Shadcn UI Landing Page",
-    "Next.js 15 Landing Page",
-    "Simple Landing Page",
-    "Landing Page Template",
-    "Landing Page Design",
+    "cek nomor HLR",
+    "cek lokasi nomor",
+    "asal operator",
+    "lokasi kartu SIM",
+    "cek HLR Indonesia",
+    "alat lacak lokasi nomor",
+    "alat lacak lokasi SIM",
+    "alat lacak lokasi operator",
+    "alat lacak lokasi kartu SIM",
+    "alat lacak lokasi HLR",
+    "alat lacak lokasi nomor HLR",
+    "alat lacak lokasi nomor SIM",
   ],
   openGraph: {
     type: "website",
-    siteName: "PureLanding",
-    locale: "en_US",
-    url: "https://shadcn-landing-page.vercel.app",
-    title: "PureLanding - Beautiful Shadcn UI Landing Page",
+    siteName: "AlatLacak",
+    locale: "id_ID",
+    url: "https://alatlacak.com",
+    title: "AlatLacak.com - Cek Lokasi Nomor Berdasarkan HLR",
     description:
-      "A beautiful landing page built with Shadcn UI, Next.js 15, Tailwind CSS, and Shadcn UI Blocks.",
+      "Cek lokasi nomor HLR dan asal operator. Perkiraan lokasi registrasi SIM, bukan GPS real-time.",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "PureLanding Preview",
+        alt: "AlatLacak - Cek Nomor HLR",
       },
     ],
   },
   authors: [
     {
-      name: "Akash Moradiya",
-      url: "https://shadcnui-blocks.com",
+      name: "AlatLacak",
+      url: "https://alatlacak.com",
     },
   ],
-  creator: "Akash Moradiya",
+  creator: "AlatLacak",
   icons: [
     {
       rel: "icon",
@@ -99,7 +98,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="id" suppressHydrationWarning>
       <body className={`${geistSans.className} antialiased`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <TooltipProvider>{children}</TooltipProvider>

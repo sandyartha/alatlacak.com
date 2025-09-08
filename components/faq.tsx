@@ -9,40 +9,40 @@ import {
 
 const faq = [
   {
-    icon: Undo2,
-    question: "What is your return policy?",
-    answer:
-      "You can return unused items in their original packaging within 30 days for a refund or exchange. Contact support for assistance.",
-  },
-  {
     icon: Route,
-    question: "How do I track my order?",
+    question: "Apa itu cek lokasi nomor berdasarkan HLR?",
     answer:
-      "Track your order using the link provided in your confirmation email, or log into your account to view tracking details.",
-  },
-  {
-    icon: Truck,
-    question: "Do you ship internationally?",
-    answer:
-      "Yes, we ship worldwide. Shipping fees and delivery times vary by location, and customs duties may apply for some countries.",
-  },
-  {
-    icon: BadgeDollarSign,
-    question: "What payment methods do you accept?",
-    answer:
-      "We accept Visa, MasterCard, American Express, PayPal, Apple Pay, and Google Pay, ensuring secure payment options for all customers.",
+      "HLR (Home Location Register) adalah basis data operator yang menyimpan informasi registrasi nomor. Layanan ini menampilkan perkiraan lokasi wilayah registrasi SIM, bukan lokasi GPS real-time.",
   },
   {
     icon: ShieldCheck,
-    question: "What if I receive a damaged item?",
+    question: "Apakah hasilnya akurat?",
     answer:
-      "Please contact our support team within 48 hours of delivery with photos of the damaged item. We’ll arrange a replacement or refund.",
+      "Hasil menampilkan wilayah perkiraan berdasarkan data HLR operator. Akurasi bergantung pada data operator dan tidak mewakili lokasi pengguna saat ini.",
   },
   {
     icon: UserRoundCheck,
-    question: "How can I contact customer support?",
+    question: "Untuk apa layanan ini digunakan?",
     answer:
-      "Reach out via email at support@example.com or call us at 1-800-123-4567 for assistance with any inquiries.",
+      "Validasi data pelanggan, mengetahui asal operator, mendukung kebutuhan bisnis (fraud check ringan), dan verifikasi nomor sebelum dihubungi.",
+  },
+  {
+    icon: BadgeDollarSign,
+    question: "Apakah layanan ini berbayar?",
+    answer:
+      "Saat ini layanan dapat digunakan gratis untuk kebutuhan dasar. Untuk penggunaan bisnis atauskalabilitas tinggi, hubungi kami.",
+  },
+  {
+    icon: Truck,
+    question: "Apakah bisa melacak lokasi real-time pengguna?",
+    answer:
+      "Tidak. Layanan ini tidak melacak GPS atau lokasi real-time. Hanya menampilkan informasi HLR dari operator.",
+  },
+  {
+    icon: Undo2,
+    question: "Nomor saya tidak ditemukan, apa yang harus dilakukan?",
+    answer:
+      "Pastikan format nomor benar (08xxxxxxxxx, 62xxxxxxxxx, atau +62xxxxxxxxx). Jika masih gagal, kemungkinan prefix belum didukung.",
   },
 ];
 
@@ -54,10 +54,10 @@ const FAQ = () => {
     >
       <div className="max-w-(--breakpoint-lg)">
         <h2 className="text-3xl xs:text-4xl md:text-5xl leading-[1.15]! font-bold tracking-tight text-center">
-          Frequently Asked Questions
+          Pertanyaan yang Sering Diajukan
         </h2>
         <p className="mt-3 xs:text-lg text-center text-muted-foreground">
-          Quick answers to common questions about our products and services.
+          Jawaban singkat seputar layanan cek nomor HLR dan lokasi kartu SIM.
         </p>
 
         <div className="mt-12 grid md:grid-cols-2 bg-background rounded-xl overflow-hidden outline outline-[1px] outline-border outline-offset-[-1px]">

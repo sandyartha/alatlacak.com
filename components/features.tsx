@@ -11,39 +11,39 @@ import React from "react";
 const features = [
   {
     icon: Settings2,
-    title: "Customizable Layouts",
+    title: "Pencarian Cepat & Akurat",
     description:
-      "Design your space with drag-and-drop simplicity—create grids, lists, or galleries in seconds.",
+      "Masukkan nomor, sistem menormalkan format otomatis dan menampilkan hasil dalam hitungan detik.",
   },
   {
     icon: Blocks,
-    title: "Interactive Widgets",
+    title: "Sumber Data HLR",
     description:
-      "Embed polls, quizzes, or forms to keep your audience engaged.",
+      "Informasi berdasarkan HLR operator untuk perkiraan lokasi registrasi kartu SIM.",
   },
   {
     icon: Bot,
-    title: "AI-Powered Tools",
+    title: "Deteksi Provider Otomatis",
     description:
-      "Generate summaries, auto-format content, or translate into multiple languages seamlessly.",
+      "Kenali asal operator (Telkomsel, XL, Indosat, Axis) dari prefix nomor.",
   },
   {
     icon: Film,
-    title: "Media Integrations",
+    title: "Format Nomor Fleksibel",
     description:
-      "Connect with Spotify, Instagram, or your own media library for dynamic visuals and sound.",
+      "Dukungan 08xxxx, 62xxxx, hingga +62xxxx—termasuk format WhatsApp dengan tanda hubung.",
   },
   {
     icon: ChartPie,
-    title: "Advanced Analytics",
+    title: "Kegunaan untuk Bisnis",
     description:
-      "Track engagement, clicks, and user activity with intuitive charts and reports.",
+      "Validasi data pelanggan, analisis asal operator, dan verifikasi nomor secara cepat.",
   },
   {
     icon: MessageCircle,
-    title: "Seamless Collaboration",
+    title: "Penjelasan Transparan",
     description:
-      "Comment, tag, and assign tasks directly within your documents.",
+      "Hasil menampilkan perkiraan lokasi HLR, bukan lokasi GPS real-time.",
   },
 ];
 
@@ -51,7 +51,7 @@ const Features = () => {
   return (
     <div id="features" className="w-full py-12 xs:py-20 px-6">
       <h2 className="text-3xl xs:text-4xl sm:text-5xl font-bold tracking-tight text-center">
-        Unleash Your Creativity
+        Keunggulan Layanan Kami
       </h2>
       <div className="w-full max-w-(--breakpoint-lg) mx-auto mt-10 sm:mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {features.map((feature) => (

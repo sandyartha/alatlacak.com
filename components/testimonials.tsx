@@ -7,56 +7,56 @@ import React, { ComponentProps } from "react";
 const testimonials = [
   {
     id: 1,
-    name: "John Doe",
-    designation: "Software Engineer",
-    company: "TechCorp",
+    name: "Andi Pratama",
+    designation: "Owner",
+    company: "CV Maju Jaya",
     testimonial:
-      "This product has completely transformed the way we work. The efficiency and ease of use are unmatched!",
+      "Cek nomor HLR membantu tim kami memvalidasi data pelanggan dengan cepat. Praktis dan informatif.",
     avatar: "https://randomuser.me/api/portraits/men/1.jpg",
   },
   {
     id: 2,
-    name: "Sophia Lee",
+    name: "Siti Lestari",
     designation: "Data Analyst",
-    company: "InsightTech",
+    company: "InsightPlus",
     testimonial:
-      "This tool has saved me hours of work! The analytics and reporting features are incredibly powerful.",
+      "Kami gunakan untuk segmentasi berdasarkan asal operator. Sangat membantu untuk kebutuhan analitik ringan.",
     avatar: "https://randomuser.me/api/portraits/women/6.jpg",
   },
   {
     id: 3,
-    name: "Michael Johnson",
-    designation: "UX Designer",
-    company: "DesignPro",
+    name: "Budi Santoso",
+    designation: "IT Support",
+    company: "Nusantara Retail",
     testimonial:
-      "An amazing tool that simplifies complex tasks. Highly recommended for professionals in the industry.",
+      "Hasilnya jelas: provider, wilayah HLR, dan catatan penting. Cukup untuk verifikasi awal.",
     avatar: "https://randomuser.me/api/portraits/men/3.jpg",
   },
   {
     id: 4,
-    name: "Emily Davis",
+    name: "Dewi Anggraini",
     designation: "Marketing Specialist",
-    company: "BrandBoost",
+    company: "BrandGrow",
     testimonial:
-      "I've seen a significant improvement in our team's productivity since we started using this service.",
+      "Konten jelas dan tidak berlebihan. Penting: ini bukan pelacakan GPS, jadi aman untuk privasi.",
     avatar: "https://randomuser.me/api/portraits/women/4.jpg",
   },
   {
     id: 5,
-    name: "Daniel Martinez",
-    designation: "Full-Stack Developer",
-    company: "CodeCrafters",
+    name: "Rizky Mahendra",
+    designation: "Developer",
+    company: "DevHouse",
     testimonial:
-      "The best investment we've made! The support team is also super responsive and helpful.",
+      "Integrasi ke sistem internal mudah. Format nomor otomatis dinormalisasi, ini fitur favorit kami.",
     avatar: "https://randomuser.me/api/portraits/men/5.jpg",
   },
   {
     id: 6,
-    name: "Jane Smith",
+    name: "Lina Putri",
     designation: "Product Manager",
-    company: "InnovateX",
+    company: "AppsHub",
     testimonial:
-      "The user experience is top-notch! The interface is clean, intuitive, and easy to navigate.",
+      "UI sederhana dan informatif. Tim kami menggunakannya untuk validasi sebelum kampanye SMS.",
     avatar: "https://randomuser.me/api/portraits/women/2.jpg",
   },
 ];
@@ -65,7 +65,7 @@ const Testimonials = () => (
   <div id="testimonials" className="flex justify-center items-center py-20">
     <div className="h-full w-full">
       <h2 className="mb-12 text-4xl md:text-5xl font-bold text-center tracking-tight px-6">
-        Testimonials
+        Testimoni Pengguna
       </h2>
       <div className="relative">
         <div className="z-10 absolute left-0 inset-y-0 w-[15%] bg-linear-to-r from-background to-transparent" />

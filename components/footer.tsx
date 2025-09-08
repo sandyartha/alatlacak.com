@@ -8,27 +8,28 @@ import {
   TwitterIcon,
 } from "lucide-react";
 import Link from "next/link";
+import CurrentYear from "@/components/current-year";
 
 const footerLinks = [
   {
-    title: "Features",
-    href: "#features",
+    title: "Beranda",
+    href: "/",
   },
   {
-    title: "Pricing",
-    href: "#pricing",
+    title: "Blog",
+    href: "/blog",
   },
   {
-    title: "FAQ",
-    href: "#faq",
+    title: "Tentang",
+    href: "/about",
   },
   {
-    title: "Testimonials",
-    href: "#testimonials",
+    title: "Kontak",
+    href: "/contact",
   },
   {
-    title: "Privacy",
-    href: "#privacy",
+    title: "RSS Feed",
+    href: "/rss.xml",
   },
 ];
 
@@ -73,10 +74,10 @@ const Footer = () => {
 
           {/* Subscribe Newsletter */}
           <div className="max-w-xs w-full">
-            <h6 className="font-semibold">Stay up to date</h6>
+            <h6 className="font-semibold">Tetap terhubung</h6>
             <form className="mt-6 flex items-center gap-2">
-              <Input type="email" placeholder="Enter your email" />
-              <Button>Subscribe</Button>
+              <Input type="email" placeholder="Masukkan email Anda" />
+              <Button>Berlangganan</Button>
             </form>
           </div>
         </div>
@@ -84,24 +85,21 @@ const Footer = () => {
         <div className="py-8 flex flex-col-reverse sm:flex-row items-center justify-between gap-x-2 gap-y-5 px-6 xl:px-0">
           {/* Copyright */}
           <span className="text-muted-foreground text-center sm:text-start">
-            &copy; {new Date().getFullYear()}{" "}
-            <Link href="/" target="_blank">
-              Shadcn UI Blocks
-            </Link>
-            . All rights reserved.
+            &copy; <CurrentYear /> Cek Nomor HLR Indonesia. Layanan menampilkan perkiraan lokasi
+            berdasarkan HLR operator, bukan lokasi GPS real-time.
           </span>
 
           <div className="flex items-center gap-5 text-muted-foreground">
-            <Link href="#" target="_blank">
+            <Link href="#" target="_blank" aria-label="Twitter">
               <TwitterIcon className="h-5 w-5" />
             </Link>
-            <Link href="#" target="_blank">
+            <Link href="#" target="_blank" aria-label="Dribbble">
               <DribbbleIcon className="h-5 w-5" />
             </Link>
-            <Link href="#" target="_blank">
+            <Link href="#" target="_blank" aria-label="Twitch">
               <TwitchIcon className="h-5 w-5" />
             </Link>
-            <Link href="#" target="_blank">
+            <Link href="#" target="_blank" aria-label="Github">
               <GithubIcon className="h-5 w-5" />
             </Link>
           </div>
