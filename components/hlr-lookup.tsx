@@ -165,21 +165,16 @@ export default function HLRLookup() {
   // Prevent hydration mismatch by not rendering until mounted
   if (!isMounted) {
     return (
-      <section className="py-16 px-6 md:px-12 bg-muted/50">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              Cari Nomor Telepon Indonesia
-            </h2>
-            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Masukkan nomor HP untuk mengetahui lokasi dan provider. 
-              Mendukung berbagai format: 08xxx, 62xxx, atau +62xxx
-            </p>
+      <section className="py-8 sm:py-12 md:py-16 px-4 sm:px-6 md:px-12 bg-muted/50">
+        <div className="w-full max-w-4xl mx-auto">
+          <div className="text-center mb-8 sm:mb-12">
+            <div className="h-12 w-3/4 mx-auto bg-muted rounded-lg animate-pulse mb-4"></div>
+            <div className="h-6 w-2/3 mx-auto bg-muted rounded-lg animate-pulse"></div>
           </div>
-          <div className="max-w-md mx-auto">
-            <div className="animate-pulse">
-              <div className="h-16 bg-muted rounded-full mb-4"></div>
-              <div className="h-16 bg-muted rounded-full"></div>
+          <div className="w-full max-w-md mx-auto">
+            <div className="space-y-3">
+              <div className="h-[60px] sm:h-16 bg-muted rounded-full animate-pulse"></div>
+              <div className="h-[60px] sm:h-16 bg-muted rounded-full animate-pulse"></div>
             </div>
           </div>
         </div>
@@ -188,14 +183,14 @@ export default function HLRLookup() {
   }
 
   return (
-    <section className="py-16 px-6 md:px-12 bg-muted/50">
-      <div className="max-w-4xl mx-auto">
+    <section className="py-8 sm:py-12 md:py-16 px-4 sm:px-6 md:px-12 bg-muted/50">
+      <div className="w-full max-w-4xl mx-auto">
         {/* Header */}
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
+        <div className="text-center mb-8 sm:mb-12">
+          <h2 className="text-[2rem] sm:text-[2.5rem] md:text-[3rem] font-bold text-foreground mb-4 leading-[1.2]">
             Cari Lokasi Nomor Telepon Indonesia
           </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
             Masukkan nomor HP untuk mengetahui lokasi dan provider. 
             Mendukung berbagai format: 08xxx, 62xxx, atau +62xxx
           </p>
@@ -203,9 +198,9 @@ export default function HLRLookup() {
 
         {/* Search Form Section */}
         <h3 className="sr-only">Form Pencarian Nomor</h3>
-        <div className="max-w-md mx-auto mb-8">
-          <div className="space-y-4">
-            <div>
+        <div className="w-full max-w-md mx-auto mb-6 sm:mb-8">
+          <div className="space-y-3 sm:space-y-4">
+            <div className="h-[60px] sm:h-16">
               <Input
                 type="text"
                 placeholder="Contoh: 0812xxxxxxx atau +628123-456-789"
@@ -234,31 +229,7 @@ export default function HLRLookup() {
             </Button>
           </div>
         </div>
-
-        {/* Example Numbers */}
-        <div className="max-w-md mx-auto mb-8">
-          <div className="bg-background dark:bg-gray-900 rounded-lg p-4 shadow-sm border dark:border-gray-800">
-            <h3 className="font-medium text-foreground mb-3 text-center">Contoh Nomor yang Bisa Dicari</h3>
-            <div className="grid grid-cols-2 gap-3 text-sm">
-              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">08123456789</div>
-                <div className="text-gray-700 dark:text-gray-300">Telkomsel</div>
-              </div>
-              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">+628123-456-789</div>
-                <div className="text-gray-700 dark:text-gray-300">WhatsApp Format</div>
-              </div>
-              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">08151234567</div>
-                <div className="text-gray-700 dark:text-gray-300">Indosat</div>
-              </div>
-              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">628311234567</div>
-                <div className="text-gray-700 dark:text-gray-300">International</div>
-              </div>
-            </div>
-          </div>
-        </div>
+        
 
         {/* Error Message */}
         {error && (
@@ -335,6 +306,33 @@ export default function HLRLookup() {
             </Card>
           </div>
         )}
+
+        {/* Example Numbers */}
+        <div className="w-full max-w-md mx-auto mt-6 mb-6 sm:mb-8">
+          <div className="bg-background dark:bg-gray-900 rounded-lg p-3 sm:p-4 shadow-sm border dark:border-gray-800">
+            <h3 className="font-medium text-foreground mb-2 sm:mb-3 text-center">Contoh Nomor yang Bisa Dicari</h3>
+            <div className="grid grid-cols-2 gap-2 sm:gap-3 text-sm">
+              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
+                <div className="font-mono text-blue-700 dark:text-blue-400">08123456789</div>
+                <div className="text-gray-700 dark:text-gray-300">Telkomsel</div>
+              </div>
+              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
+                <div className="font-mono text-blue-700 dark:text-blue-400">+628123-456-789</div>
+                <div className="text-gray-700 dark:text-gray-300">WhatsApp Format</div>
+              </div>
+              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
+                <div className="font-mono text-blue-700 dark:text-blue-400">08151234567</div>
+                <div className="text-gray-700 dark:text-gray-300">Indosat</div>
+              </div>
+              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
+                <div className="font-mono text-blue-700 dark:text-blue-400">628311234567</div>
+                <div className="text-gray-700 dark:text-gray-300">International</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
 
         {/* Info Section */}
         <div className="mt-12 space-y-6">

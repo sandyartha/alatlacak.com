@@ -16,13 +16,13 @@ import { Metadata } from "next";
 import JsonLd from "@/components/json-ld";
 
 export const metadata: Metadata = {
-  title: "Alat Lacak - Cek Nomor HLR, Lokasi & Operator",
+  title: "Alat Lacak - Cek Lokasi Nomor & HLR, Operator",
   description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi alamat lengkap tentang nomor telepon seluler di Indonesia.",
   alternates: {
     canonical: "https://alatlacak.com",
   },
   openGraph: {
-    title: "Alat Lacak - Cek Nomor HLR, Lokasi & Operator",
+    title: "Alat Lacak - Cek Lokasi Nomor & HLR, Operator",
     description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi alamat lengkap tentang nomor telepon seluler di Indonesia.",
     url: "https://alatlacak.com",
     siteName: "Alat Lacak",

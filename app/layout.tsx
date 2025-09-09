@@ -7,6 +7,9 @@ import "./globals.css";
 
 const geistSans = Geist({
   subsets: ["latin"],
+  display: "swap",
+  preload: true,
+  adjustFontFallback: true,
 });
 
 export const metadata: Metadata = {
