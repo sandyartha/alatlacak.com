@@ -14,7 +14,13 @@ const ThemeToggle = () => {
   }, []);
 
   if (!mounted) {
-    return <Button variant="outline" size="icon" />;
+    return (
+      <Button 
+        variant="outline" 
+        size="icon"
+        aria-label="Menunggu tema dimuat..."
+      />
+    );
   }
 
   return (
@@ -22,8 +28,16 @@ const ThemeToggle = () => {
       variant="outline"
       size="icon"
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+      aria-label={resolvedTheme === "dark" ? "Aktifkan mode terang" : "Aktifkan mode gelap"}
     >
-      {resolvedTheme === "dark" ? <SunIcon /> : <MoonIcon />}
+      <span className="sr-only">
+        {resolvedTheme === "dark" ? "Aktifkan mode terang" : "Aktifkan mode gelap"}
+      </span>
+      {resolvedTheme === "dark" ? (
+        <SunIcon className="h-5 w-5" aria-hidden="true" />
+      ) : (
+        <MoonIcon className="h-5 w-5" aria-hidden="true" />
+      )}
     </Button>
   );
 };
