@@ -85,7 +85,7 @@ const TestimonialList = () =>
   testimonials.map((testimonial) => (
     <div
       key={testimonial.id}
-      className="min-w-96 max-w-sm bg-accent rounded-xl p-6"
+      className="min-w-96 max-w-sm bg-accent/80 dark:bg-accent/20 rounded-xl p-6"
     >
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-4">
@@ -96,7 +96,7 @@ const TestimonialList = () =>
           </Avatar>
           <div>
             <p className="text-lg font-semibold">{testimonial.name}</p>
-            <p className="text-sm text-gray-500">{testimonial.designation}</p>
+            <p className="text-sm font-medium text-gray-700 dark:text-gray-300">{testimonial.designation}</p>
           </div>
         </div>
         <Button variant="ghost" size="icon" asChild>
@@ -105,7 +105,7 @@ const TestimonialList = () =>
           </Link>
         </Button>
       </div>
-      <p className="mt-5 text-[17px]">{testimonial.testimonial}</p>
+      <p className="mt-5 text-[17px] text-gray-800 dark:text-gray-200">{testimonial.testimonial}</p>
     </div>
   ));
 

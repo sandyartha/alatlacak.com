@@ -6,13 +6,13 @@ import LogoCloud from "./logo-cloud";
 
 const Hero = () => {
   return (
-    <div className="min-h-[calc(100vh-6rem)] flex flex-col items-center py-20 px-6">
-      <div className="md:mt-6 flex items-center justify-center">
+    <div className="min-h-[calc(100vh-6rem)] flex flex-col items-center py-12 xs:py-16 sm:py-20 px-4 xs:px-6">
+      <div className="flex items-center justify-center">
         <div className="text-center max-w-2xl">
           <Badge className="bg-primary rounded-full py-1 border-none">
             Layanan Cek Lokasi Nomor HLR Indonesia 🚩
           </Badge>
-          <h1 className="mt-6 max-w-[20ch] text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.2]! tracking-tight">
+          <h1 className="mt-6 text-[2rem] xs:text-[2.5rem] sm:text-[3rem] md:text-[3.5rem] font-bold leading-[1.2] tracking-tight">
             Lacak Lokasi Nomor Telepon Berdasarkan HLR
           </h1>
           <p className="mt-6 max-w-[60ch] xs:text-lg">

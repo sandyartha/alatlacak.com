@@ -201,7 +201,8 @@ export default function HLRLookup() {
           </p>
         </div>
 
-        {/* Search Form */}
+        {/* Search Form Section */}
+        <h3 className="sr-only">Form Pencarian Nomor</h3>
         <div className="max-w-md mx-auto mb-8">
           <div className="space-y-4">
             <div>
@@ -237,23 +238,23 @@ export default function HLRLookup() {
         {/* Example Numbers */}
         <div className="max-w-md mx-auto mb-8">
           <div className="bg-background dark:bg-gray-900 rounded-lg p-4 shadow-sm border dark:border-gray-800">
-            <h4 className="font-medium text-foreground mb-3 text-center">Contoh Nomor yang Bisa Dicari</h4>
+            <h3 className="font-medium text-foreground mb-3 text-center">Contoh Nomor yang Bisa Dicari</h3>
             <div className="grid grid-cols-2 gap-3 text-sm">
-              <div className="text-center p-2 bg-muted rounded">
-                <div className="font-mono text-blue-600">08123456789</div>
-                <div className="text-muted-foreground">Telkomsel</div>
+              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
+                <div className="font-mono text-blue-700 dark:text-blue-400">08123456789</div>
+                <div className="text-gray-700 dark:text-gray-300">Telkomsel</div>
               </div>
-              <div className="text-center p-2 bg-muted rounded">
-                <div className="font-mono text-blue-600">+628123-456-789</div>
-                <div className="text-muted-foreground">WhatsApp Format</div>
+              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
+                <div className="font-mono text-blue-700 dark:text-blue-400">+628123-456-789</div>
+                <div className="text-gray-700 dark:text-gray-300">WhatsApp Format</div>
               </div>
-              <div className="text-center p-2 bg-muted rounded">
-                <div className="font-mono text-blue-600">08151234567</div>
-                <div className="text-muted-foreground">Indosat</div>
+              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
+                <div className="font-mono text-blue-700 dark:text-blue-400">08151234567</div>
+                <div className="text-gray-700 dark:text-gray-300">Indosat</div>
               </div>
-              <div className="text-center p-2 bg-muted rounded">
-                <div className="font-mono text-blue-600">628311234567</div>
-                <div className="text-muted-foreground">International</div>
+              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
+                <div className="font-mono text-blue-700 dark:text-blue-400">628311234567</div>
+                <div className="text-gray-700 dark:text-gray-300">International</div>
               </div>
             </div>
           </div>
@@ -279,9 +280,9 @@ export default function HLRLookup() {
                     <h3 className="text-lg font-medium text-foreground mb-2">
                       Hasil Pencarian
                     </h3>
-                    <div className="text-2xl font-bold text-blue-600 mb-4">
+                    <p className="text-2xl font-bold text-blue-700 dark:text-blue-400 mb-4">
                       {result.number}
-                    </div>
+                    </p>
                   </div>
 
                   <div className="space-y-3">
@@ -338,7 +339,7 @@ export default function HLRLookup() {
         {/* Info Section */}
         <div className="mt-12 space-y-6">
           <div className="bg-background dark:bg-gray-900 rounded-lg p-6 shadow-sm border dark:border-gray-800">
-            <h4 className="font-medium text-foreground mb-3">Format Nomor yang Didukung</h4>
+            <h3 className="font-medium text-foreground mb-3">Format Nomor yang Didukung</h3>
             <div className="flex flex-wrap justify-center gap-2 text-sm text-muted-foreground mb-4">
               <Badge variant="outline">08xxxxxxxxx</Badge>
               <Badge variant="outline">62xxxxxxxxx</Badge>
@@ -352,7 +353,7 @@ export default function HLRLookup() {
           </div>
 
           <div className="bg-blue-50 dark:bg-blue-950/50 rounded-lg p-6 border border-blue-200 dark:border-blue-900/50">
-            <h4 className="font-medium text-blue-900 dark:text-blue-300 mb-3">Tentang HLR Lookup Indonesia</h4>
+            <h3 className="font-medium text-blue-900 dark:text-blue-300 mb-3">Tentang HLR Lookup Indonesia</h3>
             <div className="text-sm text-blue-800 dark:text-blue-200 space-y-2">
               <p>
                 <strong>HLR (Home Location Register)</strong> adalah database yang menyimpan informasi 

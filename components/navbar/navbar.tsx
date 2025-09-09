@@ -15,10 +15,19 @@ const Navbar = () => {
 
         <div className="flex items-center gap-3">
           <ThemeToggle />
-          <Button variant="outline" className="hidden sm:inline-flex">
+          <Button 
+            variant="outline" 
+            className="hidden sm:inline-flex"
+            aria-label="Masuk ke akun"
+          >
             Masuk
           </Button>
-          <Button className="hidden xs:inline-flex">Mulai Cek</Button>
+          <Button 
+            className="hidden xs:inline-flex"
+            aria-label="Mulai cek nomor"
+          >
+            Mulai Cek
+          </Button>
 
           {/* Mobile Menu */}
           <div className="md:hidden">
