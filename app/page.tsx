@@ -12,6 +12,32 @@ import { getAllPosts } from "@/lib/posts";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Alat Lacak - Cek Nomor HLR, Lokasi & Operator",
+  description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi lengkap tentang nomor telepon seluler di Indonesia.",
+  alternates: {
+    canonical: "https://alatlacak.com",
+  },
+  openGraph: {
+    title: "Alat Lacak - Cek Nomor HLR, Lokasi & Operator",
+    description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi lengkap tentang nomor telepon seluler di Indonesia.",
+    url: "https://alatlacak.com",
+    siteName: "Alat Lacak",
+    locale: "id_ID",
+    type: "website",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+    },
+  },
+};
 
 export default function Home() {
   const latestPosts = getAllPosts().slice(0, 3);
