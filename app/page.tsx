@@ -13,6 +13,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { Metadata } from "next";
+import JsonLd from "@/components/json-ld";
 
 export const metadata: Metadata = {
   title: "Alat Lacak - Cek Nomor HLR, Lokasi & Operator",
@@ -42,8 +43,34 @@ export const metadata: Metadata = {
 export default function Home() {
   const latestPosts = getAllPosts().slice(0, 3);
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Alat Lacak",
+    url: "https://alatlacak.com",
+    description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi alamat lengkap tentang nomor telepon seluler di Indonesia.",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: "https://alatlacak.com?q={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    },
+    creator: {
+      "@type": "Organization",
+      name: "Alat Lacak",
+      url: "https://alatlacak.com",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://alatlacak.com/android-chrome-512x512.png"
+      }
+    }
+  };
+
   return (
     <>
+      <JsonLd data={jsonLd} />
       <Navbar />
       <main className="pt-16 xs:pt-20 sm:pt-24">
         <Hero />
@@ -53,9 +80,9 @@ export default function Home() {
         {/* Artikel Terbaru */}
         <Section id="blog" background="muted">
           <div className="text-center mb-12">
-            <h2 className="text-3xl xs:text-4xl sm:text-5xl font-bold tracking-tight">
+            <h3 className="text-3xl xs:text-4xl sm:text-5xl font-bold tracking-tight">
               Artikel Terbaru
-            </h2>
+            </h3>
             <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
               Dapatkan update seputar cek nomor HLR, cek lokasi nomor, asal operator,
               dan penggunaan layanan yang efektif.

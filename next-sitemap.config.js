@@ -4,7 +4,10 @@ module.exports = {
   generateRobotsTxt: true,
   changefreq: "daily",
   priority: 0.7,
-  exclude: ["/404", "/500", "/admin/*"],
+  sitemapSize: 7000,
+  generateIndexSitemap: true,
+  exclude: ["/404", "/500", "/admin/*", "/server-sitemap.xml"],
+  outDir: "public",
   robotsTxtOptions: {
     policies: [
       {
