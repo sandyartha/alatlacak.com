@@ -165,7 +165,7 @@ export default function HLRLookup() {
   // Prevent hydration mismatch by not rendering until mounted
   if (!isMounted) {
     return (
-      <section className="py-16 px-6 md:px-12 bg-gray-50 dark:bg-gray-900">
+      <section className="py-16 px-6 md:px-12 bg-muted/50">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
@@ -188,12 +188,12 @@ export default function HLRLookup() {
   }
 
   return (
-    <section className="py-16 px-6 md:px-12 bg-gray-50 dark:bg-gray-900">
+    <section className="py-16 px-6 md:px-12 bg-muted/50">
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Cari Nomor Telepon Indonesia
+            Cari Lokasi Nomor Telepon Indonesia
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Masukkan nomor HP untuk mengetahui lokasi dan provider. 
@@ -211,7 +211,7 @@ export default function HLRLookup() {
                 value={phoneNumber}
                 onChange={handleChange}
                 onKeyPress={handleKeyPress}
-                className="rounded-full border-input shadow-sm px-6 py-4 text-center text-1xl md:text-2xl h-16 placeholder:text-lg md:placeholder:text-2xl"
+                className="rounded-full border-input dark:border-gray-700 shadow-sm dark:shadow-none px-6 py-4 text-center text-1xl md:text-2xl h-16 placeholder:text-lg md:placeholder:text-2xl focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-600 dark:bg-gray-900"
               />
             </div>
             <Button
@@ -236,7 +236,7 @@ export default function HLRLookup() {
 
         {/* Example Numbers */}
         <div className="max-w-md mx-auto mb-8">
-          <div className="bg-background rounded-lg p-4 shadow-sm border">
+          <div className="bg-background dark:bg-gray-900 rounded-lg p-4 shadow-sm border dark:border-gray-800">
             <h4 className="font-medium text-foreground mb-3 text-center">Contoh Nomor yang Bisa Dicari</h4>
             <div className="grid grid-cols-2 gap-3 text-sm">
               <div className="text-center p-2 bg-muted rounded">
@@ -337,7 +337,7 @@ export default function HLRLookup() {
 
         {/* Info Section */}
         <div className="mt-12 space-y-6">
-          <div className="bg-background rounded-lg p-6 shadow-sm border">
+          <div className="bg-background dark:bg-gray-900 rounded-lg p-6 shadow-sm border dark:border-gray-800">
             <h4 className="font-medium text-foreground mb-3">Format Nomor yang Didukung</h4>
             <div className="flex flex-wrap justify-center gap-2 text-sm text-muted-foreground mb-4">
               <Badge variant="outline">08xxxxxxxxx</Badge>
@@ -351,7 +351,7 @@ export default function HLRLookup() {
             </p>
           </div>
 
-          <div className="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-6 border border-blue-200 dark:border-blue-900">
+          <div className="bg-blue-50 dark:bg-blue-950/50 rounded-lg p-6 border border-blue-200 dark:border-blue-900/50">
             <h4 className="font-medium text-blue-900 dark:text-blue-300 mb-3">Tentang HLR Lookup Indonesia</h4>
             <div className="text-sm text-blue-800 dark:text-blue-200 space-y-2">
               <p>
