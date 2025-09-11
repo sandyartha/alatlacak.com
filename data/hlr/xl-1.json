@@ -1,0 +1,2482 @@
+[
+    {
+        "prefix":81955,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81769,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81869,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81969,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81979,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81702,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81720,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81721,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81722,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81723,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81742,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81743,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81761,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81762,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81763,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81764,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81792,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81802,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81809,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81820,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81821,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81822,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81842,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81843,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81861,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81862,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81863,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81864,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81920,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81921,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81943,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81951,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819545,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819546,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819547,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819548,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819549,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81922,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81923,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81926,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81967,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81980,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81981,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819192,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81710,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81740,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81790,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818029,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81810,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817046,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817068,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817069,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817906,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817907,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817908,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817909,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817927,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817928,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817929,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818023,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81823,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817055,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817066,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817067,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817343,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817345,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817346,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817347,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817348,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817349,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81735,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817419,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81747,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81755,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81756,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81797,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81805,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818343,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818344,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818345,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818346,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818347,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818348,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818349,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81835,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81839,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81855,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81856,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81935,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8170,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8171,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8174,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81749,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81760,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81765,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81766,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81767,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81768,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8177,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8178,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81791,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81798,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81799,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81800,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81801,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81806,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81807,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81808,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8181,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81840,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81841,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81847,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81848,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81849,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81860,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81865,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81866,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81867,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81868,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8187,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8188,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8189,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8190,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8191,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81932,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8194,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81970,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81971,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8199,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819252,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819254,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817543,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817544,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817967,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817968,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817969,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8180345,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8180346,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8180347,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81734,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817413,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817414,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8180340,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8180341,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8180342,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8180343,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8180344,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81834,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81941,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81942,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817047,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817048,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817049,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817050,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817051,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817052,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817053,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81738,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81753,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817540,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81796,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818034,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818038,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81838,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81853,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81940,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81736,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81757,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818036,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81836,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81854,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819200,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819201,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819210,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81960,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81961,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81962,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81963,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81964,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81972,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81973,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81982,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81983,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81984,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81985,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81986,
+        "city":"Medan",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819288,
+        "city":"Muaraenim",
+        "province":"Sumatera Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81965,
+        "city":"Padang",
+        "province":"Sumatera Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81975,
+        "city":"Padang",
+        "province":"Sumatera Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819286,
+        "city":"Palembang",
+        "province":"Sumatera Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81948,
+        "city":"Palembang",
+        "province":"Sumatera Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81968,
+        "city":"Palembang",
+        "province":"Sumatera Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81978,
+        "city":"Palembang",
+        "province":"Sumatera Selatan",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819189,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81927,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81966,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81976,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81977,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819251,
+        "city":"Pematangsiantar",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819647,
+        "city":"Pematangsiantar",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819648,
+        "city":"Pematangsiantar",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819649,
+        "city":"Pematangsiantar",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81974,
+        "city":"Pematangsiantar",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81987,
+        "city":"Pematangsiantar",
+        "province":"Sumatera Utara",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81956,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817060,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817061,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817281,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817282,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81748,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818028,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81828,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81950,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81954,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817024,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81705,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81724,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81729,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817415,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817416,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817417,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817418,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81745,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81795,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81824,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818278,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81829,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81845,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81924,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81929,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817025,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81725,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817283,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817284,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817285,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81744,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817945,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817946,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817947,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817948,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817949,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81804,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81825,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819250,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81730,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81731,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81732,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81733,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81737,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81739,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81750,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81751,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81752,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81758,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81759,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81793,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81803,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8183,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81837,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81850,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81851,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81852,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81857,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81858,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81859,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81930,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81931,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81933,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81938,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81939,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":8195,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819600,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819671,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819675,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819678,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819689,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819800,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819801,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819802,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819810,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819818,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819909,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819910,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819911,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":819915,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817028,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817064,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817286,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817287,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817288,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817289,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817958,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817959,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818286,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818287,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818288,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":818289,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817040,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817041,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":817042,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81726,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81727,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81728,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81741,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81746,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81754,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81794,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81826,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81827,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    },
+    {
+        "prefix":81846,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"XL",
+        "provider":"Excelcomindo"
+    }
+]

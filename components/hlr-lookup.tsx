@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback, useMemo } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent } from "@/components/ui/card";
@@ -15,18 +15,6 @@ interface HLRResult {
   latitude: string;
   longitude: string;
   isValid: boolean;
-}
-
-interface ProviderInfo {
-  provider: string;
-  location: string;
-  description: string;
-  latitude: string;
-  longitude: string;
-}
-
-interface ProviderData {
-  [prefix: string]: ProviderInfo;
 }
 
 export default function HLRLookup() {
@@ -49,41 +37,13 @@ export default function HLRLookup() {
     };
   }, []);
 
-  // Reset error when phone number changes
-  useEffect(() => {
+  // Reset error when user starts typing a new number
+  const handleChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
+    setPhoneNumber(e.target.value);
     if (error) {
-      setError("");
+      setError(""); // Clear error when user starts typing
     }
-  }, [phoneNumber, error]);
-
-  // Simulasi data provider Indonesia dengan lokasi yang lebih detail
-  const providerData = useMemo<ProviderData>(() => ({
-    "0811": { provider: "Telkomsel", location: "Jakarta & Sekitarnya", description: "Kartu AS, Simpati, Loop", latitude: "-6.2088", longitude: "106.8456" },
-    "0812": { provider: "Telkomsel", location: "Jakarta & Sekitarnya", description: "Kartu AS, Simpati, Loop", latitude: "-6.2088", longitude: "106.8456" },
-    "0813": { provider: "Telkomsel", location: "Jakarta & Sekitarnya", description: "Kartu AS, Simpati, Loop", latitude: "-6.2088", longitude: "106.8456" },
-    "0821": { provider: "Telkomsel", location: "Jawa Barat", description: "Kartu AS, Simpati, Loop", latitude: "-6.9175", longitude: "107.6191" },
-    "0822": { provider: "Telkomsel", location: "Jawa Barat", description: "Kartu AS, Simpati, Loop", latitude: "-6.9175", longitude: "107.6191" },
-    "0823": { provider: "Telkomsel", location: "Jawa Barat", description: "Kartu AS, Simpati, Loop", latitude: "-6.9175", longitude: "107.6191" },
-    "0852": { provider: "Telkomsel", location: "Jawa Timur", description: "Kartu AS, Simpati, Loop", latitude: "-7.2504", longitude: "112.7688" },
-    "0853": { provider: "Telkomsel", location: "Jawa Timur", description: "Kartu AS, Simpati, Loop", latitude: "-7.2504", longitude: "112.7688" },
-    "0817": { provider: "XL", location: "Jakarta & Sekitarnya", description: "XL, Axis", latitude: "-6.2088", longitude: "106.8456" },
-    "0818": { provider: "XL", location: "Jakarta & Sekitarnya", description: "XL, Axis", latitude: "-6.2088", longitude: "106.8456" },
-    "0819": { provider: "XL", location: "Jakarta & Sekitarnya", description: "XL, Axis", latitude: "-6.2088", longitude: "106.8456" },
-    "0859": { provider: "XL", location: "Jawa Tengah", description: "XL, Axis", latitude: "-7.7956", longitude: "110.3695" },
-    "0877": { provider: "XL", location: "Jawa Tengah", description: "XL, Axis", latitude: "-7.7956", longitude: "110.3695" },
-    "0878": { provider: "XL", location: "Jawa Tengah", description: "XL, Axis", latitude: "-7.7956", longitude: "110.3695" },
-    "0814": { provider: "Indosat", location: "Jakarta & Sekitarnya", description: "IM3, Mentari, Tri", latitude: "-6.2088", longitude: "106.8456" },
-    "0815": { provider: "Indosat", location: "Jakarta & Sekitarnya", description: "IM3, Mentari, Tri", latitude: "-6.2088", longitude: "106.8456" },
-    "0816": { provider: "Indosat", location: "Jakarta & Sekitarnya", description: "IM3, Mentari, Tri", latitude: "-6.2088", longitude: "106.8456" },
-    "0855": { provider: "Indosat", location: "Sumatera", description: "IM3, Mentari, Tri", latitude: "-0.7893", longitude: "113.9213" },
-    "0856": { provider: "Indosat", location: "Sumatera", description: "IM3, Mentari, Tri", latitude: "-0.7893", longitude: "113.9213" },
-    "0857": { provider: "Indosat", location: "Sumatera", description: "IM3, Mentari, Tri", latitude: "-0.7893", longitude: "113.9213" },
-    "0858": { provider: "Indosat", location: "Sumatera", description: "IM3, Mentari, Tri", latitude: "-0.7893", longitude: "113.9213" },
-    "0831": { provider: "Axis", location: "Jakarta & Sekitarnya", description: "Axis, XL", latitude: "-6.2088", longitude: "106.8456" },
-    "0832": { provider: "Axis", location: "Jakarta & Sekitarnya", description: "Axis, XL", latitude: "-6.2088", longitude: "106.8456" },
-    "0833": { provider: "Axis", location: "Jakarta & Sekitarnya", description: "Axis, XL", latitude: "-6.2088", longitude: "106.8456" },
-    "0838": { provider: "Axis", location: "Kalimantan", description: "Axis, XL", latitude: "-0.0263", longitude: "109.3425" },
-  }), []);
+  }, [error]);
 
   const normalizePhoneNumber = useCallback((input: string): string => {
     // Remove all non-digit characters except + at the beginning
@@ -105,62 +65,118 @@ export default function HLRLookup() {
   }, []);
 
   const validatePhoneNumber = useCallback((number: string): boolean => {
+    // Quick validation - must contain only digits, +, -, and spaces
+    if (!/^[\d\s+\-]+$/.test(number)) {
+      return false;
+    }
+    
     const cleaned = normalizePhoneNumber(number);
-    return /^08\d{8,11}$/.test(cleaned);
+    console.log('Validating number:', number, 'cleaned:', cleaned, 'length:', cleaned.length, 'regex test:', /^08\d{8,11}$/.test(cleaned));
+    // Indonesian mobile numbers: 08 + 8-11 digits = 10-13 total digits
+    return /^08\d{8,11}$/.test(cleaned) && cleaned.length >= 10 && cleaned.length <= 13;
   }, [normalizePhoneNumber]);
 
-  const getProviderInfo = useCallback((number: string): { provider: string; location: string; description: string; latitude: string; longitude: string } => {
-    const cleaned = normalizePhoneNumber(number);
-    const prefix = cleaned.substring(0, 4);
-    return providerData[prefix] || { provider: "Unknown", location: "Unknown", description: "Provider tidak dikenali", latitude: "0.0000", longitude: "0.0000" };
-  }, [normalizePhoneNumber, providerData]);
+  const validateInput = useCallback((input: string): { isValid: boolean; error?: string } => {
+    // Check for non-numeric characters first
+    if (!/^[\d\s+\-]+$/.test(input)) {
+      return { isValid: false, error: "Hanya masukkan angka dengan format: 08xxxxxxxxx, 62xxxxxxxxx, atau +62xxxxxxxxx" };
+    }
+    
+    // Check if input is too short or too long
+    const digitsOnly = input.replace(/[^\d]/g, '');
+    if (digitsOnly.length < 10 || digitsOnly.length > 15) {
+      return { isValid: false, error: "Nomor telepon harus 10-15 digit" };
+    }
+    
+    const cleaned = normalizePhoneNumber(input);
+    if (!/^08\d{8,11}$/.test(cleaned) || cleaned.length < 10 || cleaned.length > 13) {
+      return { isValid: false, error: "Format nomor telepon tidak valid. Gunakan format: 08xxxxxxxxx, 62xxxxxxxxx, atau +62xxxxxxxxx" };
+    }
+    
+    return { isValid: true };
+  }, [normalizePhoneNumber]);
+
+  // Remove client-side HLR loading; we will call server API instead
+  const [hlrReady, setHlrReady] = useState(true);
+
+  // Client-side HLR lookup removed; using server API instead
 
   const handleSearch = useCallback(async () => {
-    setError("");
-    setResult(null);
-    
-    if (!phoneNumber.trim()) {
-      setError("Masukkan nomor telepon terlebih dahulu");
-      return;
-    }
+    try {
+      setError("");
+      setResult(null);
+      
+      if (!hlrReady) {
+        setError("Data HLR sedang dimuat, coba lagi dalam 1-2 detik");
+        return;
+      }
 
-    const normalizedNumber = normalizePhoneNumber(phoneNumber);
-    
-    if (!validatePhoneNumber(normalizedNumber)) {
-      setError("Format nomor telepon tidak valid. Gunakan format: 08xxxxxxxxx");
-      return;
-    }
+      if (!phoneNumber.trim()) {
+        setError("Masukkan nomor telepon terlebih dahulu");
+        return;
+      }
 
-    setIsLoading(true);
-    
-    // Simulasi delay API dengan ID yang konsisten
-    const timeoutId = setTimeout(() => {
-      const providerInfo = getProviderInfo(normalizedNumber);
-      setResult({
-        number: normalizedNumber,
-        provider: providerInfo.provider,
-        location: providerInfo.location,
-        description: providerInfo.description,
-        latitude: providerInfo.latitude,
-        longitude: providerInfo.longitude,
-        isValid: true,
-      });
+      const validation = validateInput(phoneNumber);
+      if (!validation.isValid) {
+        setError(validation.error || "Format nomor telepon tidak valid");
+        return;
+      }
+
+      const normalizedNumber = normalizePhoneNumber(phoneNumber);
+
+      setIsLoading(true);
+      try {
+        const resp = await fetch('/api/hlr/lookup', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ number: normalizedNumber }),
+        });
+        if (!resp.ok) {
+          const data = await resp.json().catch(() => ({}));
+          setError(data?.reason === 'invalid_format' ? 'Format nomor telepon tidak valid' : 'Data HLR tidak ditemukan untuk nomor ini');
+          setResult({
+            number: normalizedNumber,
+            provider: 'Unknown',
+            location: 'Unknown',
+            description: 'Provider tidak dikenali',
+            latitude: '0.0000',
+            longitude: '0.0000',
+            isValid: false,
+          });
+          setIsLoading(false);
+          return;
+        }
+        const data = await resp.json();
+        setResult({
+          number: data.number ?? normalizedNumber,
+          provider: data.provider ?? 'Unknown',
+          location: data.location ?? 'Unknown',
+          description: data.description ?? '-',
+          latitude: '-6.2088',
+          longitude: '106.8456',
+          isValid: true,
+        });
+        setError("");
+      } catch (error) {
+        console.error('Error calling API /api/hlr/lookup:', error);
+        setError('Terjadi kesalahan saat memproses nomor');
+      } finally {
+        setIsLoading(false);
+      }
+    } catch (error) {
+      console.error("Error in handleSearch:", error);
+      setError("Terjadi kesalahan yang tidak diharapkan");
       setIsLoading(false);
-    }, 1000);
+    }
+  }, [phoneNumber, normalizePhoneNumber, validateInput, hlrReady]);
 
-    // Cleanup timeout on unmount
-    return () => clearTimeout(timeoutId);
-  }, [phoneNumber, normalizePhoneNumber, validatePhoneNumber, getProviderInfo]);
-
-  const handleKeyPress = useCallback((e: React.KeyboardEvent<HTMLInputElement>) => {
+  const handleKeyDown = useCallback((e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter") {
+      e.preventDefault();
       handleSearch();
     }
   }, [handleSearch]);
 
-  const handleChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
-    setPhoneNumber(e.target.value);
-  }, []);
 
   // Prevent hydration mismatch by not rendering until mounted
   if (!isMounted) {
@@ -206,13 +222,13 @@ export default function HLRLookup() {
                 placeholder="Contoh: 0812xxxxxxx atau +628123-456-789"
                 value={phoneNumber}
                 onChange={handleChange}
-                onKeyPress={handleKeyPress}
+                onKeyDown={handleKeyDown}
                 className="rounded-full border-input dark:border-gray-700 shadow-sm dark:shadow-none px-6 py-4 text-center text-1xl md:text-2xl h-16 placeholder:text-lg md:placeholder:text-2xl focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-600 dark:bg-gray-900"
               />
             </div>
             <Button
               onClick={handleSearch}
-              disabled={isLoading}
+              disabled={isLoading || !hlrReady}
               className="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-full px-6 py-4 h-16 text-xl font-medium"
             >
               {isLoading ? (
@@ -227,6 +243,11 @@ export default function HLRLookup() {
                 </div>
               )}
             </Button>
+            {!hlrReady && (
+              <p className="text-center text-sm text-muted-foreground mt-2" aria-live="polite">
+                Memuat data HLR…
+              </p>
+            )}
           </div>
         </div>
         
@@ -307,32 +328,30 @@ export default function HLRLookup() {
           </div>
         )}
 
-        {/* Example Numbers */}
+            {/* Example Numbers */}
         <div className="w-full max-w-md mx-auto mt-6 mb-6 sm:mb-8">
           <div className="bg-background dark:bg-gray-900 rounded-lg p-3 sm:p-4 shadow-sm border dark:border-gray-800">
             <h3 className="font-medium text-foreground mb-2 sm:mb-3 text-center">Contoh Nomor yang Bisa Dicari</h3>
             <div className="grid grid-cols-2 gap-2 sm:gap-3 text-sm">
               <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">08123456789</div>
-                <div className="text-gray-700 dark:text-gray-300">Telkomsel</div>
+                <div className="font-mono text-blue-700 dark:text-blue-400">083121234567</div>
+                <div className="text-gray-700 dark:text-gray-300">AXIS (Surabaya)</div>
               </div>
               <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">+628123-456-789</div>
-                <div className="text-gray-700 dark:text-gray-300">WhatsApp Format</div>
+                <div className="font-mono text-blue-700 dark:text-blue-400">+6281534567890</div>
+                <div className="text-gray-700 dark:text-gray-300">Indosat (Jakarta)</div>
               </div>
               <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">08151234567</div>
-                <div className="text-gray-700 dark:text-gray-300">Indosat</div>
+                <div className="font-mono text-blue-700 dark:text-blue-400">085212345678</div>
+                <div className="text-gray-700 dark:text-gray-300">Telkomsel (Bandung)</div>
               </div>
               <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">628311234567</div>
-                <div className="text-gray-700 dark:text-gray-300">International</div>
+                <div className="font-mono text-blue-700 dark:text-blue-400">628982345678</div>
+                <div className="text-gray-700 dark:text-gray-300">Smart (Jakarta)</div>
               </div>
             </div>
           </div>
-        </div>
-
-        
+        </div>        
 
         {/* Info Section */}
         <div className="mt-12 space-y-6">
@@ -355,18 +374,23 @@ export default function HLRLookup() {
             <div className="text-sm text-blue-800 dark:text-blue-200 space-y-2">
               <p>
                 <strong>HLR (Home Location Register)</strong> adalah database yang menyimpan informasi 
-                tentang nomor telepon seluler, termasuk provider dan lokasi registrasi.
+                tentang nomor telepon seluler, termasuk provider dan lokasi registrasi kartu SIM.
               </p>
               <p>
-                Informasi yang ditampilkan meliputi:
+                Data yang tersedia meliputi:
               </p>
               <ul className="list-disc list-inside ml-4 space-y-1">
-                <li>Nama provider (Telkomsel, XL, Indosat, Axis)</li>
-                <li>Jenis kartu (AS, Simpati, IM3, Mentari, dll)</li>
-                <li>Wilayah cakupan utama</li>
-                <li>Koordinat geografis (Latitude & Longitude)</li>
-                <li>Status validitas nomor</li>
+                <li>Provider: Telkomsel, XL, Indosat, Axis, Smartfren, Three</li>
+                <li>Jenis kartu: AS, Simpati, IM3, Mentari, Matrix, dll</li>
+                <li>Lokasi registrasi: Kota dan Provinsi</li>
+                <li>Area cakupan layanan</li>
+                <li>Status aktif dan validitas nomor</li>
               </ul>
+              <p className="mt-4 text-xs">
+                Catatan: Lokasi yang ditampilkan adalah lokasi registrasi kartu SIM, 
+                bukan lokasi fisik pengguna saat ini. Untuk privasi dan keamanan, 
+                koordinat GPS yang ditampilkan hanya perkiraan umum wilayah.
+              </p>
             </div>
           </div>
         </div>

@@ -1,0 +1,1346 @@
+[
+    {
+        "prefix":8310,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":8311,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":8312,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":8313,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":8314,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":8388,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":8389,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83114,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83117,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83118,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83119,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83129,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83131,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83132,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83133,
+        "city":"Palu",
+        "province":"Sulawesi Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83134,
+        "city":"Rantepao",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83135,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83136,
+        "city":"Parepare",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83137,
+        "city":"Rantepao",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83139,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83150,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83150,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83151,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83151,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83152,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83152,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83153,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83153,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83154,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83155,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83156,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83157,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83158,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83159,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83159,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83168,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83169,
+        "city":"Kotabumi",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83170,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83171,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83172,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83173,
+        "city":"Baturaja",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83175,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83176,
+        "city":"Muaraenim",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83177,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83178,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83180,
+        "city":"Bukittinggi",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83181,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83182,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83183,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83184,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83185,
+        "city":"Dumai",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83186,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83187,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83188,
+        "city":"Lhokseumawe",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83189,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83190,
+        "city":"Sibolga",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83191,
+        "city":"Kabanjahe",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83193,
+        "city":"Rantauprapat",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83194,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83196,
+        "city":"Pematangsiantar",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83197,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83198,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83199,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83372,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83378,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83398,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83810,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83811,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83812,
+        "city":"Serang",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83813,
+        "city":"Serang",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83814,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83815,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83816,
+        "city":"Purwakarta",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83817,
+        "city":"Cianjur",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83818,
+        "city":"Sukabumi",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83819,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83820,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83821,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83822,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83823,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83824,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83825,
+        "city":"Sumedang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83826,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83827,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83828,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83829,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83830,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83831,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83832,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83833,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83834,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83835,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83836,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83837,
+        "city":"Pasuruan",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83838,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83838,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83839,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83842,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83843,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83844,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83845,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83846,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83847,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83848,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83849,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83850,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83851,
+        "city":"Blitar",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83852,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83853,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83854,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83855,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83856,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83857,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83858,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83859,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83860,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83860,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83861,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83862,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83863,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83864,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83865,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83866,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83867,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83868,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83869,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83870,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83871,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83872,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83873,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83873,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83874,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83875,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83876,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83877,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83878,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83881,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":83883,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831551,
+        "city":"Pasuruan",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831727,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831728,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831729,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831730,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831731,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831732,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831733,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831910,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831911,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":831912,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":833720,
+        "city":"Tanjungbalaikarimun",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838370,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838371,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838372,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838373,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838396,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838397,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838398,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838399,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838528,
+        "city":"Sumenep",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838617,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838618,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838619,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838620,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838621,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838626,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838627,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838628,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    },
+    {
+        "prefix":838629,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AXIS",
+        "provider":"NATRINDO TELEPON SELULER"
+    }
+]

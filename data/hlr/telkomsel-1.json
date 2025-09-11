@@ -1,0 +1,6250 @@
+[
+    {
+        "prefix":8110,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81110,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81111,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81112,
+        "city":"Serang",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811126,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811127,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811128,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811129,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81113,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81114,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81115,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81116,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81117,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81118,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81119,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81120,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811201,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811202,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811207,
+        "city":"Cianjur",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81121,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811211,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811212,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81122,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81123,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81124,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811245,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811246,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811247,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811248,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811249,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81125,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81126,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811260,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811261,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811262,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811263,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811264,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811265,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81127,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81128,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811281,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811282,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811283,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811284,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811285,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811286,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811287,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81129,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811291,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811292,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811293,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811294,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811295,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81130,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811301,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811302,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811303,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81131,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811313,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81132,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81133,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811331,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81134,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81135,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81136,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81137,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81138,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811381,
+        "city":"Kupang",
+        "province":"Nusa Tenggara Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811382,
+        "city":"Kupang",
+        "province":"Nusa Tenggara Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811383,
+        "city":"Kupang",
+        "province":"Nusa Tenggara Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811384,
+        "city":"Kupang",
+        "province":"Nusa Tenggara Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81139,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811390,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811391,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81140,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81141,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81142,
+        "city":"Parepare",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811422,
+        "city":"Rantepao",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811423,
+        "city":"Soroako",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81143,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81144,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81145,
+        "city":"Palu",
+        "province":"Sulawesi Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81146,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81147,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81148,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811485,
+        "city":"Sorong",
+        "province":"Papua Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811486,
+        "city":"Sorong",
+        "province":"Papua Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811487,
+        "city":"Biak",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81149,
+        "city":"Timika",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811498,
+        "city":"Timika",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811499,
+        "city":"Timika",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81150,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81151,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81152,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81153,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81154,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81155,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81156,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81157,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81158,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81159,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81160,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811601,
+        "city":"Pematangsiantar",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8116011,
+        "city":"Tebingtinggi",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8116012,
+        "city":"Tebingtinggi",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8116013,
+        "city":"Parapat",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8116014,
+        "city":"Parapat",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811602,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8116020,
+        "city":"Bukittinggi",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8116029,
+        "city":"Bukittinggi",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811603,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81161,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811620,
+        "city":"Pematangsiantar",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811621,
+        "city":"Pematangsiantar",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811622,
+        "city":"Rantauprapat",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811623,
+        "city":"Rantauprapat",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811624,
+        "city":"Brastagi",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811625,
+        "city":"Padangsidempuan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811626,
+        "city":"Sibolga",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811627,
+        "city":"Pangkalanbrandan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811628,
+        "city":"Tanjungbalai",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811629,
+        "city":"Tanjungbalai",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81163,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81164,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81165,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81166,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81167,
+        "city":"Lhokseumawe",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81168,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81169,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811690,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81170,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811706,
+        "city":"Dumai",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811707,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811708,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811709,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81171,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811716,
+        "city":"Baturaja",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811717,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811718,
+        "city":"Lubuklinggau",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811719,
+        "city":"Muaraenim",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81172,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811727,
+        "city":"Kotabumi",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81173,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81174,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81175,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":811750,
+        "city":"Dumai",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81176,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81177,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81178,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8117800,
+        "city":"Muaraenim",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8117801,
+        "city":"Muaraenim",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8117802,
+        "city":"Muaraenim",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8117803,
+        "city":"Muaraenim",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8117806,
+        "city":"Lahat",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8117807,
+        "city":"Lahat",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81179,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8118,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8119,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8120,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81210,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81211,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81212,
+        "city":"Serang",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812126,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812127,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812128,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812129,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81213,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81214,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81215,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812155,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812156,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812157,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812158,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812159,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81216,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81217,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81218,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81219,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81220,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81221,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81222,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812222,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812223,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812224,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812225,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812226,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812227,
+        "city":"Cianjur",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812228,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812229,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81223,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81224,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812245,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812246,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812247,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812248,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812249,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81225,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812255,
+        "city":"Cilacap",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812258,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812259,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81226,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812266,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812267,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812268,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812269,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81227,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81228,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81229,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812294,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812295,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812296,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812297,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812298,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812299,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81230,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81231,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81232,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81233,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81234,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812345,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812346,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812347,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812348,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812349,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81235,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81236,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81237,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812378,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812379,
+        "city":"Kupang",
+        "province":"Nusa Tenggara Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81238,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8123820,
+        "city":"Sumbawa Besar",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8123821,
+        "city":"Sumbawa Besar",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81239,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81240,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81241,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81242,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81243,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81244,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81245,
+        "city":"Palu",
+        "province":"Sulawesi Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812455,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812456,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812457,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812458,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812459,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81246,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81247,
+        "city":"Ternate",
+        "province":"Maluku Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81248,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812482,
+        "city":"Merauke",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124825,
+        "city":"Biak",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124826,
+        "city":"Biak",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124827,
+        "city":"Biak",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124828,
+        "city":"Biak",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124829,
+        "city":"Biak",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812483,
+        "city":"Manokwari",
+        "province":"Papua Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124835,
+        "city":"Sorong",
+        "province":"Papua Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124836,
+        "city":"Sorong",
+        "province":"Papua Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124837,
+        "city":"Sorong",
+        "province":"Papua Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124838,
+        "city":"Sorong",
+        "province":"Papua Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8124839,
+        "city":"Sorong",
+        "province":"Papua Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81249,
+        "city":"Timika",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81250,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812507,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812508,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812509,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81251,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81252,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81253,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81254,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812540,
+        "city":"Tarakan",
+        "province":"Kalimantan Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81255,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81256,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81257,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81258,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81259,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81260,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81261,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812620,
+        "city":"Pematangsiantar",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812621,
+        "city":"Pematangsiantar",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812622,
+        "city":"Rantauprapat",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812623,
+        "city":"Rantauprapat",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812624,
+        "city":"Padangsidempuan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812625,
+        "city":"Padangsidempuan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812626,
+        "city":"Sibolga",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812627,
+        "city":"Pangkalanbrandan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812628,
+        "city":"Tanjungbalai",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812629,
+        "city":"Tanjungbalai",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81263,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81264,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81265,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81266,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81267,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81268,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81269,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81270,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81271,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812716,
+        "city":"Baturaja",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812717,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812718,
+        "city":"Lubuklinggau",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812719,
+        "city":"Muaraenim",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81272,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812729,
+        "city":"Kotabumi",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81273,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812734,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812739,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81274,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81275,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812750,
+        "city":"Dumai",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812759,
+        "city":"Dumai",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81276,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81277,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81278,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81279,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8128,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8129,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8130,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81310,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81311,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813117,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813118,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813119,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81312,
+        "city":"Serang",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81313,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81314,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81315,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81316,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81317,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81318,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81319,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81320,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81321,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81322,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81323,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81324,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81325,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81326,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813268,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813269,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81327,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81328,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81329,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81330,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81331,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81332,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81333,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81334,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81335,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81336,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81337,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81338,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81339,
+        "city":"Kupang",
+        "province":"Nusa Tenggara Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813395,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813396,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813397,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813398,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813399,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81340,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813408,
+        "city":"Ternate",
+        "province":"Maluku Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813409,
+        "city":"Ternate",
+        "province":"Maluku Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81341,
+        "city":"Palu",
+        "province":"Sulawesi Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813415,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813416,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813417,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813418,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813419,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81342,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81343,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813430,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813431,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813432,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813433,
+        "city":"Parepare",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813434,
+        "city":"Parepare",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81344,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81345,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81346,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813467,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813468,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813469,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81347,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81348,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81349,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813490,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813491,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813492,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81350,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81351,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813516,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813517,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813518,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813519,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81352,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81353,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813530,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813531,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813532,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813533,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81354,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813545,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813546,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813547,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813548,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813549,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81355,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81356,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813564,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813565,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813566,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813567,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813568,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813569,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81357,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813575,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813576,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813577,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813578,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813579,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81358,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81359,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813590,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813591,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813592,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813593,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81360,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81361,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81362,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813625,
+        "city":"Sibolga",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813626,
+        "city":"Tanjungbalai",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813627,
+        "city":"Tanjungbalai",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813628,
+        "city":"Pematangsiantar",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813629,
+        "city":"Pematangsiantar",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81363,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81364,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813643,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813644,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813645,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813646,
+        "city":"Tanjungpinang",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81365,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813650,
+        "city":"Dumai",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813651,
+        "city":"Dumai",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81366,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81367,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813677,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81368,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813680,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813681,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813682,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813683,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813684,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813688,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81369,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81370,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81371,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81372,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81373,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81374,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81375,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81376,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81377,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81378,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81379,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8138,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81390,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813906,
+        "city":"Kupang",
+        "province":"Nusa Tenggara Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813907,
+        "city":"Kupang",
+        "province":"Nusa Tenggara Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813908,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813909,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81391,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81392,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81393,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813939,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81394,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81395,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813950,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813951,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813952,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813955,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813956,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813957,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813958,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813959,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81396,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81397,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81398,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81399,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"HALO\/ SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8210,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82110,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":821100,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82111,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82112,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82113,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82114,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82115,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82116,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82117,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82118,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82127,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82133,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":821331,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":821332,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":821334,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82134,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82135,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82136,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82137,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82138,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82139,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8214,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8214,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82140,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82140,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82141,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82142,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82143,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82144,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82145,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82145,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":812719,
+        "city":"Muaraenim",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82146,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82146,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82147,
+        "city":"Sukabumi",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82147,
+        "city":"Kupang",
+        "province":"Nusa Tenggara Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82148,
+        "city":"Sukabumi",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82148,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82149,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82149,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8215,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8215,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82150,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82150,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82151,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82152,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82155,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82155,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82156,
+        "city":"Garut",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82156,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82157,
+        "city":"Sukabumi",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82157,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81347,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82158,
+        "city":"Sukabumi",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82158,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82159,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82159,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82160,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82161,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82162,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82165,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82169,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81377,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82170,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82171,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82172,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":81360,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82173,
+        "city":"Bengkulu",
+        "province":"Bengkulu",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82175,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82176,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82177,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8218,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8218,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82180,
+        "city":"Serang",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82180,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82181,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82182,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82183,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82184,
+        "city":"Tangerang",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82184,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82185,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82185,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82186,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82187,
+        "city":"Bekasi",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82187,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82188,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82189,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8219,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8219,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82190,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82191,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82192,
+        "city":"Palu",
+        "province":"Sulawesi Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82195,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82197,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813431,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813430,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":813567,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82198,
+        "city":"Merauke",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82199,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8220,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8223,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82232,
+        "city":"Kuningan",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82234,
+        "city":"Indramayu",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8224,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8225,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82252,
+        "city":"Rangkasbitung",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82253,
+        "city":"Carita",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82254,
+        "city":"Cilegon",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8226,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82262,
+        "city":"Garut",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82263,
+        "city":"Cianjur",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82264,
+        "city":"Purwakarta",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":822642,
+        "city":"Subang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82265,
+        "city":"Banjar",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":822652,
+        "city":"Ciamis",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":822654,
+        "city":"Pangandaran",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82266,
+        "city":"Sukabumi",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82267,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":822674,
+        "city":"Cilegon",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":822675,
+        "city":"Cilegon",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":822676,
+        "city":"Cilegon",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":822677,
+        "city":"Purwakarta",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":822678,
+        "city":"Purwakarta",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":822679,
+        "city":"Purwakarta",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8227,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82271,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82272,
+        "city":"Klaten",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82276,
+        "city":"Boyolali",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82281,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82282,
+        "city":"Cilacap",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82283,
+        "city":"Tegal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82285,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82286,
+        "city":"Wonosobo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82287,
+        "city":"Kebumen",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82291,
+        "city":"Kudus",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82292,
+        "city":"Purwodadi",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82293,
+        "city":"Magelang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82294,
+        "city":"Kendal",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82295,
+        "city":"Pati",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82296,
+        "city":"Blora",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82298,
+        "city":"Salatiga",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8231,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82321,
+        "city":"Jombang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82322,
+        "city":"Lamongan",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82331,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82332,
+        "city":"Bondowoso",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82333,
+        "city":"Banyuwangi",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82334,
+        "city":"Lumajang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82335,
+        "city":"Probolinggo",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82341,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82342,
+        "city":"Blitar",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82343,
+        "city":"Pasuruan",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82351,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82352,
+        "city":"Ponorogo",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82353,
+        "city":"Bojonegoro",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82354,
+        "city":"Kediri",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82355,
+        "city":"Tulungagung",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82356,
+        "city":"Tuban",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82357,
+        "city":"Pacitan",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":82358,
+        "city":"Nganjuk",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8236,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"SIMPATI",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8520,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85210,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85211,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85212,
+        "city":"Serang",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85213,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85214,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85215,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85216,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85217,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85218,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85219,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85220,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85221,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85222,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85223,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85224,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85225,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85226,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85227,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85228,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85229,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85230,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85231,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85232,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85233,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85234,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85235,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85236,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85237,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85238,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85239,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85240,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85241,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85242,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85243,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85244,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85245,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85246,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85247,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85248,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85249,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85250,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85251,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85252,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85253,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85254,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85255,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85256,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85257,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85258,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85259,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85260,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85261,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85262,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85263,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85264,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85265,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85266,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85267,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":852672,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85268,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85269,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85270,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85271,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85272,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85273,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85274,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85275,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85276,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85277,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85278,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85279,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8528,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85290,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85291,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85292,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85293,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85294,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85295,
+        "city":"Pangkalpinang",
+        "province":"Kepulauan Bangka Belitung",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85296,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85297,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":8529711,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85298,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85299,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85310,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85311,
+        "city":"Bogor",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85312,
+        "city":"Serang",
+        "province":"Banten",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85313,
+        "city":"Karawang",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85314,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85315,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85316,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85317,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85318,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85319,
+        "city":"Jakarta",
+        "province":"DKI Jakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85320,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85321,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85322,
+        "city":"Tasikmalaya",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85323,
+        "city":"Bandung",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85324,
+        "city":"Cirebon",
+        "province":"Jawa Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85325,
+        "city":"Semarang",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85326,
+        "city":"Pekalongan",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85327,
+        "city":"Purwokerto",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85328,
+        "city":"Yogyakarta",
+        "province":"DI Yogyakarta",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85329,
+        "city":"Solo",
+        "province":"Jawa Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85330,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85331,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85332,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85333,
+        "city":"Surabaya",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85334,
+        "city":"Malang",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85335,
+        "city":"Madiun",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85336,
+        "city":"Jember",
+        "province":"Jawa Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85337,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85338,
+        "city":"Denpasar",
+        "province":"Bali",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85339,
+        "city":"Mataram",
+        "province":"Nusa Tenggara Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85340,
+        "city":"Manado",
+        "province":"Sulawesi Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85341,
+        "city":"Kendari",
+        "province":"Sulawesi Tenggara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85342,
+        "city":"Makassar",
+        "province":"Sulawesi Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85343,
+        "city":"Ambon",
+        "province":"Maluku",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85344,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85345,
+        "city":"Pontianak",
+        "province":"Kalimantan Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85346,
+        "city":"Balikpapan",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85347,
+        "city":"Samarinda",
+        "province":"Kalimantan Timur",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85348,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85349,
+        "city":"Banjarmasin",
+        "province":"Kalimantan Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85350,
+        "city":"Palangkaraya",
+        "province":"Kalimantan Tengah",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85354,
+        "city":"Jayapura",
+        "province":"Papua",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85360,
+        "city":"Banda Aceh",
+        "province":"Aceh",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85361,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85362,
+        "city":"Medan",
+        "province":"Sumatra Utara",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85363,
+        "city":"Padang",
+        "province":"Sumatra Barat",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85364,
+        "city":"Batam",
+        "province":"Kepulauan Riau",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85365,
+        "city":"Pekanbaru",
+        "province":"Riau",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85366,
+        "city":"Jambi",
+        "province":"Jambi",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85367,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85368,
+        "city":"Palembang",
+        "province":"Sumatra Selatan",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    },
+    {
+        "prefix":85369,
+        "city":"Bandarlampung",
+        "province":"Lampung",
+        "country":"Indonesia",
+        "sim_card":"AS",
+        "provider":"TELKOMSEL"
+    }
+]
