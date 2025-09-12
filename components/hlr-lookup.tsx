@@ -64,17 +64,6 @@ export default function HLRLookup() {
     return cleaned;
   }, []);
 
-  const validatePhoneNumber = useCallback((number: string): boolean => {
-    // Quick validation - must contain only digits, +, -, and spaces
-    if (!/^[\d\s+\-]+$/.test(number)) {
-      return false;
-    }
-    
-    const cleaned = normalizePhoneNumber(number);
-    console.log('Validating number:', number, 'cleaned:', cleaned, 'length:', cleaned.length, 'regex test:', /^08\d{8,11}$/.test(cleaned));
-    // Indonesian mobile numbers: 08 + 8-11 digits = 10-13 total digits
-    return /^08\d{8,11}$/.test(cleaned) && cleaned.length >= 10 && cleaned.length <= 13;
-  }, [normalizePhoneNumber]);
 
   const validateInput = useCallback((input: string): { isValid: boolean; error?: string } => {
     // Check for non-numeric characters first
@@ -97,7 +86,7 @@ export default function HLRLookup() {
   }, [normalizePhoneNumber]);
 
   // Remove client-side HLR loading; we will call server API instead
-  const [hlrReady, setHlrReady] = useState(true);
+  const hlrReady = true;
 
   // Client-side HLR lookup removed; using server API instead
 

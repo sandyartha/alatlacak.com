@@ -99,8 +99,14 @@ export async function POST(req: Request) {
       location: result.location,
       description: result.description,
     });
-  } catch (e: any) {
-    console.error('HLR lookup API error:', e?.message || e);
+  } catch (e: unknown) {
+    let errorMsg = 'HLR lookup API error:';
+    if (typeof e === 'object' && e !== null && 'message' in e && typeof (e as any).message === 'string') {
+      errorMsg += ' ' + (e as { message: string }).message;
+    } else {
+      errorMsg += ' ' + String(e);
+    }
+    console.error(errorMsg);
     return NextResponse.json({ error: 'internal_error' }, { status: 500 });
   }
 }
