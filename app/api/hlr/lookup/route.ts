@@ -99,16 +99,14 @@ export async function POST(req: Request) {
       location: result.location,
       description: result.description,
     });
-  } catch (e: unknown) {
-    let errorMsg = 'HLR lookup API error:';
-    if (typeof e === 'object' && e !== null && 'message' in e && typeof (e as any).message === 'string') {
-      errorMsg += ' ' + (e as { message: string }).message;
-    } else {
-      errorMsg += ' ' + String(e);
-    }
-    console.error(errorMsg);
+  } catch (error: unknown) {
+    const errorMessage = error instanceof Error 
+      ? error.message 
+      : typeof error === 'object' && error !== null && 'message' in error 
+        ? String((error as Record<string, unknown>).message)
+        : String(error);
+    
+    console.error('HLR lookup API error:', errorMessage);
     return NextResponse.json({ error: 'internal_error' }, { status: 500 });
   }
 }
-
-
