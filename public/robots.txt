@@ -6,7 +6,7 @@ Disallow: /500
 Disallow: /admin/*
 
 # Host
-Host: https://alatlacak.com
+Host: https://www.alatlacak.com
 
 # Sitemaps
-Sitemap: https://alatlacak.com/sitemap.xml
+Sitemap: https://www.alatlacak.com/sitemap.xml

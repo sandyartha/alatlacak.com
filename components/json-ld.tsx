@@ -55,7 +55,7 @@ export function ArticleJsonLd({
             name: 'Alat Lacak',
             logo: {
               '@type': 'ImageObject',
-              url: 'https://alatlacak.com/logo.png'
+              url: 'https://www.alatlacak.com/logo.png'
             }
           },
           mainEntityOfPage: {

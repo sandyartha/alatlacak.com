@@ -13,7 +13,7 @@ export const metadata = {
   openGraph: {
     title: "Blog - AlatLacak.com",
     description: "Artikel seputar cek nomor HLR, cek lokasi nomor, asal operator, dan tips penggunaan.",
-    url: "https://alatlacak.com/blog",
+    url: "https://www.alatlacak.com/blog",
   },
 };
 

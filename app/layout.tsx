@@ -12,7 +12,7 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://alatlacak.com'),
+  metadataBase: new URL('https://www.alatlacak.com'),
   title: "Lacak Lokasi Nomor HP Lewat HLR - AlatLacak.com",
   description:
     "Layanan cek nomor HLR untuk menampilkan perkiraan lokasi registrasi kartu SIM dan asal operator. Bukan lokasi GPS real-time.",
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
   },
   manifest: "/site.webmanifest",
   alternates: {
-    canonical: "https://alatlacak.com",
+    canonical: "https://www.alatlacak.com",
   },
 };
 

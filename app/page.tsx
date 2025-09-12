@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: "Alat Lacak - Cek Lokasi Nomor & HLR, Operator",
   description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi alamat lengkap tentang nomor telepon seluler di Indonesia.",
   alternates: {
-    canonical: "https://alatlacak.com",
+    canonical: "https://www.alatlacak.com",
   },
   openGraph: {
     title: "Alat Lacak - Cek Lokasi Nomor & HLR, Operator",
@@ -53,7 +53,7 @@ export default function Home() {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: "https://alatlacak.com?q={search_term_string}"
+        urlTemplate: "https://www.alatlacak.com?q={search_term_string}"
       },
       "query-input": "required name=search_term_string"
     },
@@ -63,7 +63,7 @@ export default function Home() {
       url: "https://alatlacak.com",
       logo: {
         "@type": "ImageObject",
-        url: "https://alatlacak.com/android-chrome-512x512.png"
+        url: "https://www.alatlacak.com/android-chrome-512x512.png"
       }
     }
   };

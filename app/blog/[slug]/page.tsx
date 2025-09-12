@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: PageProps) {
     };
   }
 
-  const canonicalUrl = `https://alatlacak.com/blog/${post.slug}`;
+  const canonicalUrl = `https://www.alatlacak.com/blog/${post.slug}`;
 
   return {
     title: `${post.title} - Blog Cek Nomor HLR`,

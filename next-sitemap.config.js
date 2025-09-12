@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: process.env.SITE_URL || "https://alatlacak.com",
+  siteUrl: process.env.SITE_URL || "https://www.alatlacak.com",
   generateRobotsTxt: true,
   changefreq: "daily",
   priority: 0.7,
