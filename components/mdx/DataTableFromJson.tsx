@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useState, useEffect, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import React, { useState, useEffect, Suspense, useMemo } from "react";
+import { useSearchParams, usePathname } from "next/navigation";
 import DataTable from "@/components/DataTable";
 import samsung from "@/data/samsung.json";
 import tiktok from "@/data/100-tiktok-indonesia.json";
@@ -91,8 +91,15 @@ const makeImageElement = (src?: string, alt?: string) => {
 
 function DataTableContent({ src }: { src: DatasetKey }) {
   const searchParams = useSearchParams();
+  const pathname = usePathname();
   const [currentPage, setCurrentPage] = useState(1);
   const raw = datasets[src] ?? [];
+
+  // Calculate currentPath using useMemo for stability
+  const currentPath = useMemo(() => {
+    const path = pathname.split('/').pop() || '';
+    return path;
+  }, [pathname]);
 
   // Transform records per-dataset so we can render images (from image_src) and
   // present consistent columns for each platform.
@@ -213,8 +220,6 @@ function DataTableContent({ src }: { src: DatasetKey }) {
         }
       : undefined;
 
-  // Get the current URL path which contains the full slug
-  const currentPath = typeof window !== 'undefined' ? window.location.pathname.split('/').pop() : '';
   
   return (
     <DataTable 
