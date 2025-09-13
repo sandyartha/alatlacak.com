@@ -3,13 +3,16 @@ import { getMdxBySlug } from "@/lib/mdx"
 import { Metadata } from "next"
 import PageLayout from "@/components/layouts/page-layout"
 
+type PageProps = {
+  params: { slug: string }
+  searchParams: { [key: string]: string | string[] | undefined }
+}
+
 const validSlugs = ['about', 'contact', 'privacy-policy']
 
 export async function generateMetadata({
   params,
-}: {
-  params: { slug: string }
-}): Promise<Metadata> {
+}: PageProps): Promise<Metadata> {
   if (!validSlugs.includes(params.slug)) {
     return {}
   }
@@ -37,11 +40,8 @@ export async function generateMetadata({
   }
 }
 
-export default async function StaticPage({
-  params,
-}: {
-  params: { slug: string }
-}) {
+export default async function StaticPage(props: PageProps) {
+  const { params } = props
   if (!validSlugs.includes(params.slug)) {
     notFound()
   }
