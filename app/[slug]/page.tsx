@@ -3,15 +3,13 @@ import { getMdxBySlug } from "@/lib/mdx"
 import { Metadata } from "next"
 import PageLayout from "@/components/layouts/page-layout"
 
-interface PageProps {
-  params: {
-    slug: string
-  }
-}
-
 const validSlugs = ['about', 'contact', 'privacy-policy']
 
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: { slug: string }
+}): Promise<Metadata> {
   if (!validSlugs.includes(params.slug)) {
     return {}
   }
@@ -39,7 +37,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 }
 
-export default async function StaticPage({ params }: PageProps) {
+export default async function StaticPage({
+  params,
+}: {
+  params: { slug: string }
+}) {
   if (!validSlugs.includes(params.slug)) {
     notFound()
   }
@@ -53,7 +55,7 @@ export default async function StaticPage({ params }: PageProps) {
   // Convert slug to title case for display
   const title = params.slug
     .split('-')
-    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+    .map((word: string) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(' ')
 
   return (
