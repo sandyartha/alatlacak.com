@@ -11,13 +11,13 @@ import { notFound } from "next/navigation";
 import DateFormatter from "@/components/date-formatter";
 
 interface PageProps {
-  params: {
+  params: Promise<{
     slug: string;
-  };
-  searchParams: {
+  }>;
+  searchParams: Promise<{
     page?: string;
     q?: string;
-  };
+  }>;
 }
 
 export async function generateStaticParams() {
