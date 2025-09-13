@@ -28,8 +28,8 @@ interface SEOProps {
 }
 
 export function generateMetadata({
-  title = 'PureLanding - Beautiful Shadcn UI Landing Page',
-  description = 'A beautiful landing page built with Shadcn UI, Next.js 15, Tailwind CSS, and Shadcn UI Blocks.',
+  title = 'AlatLacak - Cek Lokasi Nomor HLR & Operator',
+  description = 'Layanan cek nomor HLR untuk menampilkan perkiraan lokasi registrasi kartu SIM dan asal operator di Indonesia.',
   canonical,
   openGraph,
   twitter,
@@ -37,7 +37,7 @@ export function generateMetadata({
 }: SEOProps): Metadata {
   const defaultOpenGraph = {
     type: 'website' as const,
-    url: canonical || 'https://shadcn-landing-page.vercel.app',
+    url: canonical || 'https://www.alatlacak.com',
     title,
     description,
     images: [
@@ -52,8 +52,8 @@ export function generateMetadata({
   };
 
   const defaultTwitter = {
-    handle: '@shadcnui',
-    site: '@shadcnui',
+    handle: '@alatlacak_com',
+    site: '@alatlacak_com',
     cardType: 'summary_large_image' as const,
     ...twitter,
   };

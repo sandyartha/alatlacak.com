@@ -2,6 +2,7 @@
 
 import React, { useMemo, useState, useEffect } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 
@@ -34,6 +35,7 @@ export default function DataTable<T extends GenericRecord>({
 }: DataTableProps<T>) {
   const [query, setQuery] = useState<string>("");
   const [currentPage, setCurrentPage] = useState<number>(1);
+  const router = useRouter();
 
   useEffect(() => {
     setCurrentPage(page);
@@ -55,6 +57,14 @@ export default function DataTable<T extends GenericRecord>({
     );
   }, [data, columns, query, enableSearch]);
 
+  // Redirect to 404 if page is invalid
+  useEffect(() => {
+    const computedTotalPages = totalPages ?? Math.max(1, Math.ceil(filtered.length / pageSize));
+    if (page > computedTotalPages && computedTotalPages > 0 && page > 1) {
+      router.push('/not-found');
+    }
+  }, [page, filtered.length, pageSize, totalPages, router]);
+
   const computedTotalPages = totalPages ?? Math.max(1, Math.ceil(filtered.length / pageSize));
   const safePage = Math.min(Math.max(1, currentPage), computedTotalPages);
 
@@ -72,7 +82,10 @@ export default function DataTable<T extends GenericRecord>({
   })();
 
   const nextHref = (() => {
-    const nextPage = Math.min(computedTotalPages, safePage + 1);
+    if (safePage >= computedTotalPages) {
+      return "#"; // Return hash to prevent navigation when disabled
+    }
+    const nextPage = safePage + 1;
     const params = new URLSearchParams();
     params.set("page", nextPage.toString());
     if (enableSearch && query) params.set("q", query);
@@ -204,14 +217,22 @@ export default function DataTable<T extends GenericRecord>({
           <Button 
             asChild 
             variant="outline" 
-            disabled={safePage === 1}
-            className="hover:bg-muted"
+            disabled={safePage <= 1}
+            className={`${
+              safePage <= 1 
+                ? "bg-gray-100 text-gray-400 cursor-not-allowed opacity-50 border-gray-200" 
+                : "hover:bg-muted"
+            }`}
           >
             <Link 
-              aria-disabled={safePage === 1} 
+              aria-disabled={safePage <= 1} 
               href={prevHref} 
               prefetch={false}
-              className="text-foreground"
+              className={`${
+                safePage <= 1 
+                  ? "pointer-events-none text-gray-400" 
+                  : "text-foreground"
+              }`}
             >
               Sebelumnya
             </Link>
@@ -219,13 +240,18 @@ export default function DataTable<T extends GenericRecord>({
           <Button 
             asChild 
             variant="default" 
-            disabled={safePage === computedTotalPages}
-            className="bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-700 dark:hover:bg-blue-800"
+            disabled={safePage >= computedTotalPages}
+            className={`${
+              safePage >= computedTotalPages 
+                ? "bg-gray-400 text-gray-600 cursor-not-allowed opacity-50" 
+                : "bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-700 dark:hover:bg-blue-800"
+            }`}
           >
             <Link 
-              aria-disabled={safePage === computedTotalPages} 
+              aria-disabled={safePage >= computedTotalPages} 
               href={nextHref} 
               prefetch={false}
+              className={safePage >= computedTotalPages ? "pointer-events-none" : ""}
             >
               Berikutnya
             </Link>

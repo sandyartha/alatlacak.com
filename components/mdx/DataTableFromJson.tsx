@@ -157,7 +157,7 @@ function DataTableContent({ src }: { src: DatasetKey }) {
       const r = parsed.success ? (parsed.data as InstagramRaw) : (r0 as InstagramRaw);
           const rec: ColumnOrderedRecord = {} as ColumnOrderedRecord;
           rec.full_name = r.full_name ?? "";
-          rec.name = r.name ?? "";
+          rec.name = r.name ? `@${r.name}` : "";
           const local = normalizeImageSrc(r.image_src);
           // keep image_src available on the record if needed but primary identifier is full_name
           rec.image_src = local ?? r.image ?? "";

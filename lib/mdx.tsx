@@ -2,15 +2,37 @@ import { MDXRemote } from 'next-mdx-remote/rsc';
 import remarkGfm from 'remark-gfm';
 import rehypeHighlight from 'rehype-highlight';
 import rehypeSlug from 'rehype-slug';
+import fs from 'fs/promises';
+import path from 'path';
+import matter from 'gray-matter';
 import PhoneTable from '@/components/PhoneTable';
 import PhoneTableFromJson from '@/components/mdx/PhoneTableFromJson';
 import DataTableFromJson from '@/components/mdx/DataTableFromJson';
+import type { Post } from '@/types/post';
 
 const components = {
   PhoneTable,
   PhoneTableFromJson,
   DataTableFromJson,
 };
+
+export async function getMdxBySlug(slug: string): Promise<Post | null> {
+  const contentDir = path.join(process.cwd(), 'content');
+  const filePath = path.join(contentDir, `${slug}.mdx`);
+  
+  try {
+    const source = await fs.readFile(filePath, 'utf8');
+    const { data, content } = matter(source);
+    
+    return {
+      ...(data as Omit<Post, 'slug' | 'content'>),
+      slug,
+      content: <MDXContent source={content} />
+    };
+  } catch {
+    return null;
+  }
+}
 
 export async function serializeMDX(source: string) {
   return source;

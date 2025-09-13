@@ -2,7 +2,7 @@ import { getAllPosts } from '@/lib/posts';
 
 export async function GET() {
   const posts = getAllPosts();
-  const siteUrl = process.env.SITE_URL || 'https://shadcn-landing-page.vercel.app';
+  const siteUrl = process.env.SITE_URL || 'https://www.alatlacak.com';
 
   const rssItems = posts
     .map((post) => {

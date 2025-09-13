@@ -31,6 +31,10 @@ const footerLinks = [
     title: "RSS Feed",
     href: "/rss.xml",
   },
+  {
+    title: "Privacy Policy",
+    href: "/privacy-policy",
+  },
 ];
 
 const Footer = () => {
