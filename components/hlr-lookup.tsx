@@ -208,11 +208,11 @@ export default function HLRLookup() {
             <div className="h-[60px] sm:h-16">
               <Input
                 type="text"
-                placeholder="Contoh: 0812xxxxxxx atau +628123-456-789"
+                placeholder="Masukkan nomor disini Ex: 0812xxxxxxx"
                 value={phoneNumber}
                 onChange={handleChange}
                 onKeyDown={handleKeyDown}
-                className="rounded-full border-input dark:border-gray-700 shadow-sm dark:shadow-none px-6 py-4 text-center text-1xl md:text-2xl h-16 placeholder:text-lg md:placeholder:text-2xl focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-600 dark:bg-gray-900"
+                className="rounded-full border-input dark:border-gray-700 shadow-sm dark:shadow-none px-6 py-4 text-center text-1xl md:text-2xl h-16 placeholder:text-lg md:placeholder:text-1xl focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-600 dark:bg-gray-900"
               />
             </div>
             <Button
@@ -324,19 +324,15 @@ export default function HLRLookup() {
             <div className="grid grid-cols-2 gap-2 sm:gap-3 text-sm">
               <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
                 <div className="font-mono text-blue-700 dark:text-blue-400">083121234567</div>
-                <div className="text-gray-700 dark:text-gray-300">AXIS (Surabaya)</div>
               </div>
               <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
                 <div className="font-mono text-blue-700 dark:text-blue-400">+6281534567890</div>
-                <div className="text-gray-700 dark:text-gray-300">Indosat (Jakarta)</div>
               </div>
               <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
                 <div className="font-mono text-blue-700 dark:text-blue-400">085212345678</div>
-                <div className="text-gray-700 dark:text-gray-300">Telkomsel (Bandung)</div>
               </div>
               <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
                 <div className="font-mono text-blue-700 dark:text-blue-400">628982345678</div>
-                <div className="text-gray-700 dark:text-gray-300">Smart (Jakarta)</div>
               </div>
             </div>
           </div>

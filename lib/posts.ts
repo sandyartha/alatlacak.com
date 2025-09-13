@@ -12,6 +12,7 @@ export interface Post {
   tags: string[];
   excerpt: string;
   content: string;
+  preserveSlug?: boolean;
 }
 
 export function getAllPosts(): Post[] {
@@ -40,18 +41,24 @@ export function getAllPosts(): Post[] {
 
 export function getPostBySlug(slug: string): Post | null {
   try {
-    const fullPath = path.join(postsDirectory, `${slug}.mdx`);
+    // Remove any query parameters from the slug
+    const baseSlug = slug.split('?')[0];
+    const fullPath = path.join(postsDirectory, `${baseSlug}.mdx`);
     const fileContents = fs.readFileSync(fullPath, 'utf8');
     const { data, content } = matter(fileContents);
-
+    
+    // Special handling for paginated content
+    const isPaginatedContent = ["daftar-top-tiktok", "daftar-top-youtube", "daftar-top-instagram"].includes(baseSlug);
+    
     return {
-      slug,
+      slug: baseSlug,
       title: data.title,
       date: data.date,
       author: data.author,
       tags: data.tags || [],
       excerpt: data.excerpt,
       content,
+      preserveSlug: isPaginatedContent,
     };
   } catch {
     return null;

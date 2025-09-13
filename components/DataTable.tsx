@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, useEffect } from "react";
+import React, { useMemo, useState, useEffect } from "react";
 import Link from "next/link";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -17,6 +17,8 @@ export interface DataTableProps<T extends GenericRecord> {
   totalPages?: number;
   pageSize?: number; // default 21
   enableSearch?: boolean;
+  headerLabels?: Record<string, string>;
+  platformType?: string; // For platform-specific logic (youtube, tiktok, instagram)
 }
 
 export default function DataTable<T extends GenericRecord>({
@@ -27,6 +29,8 @@ export default function DataTable<T extends GenericRecord>({
   totalPages,
   pageSize = 21,
   enableSearch = true,
+  headerLabels,
+  platformType,
 }: DataTableProps<T>) {
   const [query, setQuery] = useState<string>("");
   const [currentPage, setCurrentPage] = useState<number>(1);
@@ -62,10 +66,9 @@ export default function DataTable<T extends GenericRecord>({
   const prevHref = (() => {
     const nextPage = Math.max(1, safePage - 1);
     const params = new URLSearchParams();
+    params.set("page", nextPage.toString());
     if (enableSearch && query) params.set("q", query);
-    const qs = params.toString();
-    const suffix = qs ? `?${qs}` : "";
-    return `/blog/${slug}?page=${nextPage}${suffix ? '&' + suffix : ''}`;
+    return `/blog/${slug}?${params.toString()}`;
   })();
 
   const nextHref = (() => {
@@ -95,12 +98,14 @@ export default function DataTable<T extends GenericRecord>({
       )}
 
       <div className="overflow-x-auto rounded-lg border bg-background">
-        <table className="min-w-full text-sm">
+        {/* Desktop/table view (hidden on small screens) */}
+        <div className="hidden sm:block">
+          <table className="min-w-full text-sm">
           <thead className="bg-muted/50">
             <tr>
               {columns.map((col) => (
                 <th key={col} className="px-4 py-3 text-left font-medium text-muted-foreground">
-                  {col}
+                  {headerLabels && headerLabels[col] ? headerLabels[col] : col}
                 </th>
               ))}
             </tr>
@@ -109,8 +114,13 @@ export default function DataTable<T extends GenericRecord>({
             {paginated.map((row, idx) => (
               <tr key={idx} className="border-t">
                 {columns.map((col) => (
-                  <td key={col} className="px-4 py-3 whitespace-nowrap">
-                    {String(row[col] ?? "-")}
+                  <td key={col} className={`px-4 py-4 whitespace-nowrap ${col === 'image' ? 'flex items-center justify-center' : ''}`}>
+                    {(() => {
+                      const cell = row[col] ?? "-";
+                      // If it's a valid React element, render it directly (used for images)
+                      if (React.isValidElement(cell)) return cell;
+                      return String(cell);
+                    })()}
                   </td>
                 ))}
               </tr>
@@ -123,7 +133,67 @@ export default function DataTable<T extends GenericRecord>({
               </tr>
             )}
           </tbody>
-        </table>
+          </table>
+        </div>
+
+        {/* Mobile/card view (visible on small screens) */}
+        <div className="sm:hidden">
+          <div className="divide-y">
+            {paginated.map((row, idx) => {
+              // Prefer rendering the image React element if present
+              const imgCell = row["image"];
+              const imageNode = React.isValidElement(imgCell) ? imgCell : null;
+              const title = String(row["full_name"] ?? row["name"] ?? row["title"] ?? "-");
+              // Choose which stat keys to surface on mobile (prioritize followers/subscribers)
+              const mainStatKeys = platformType === "youtube" ? ["subscribers"] : ["followers_count", "followers"];
+              const otherStatKeys = ["views", "likes_count", "posts", "videos"];
+              const allStatKeys = [...mainStatKeys, ...otherStatKeys];
+              const stats = allStatKeys
+                .map((k) => ({ key: k, value: row[k] }))
+                .filter((s) => s.value !== undefined && s.value !== null && String(s.value) !== "-");
+
+              return (
+                <div key={idx} className="p-4">
+                  <div className="flex items-start gap-4">
+                        <div className="shrink-0">{imageNode}</div>
+                        <div className="flex-1">
+                          {/* For YouTube show name then full_name (if present) */}
+                          {platformType === "youtube" ? (
+                            <>
+                              <div className="font-medium">{String(row["full_name"] ?? row["name"] ?? "-")}</div>
+                              {row["name"] && String(row["name"]) !== String(row["full_name"]) && (
+                                <div className="text-sm text-muted-foreground">{String(row["name"])}</div>
+                              )}
+                              <div className="mt-1 text-sm font-medium text-blue-600">
+                                {String(row["subscribers"] ?? "-")} subscribers
+                              </div>
+                            </>
+                          ) : (
+                            <>
+                              <div className="font-medium">{title}</div>
+                              <div className="text-sm text-muted-foreground">{String(row["name"] ?? "")}</div>
+                              <div className="mt-1 text-sm font-medium text-blue-600">
+                                {String(row["followers_count"] ?? row["followers"] ?? "-")} followers
+                              </div>
+                            </>
+                          )}
+                        </div>
+                      </div>
+                  {stats.length > 0 && (
+                    <div className="mt-2 flex flex-wrap gap-2 text-sm text-muted-foreground">
+                      {stats.map((s) => (
+                        <div key={s.key} className="rounded-md bg-muted/10 px-2 py-1">
+                          <span className="font-medium mr-1">{headerLabels && headerLabels[s.key] ? headerLabels[s.key] : s.key}:</span>
+                          <span>{String(s.value)}</span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </div>
       </div>
 
       <div className="mt-4 flex items-center justify-between gap-3">
