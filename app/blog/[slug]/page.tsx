@@ -138,17 +138,17 @@ export default async function BlogPostPage({ params }: PageProps) {
             </article>
 
             {relatedPosts.length > 0 && (
-              <div className="mt-16 border-t border-gray-200 pt-12">
+              <div className="mt-16 border-t border-border pt-12">
                 <div className="text-center mb-8">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-2">Artikel Terkait</h2>
-                  <p className="text-gray-600">Baca artikel lain yang mungkin menarik untuk Anda</p>
+                  <h2 className="text-3xl font-bold mb-2">Artikel Terkait</h2>
+                  <p className="text-muted-foreground">Baca artikel lain yang mungkin menarik untuk Anda</p>
                 </div>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                   {relatedPosts.map((rp) => (
-                    <article key={rp.slug} className="group bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-lg transition-all duration-300 overflow-hidden">
+                    <article key={rp.slug} className="group rounded-lg border border-border hover:border-blue-500/30 hover:shadow-lg hover:shadow-blue-500/5 transition-all duration-300 overflow-hidden bg-card">
                       <div className="p-6">
-                        <div className="flex items-center text-xs text-gray-500 mb-3">
+                        <div className="flex items-center text-xs text-muted-foreground mb-3">
                           <Calendar className="h-3 w-3 mr-1" />
                           <DateFormatter dateString={rp.date} />
                           <span className="mx-2">•</span>
@@ -156,14 +156,14 @@ export default async function BlogPostPage({ params }: PageProps) {
                           <span>{rp.author}</span>
                         </div>
                         
-                        <h3 className="text-lg font-semibold text-gray-900 mb-3 line-clamp-2 group-hover:text-blue-600 transition-colors">
+                        <h3 className="text-lg font-semibold mb-3 line-clamp-2 group-hover:text-blue-500 transition-colors">
                           <Link href={`/blog/${rp.slug}`}>
                             {rp.title}
                           </Link>
                         </h3>
                         
                         {rp.excerpt && (
-                          <p className="text-gray-600 text-sm mb-4 line-clamp-3">
+                          <p className="text-muted-foreground text-sm mb-4 line-clamp-3">
                             {rp.excerpt}
                           </p>
                         )}
@@ -179,7 +179,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                         
                         <Link 
                           href={`/blog/${rp.slug}`}
-                          className="inline-flex items-center text-blue-600 hover:text-blue-800 text-sm font-medium transition-colors"
+                          className="inline-flex items-center text-blue-500 hover:text-blue-400 text-sm font-medium transition-colors"
                         >
                           Baca selengkapnya
                           <svg className="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
