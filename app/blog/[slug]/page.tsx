@@ -4,11 +4,12 @@ import Section from "@/components/section";
 import { getPostBySlug, getAllPosts } from "@/lib/posts";
 import { serializeMDX, MDXContent } from "@/lib/mdx";
 import { Badge } from "@/components/ui/badge";
-import { Calendar, User, Tag, ArrowLeft } from "lucide-react";
+import { Calendar, User, Tag, ArrowLeft, BookOpen, Type } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { notFound } from "next/navigation";
 import DateFormatter from "@/components/date-formatter";
+import { getReadingStats } from "@/lib/reading-time";
 
 interface PageProps {
   params: Promise<{
@@ -96,9 +97,20 @@ export default async function BlogPostPage({ params }: PageProps) {
                   <Calendar className="h-4 w-4" />
                   <DateFormatter dateString={post.date} />
                 </div>
+                <span className="text-muted-foreground/40">•</span>
                 <div className="flex items-center gap-2">
                   <User className="h-4 w-4" />
                   <span>{post.author}</span>
+                </div>
+                <span className="text-muted-foreground/40">•</span>
+                <div className="flex items-center gap-2">
+                  <BookOpen className="h-4 w-4" />
+                  <span>{getReadingStats(post.content).readingTime} menit baca</span>
+                </div>
+                <span className="text-muted-foreground/40">•</span>
+                <div className="flex items-center gap-2">
+                  <Type className="h-4 w-4" />
+                  <span>{getReadingStats(post.content).words.toLocaleString()} kata</span>
                 </div>
               </div>
 
