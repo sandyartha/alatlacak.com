@@ -104,30 +104,30 @@ export default function DataTable<T extends GenericRecord>({
               className="h-11"
             />
           </div>
-          <div className="text-sm text-muted-foreground">
+          <div className="text-sm text-foreground/80">
             Menampilkan {paginated.length} dari {filtered.length} item
           </div>
         </div>
       )}
 
-      <div className="overflow-x-auto rounded-lg border bg-background">
+      <div className="overflow-x-auto rounded-lg border border-border bg-card">
         {/* Desktop/table view (hidden on small screens) */}
         <div className="hidden sm:block">
           <table className="min-w-full text-sm">
           <thead className="bg-muted/50">
             <tr>
               {columns.map((col) => (
-                <th key={col} className="px-4 py-3 text-left font-medium text-muted-foreground">
+                <th key={col} className="px-4 py-3 text-left font-medium text-foreground/90">
                   {headerLabels && headerLabels[col] ? headerLabels[col] : col}
                 </th>
               ))}
             </tr>
           </thead>
-          <tbody>
+          <tbody className="divide-y divide-border">
             {paginated.map((row, idx) => (
-              <tr key={idx} className="border-t">
+              <tr key={idx} className="bg-card hover:bg-muted/50 transition-colors">
                 {columns.map((col) => (
-                  <td key={col} className={`px-4 py-4 whitespace-nowrap ${col === 'image' ? 'flex items-center justify-center' : ''}`}>
+                  <td key={col} className={`px-4 py-4 whitespace-nowrap text-foreground ${col === 'image' ? 'flex items-center justify-center' : ''}`}>
                     {(() => {
                       const cell = row[col] ?? "-";
                       // If it's a valid React element, render it directly (used for images)
@@ -140,7 +140,7 @@ export default function DataTable<T extends GenericRecord>({
             ))}
             {paginated.length === 0 && (
               <tr>
-                <td className="px-4 py-8 text-center text-muted-foreground" colSpan={columns.length}>
+                <td className="px-4 py-8 text-center text-foreground/70 bg-card" colSpan={columns.length}>
                   Tidak ada data
                 </td>
               </tr>
@@ -173,11 +173,11 @@ export default function DataTable<T extends GenericRecord>({
                           {/* For YouTube show name then full_name (if present) */}
                           {platformType === "youtube" ? (
                             <>
-                              <div className="font-medium">{String(row["full_name"] ?? row["name"] ?? "-")}</div>
+                              <div className="font-medium text-foreground">{String(row["full_name"] ?? row["name"] ?? "-")}</div>
                               {row["name"] && String(row["name"]) !== String(row["full_name"]) && (
-                                <div className="text-sm text-muted-foreground">{String(row["name"])}</div>
+                                <div className="text-sm text-foreground/80">{String(row["name"])}</div>
                               )}
-                              <div className="mt-1 text-sm font-medium text-blue-600">
+                              <div className="mt-1 text-sm font-medium text-blue-500 dark:text-blue-400">
                                 {String(row["subscribers"] ?? "-")} subscribers
                               </div>
                             </>
@@ -185,7 +185,7 @@ export default function DataTable<T extends GenericRecord>({
                             <>
                               <div className="font-medium">{title}</div>
                               <div className="text-sm text-muted-foreground">{String(row["name"] ?? "")}</div>
-                              <div className="mt-1 text-sm font-medium text-blue-600">
+                              <div className="mt-1 text-sm font-medium text-blue-500 dark:text-blue-400">
                                 {String(row["followers_count"] ?? row["followers"] ?? "-")} followers
                               </div>
                             </>
@@ -210,7 +210,7 @@ export default function DataTable<T extends GenericRecord>({
       </div>
 
       <div className="mt-4 flex items-center justify-between gap-3">
-        <div className="text-sm text-muted-foreground">
+        <div className="text-sm text-foreground/80">
           Halaman {safePage} dari {computedTotalPages}
         </div>
         <div className="flex gap-2">
@@ -220,8 +220,8 @@ export default function DataTable<T extends GenericRecord>({
             disabled={safePage <= 1}
             className={`${
               safePage <= 1 
-                ? "bg-gray-100 text-gray-400 cursor-not-allowed opacity-50 border-gray-200" 
-                : "hover:bg-muted"
+                ? "opacity-50 cursor-not-allowed" 
+                : "hover:bg-muted/80"
             }`}
           >
             <Link 
@@ -230,8 +230,8 @@ export default function DataTable<T extends GenericRecord>({
               prefetch={false}
               className={`${
                 safePage <= 1 
-                  ? "pointer-events-none text-gray-400" 
-                  : "text-foreground"
+                  ? "pointer-events-none" 
+                  : "text-foreground hover:text-foreground/90"
               }`}
             >
               Sebelumnya
@@ -243,15 +243,15 @@ export default function DataTable<T extends GenericRecord>({
             disabled={safePage >= computedTotalPages}
             className={`${
               safePage >= computedTotalPages 
-                ? "bg-gray-400 text-gray-600 cursor-not-allowed opacity-50" 
-                : "bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-700 dark:hover:bg-blue-800"
+                ? "bg-muted text-muted-foreground hover:bg-muted" 
+                : "bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-500 dark:hover:bg-blue-600"
             }`}
           >
             <Link 
               aria-disabled={safePage >= computedTotalPages} 
               href={nextHref} 
               prefetch={false}
-              className={safePage >= computedTotalPages ? "pointer-events-none" : ""}
+              className={safePage >= computedTotalPages ? "pointer-events-none cursor-not-allowed" : ""}
             >
               Berikutnya
             </Link>
