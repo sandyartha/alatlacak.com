@@ -3,8 +3,18 @@ import { neon } from '@neondatabase/serverless';
 import { checkRateLimit } from '@/lib/rate-limiter';
 import { verifyCaptcha } from '@/lib/captcha';
 
-// Database connection
-const sql = neon(process.env.DATABASE_URL || '');
+// Database connection - lazy initialization
+let sql: any = null;
+
+function getDatabase() {
+  if (!sql) {
+    if (!process.env.DATABASE_URL) {
+      throw new Error('DATABASE_URL environment variable is not set');
+    }
+    sql = neon(process.env.DATABASE_URL);
+  }
+  return sql;
+}
 
 // Utility functions
 function toPrefixString(value: unknown): string {
@@ -65,8 +75,10 @@ export async function OPTIONS(request: NextRequest) {
 export async function POST(request: NextRequest) {
   try {
     // Check database connection
-    if (!process.env.DATABASE_URL) {
-      console.error('DATABASE_URL environment variable is not set');
+    try {
+      getDatabase();
+    } catch (error) {
+      console.error('Database connection error:', error);
       return NextResponse.json(
         { error: 'Database configuration error' },
         { status: 500, headers: getCorsHeaders(request) }
@@ -150,7 +162,7 @@ export async function POST(request: NextRequest) {
     
     for (const tableName of operatorTables) {
       try {
-        const result = await sql.query(`
+        const result = await getDatabase().query(`
           SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
           FROM ${tableName}
           WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
@@ -257,8 +269,10 @@ export async function GET(request: NextRequest) {
   }
 
   // Check database connection
-  if (!process.env.DATABASE_URL) {
-    console.error('DATABASE_URL environment variable is not set');
+  try {
+    getDatabase();
+  } catch (error) {
+    console.error('Database connection error:', error);
     return NextResponse.json(
       { error: 'Database configuration error' },
       { status: 500, headers: getCorsHeaders(request) }
@@ -281,7 +295,7 @@ export async function GET(request: NextRequest) {
     
     for (const tableName of operatorTables) {
       try {
-        const result = await sql.query(`
+        const result = await getDatabase().query(`
           SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
           FROM ${tableName}
           WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
