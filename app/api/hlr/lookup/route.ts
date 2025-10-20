@@ -78,9 +78,13 @@ export async function OPTIONS(request: NextRequest) {
 
 export async function POST(request: NextRequest) {
   try {
-    // Require Stack Auth JWT
+    // Require Stack Auth JWT - accept Authorization header or HttpOnly cookie
     try {
-      await verifyStackAuthToken(request.headers.get('authorization') || undefined);
+      const headerAuth = request.headers.get('authorization') || undefined;
+      const cookieToken = request.cookies.get('sa_session')?.value;
+      const bearerFromCookie = cookieToken ? `Bearer ${cookieToken}` : undefined;
+      const authSource = headerAuth || bearerFromCookie;
+      await verifyStackAuthToken(authSource);
     } catch {
       return NextResponse.json(
         { error: 'Unauthorized' },
@@ -272,9 +276,13 @@ export async function POST(request: NextRequest) {
 }
 
 export async function GET(request: NextRequest) {
-  // Require Stack Auth JWT for GET as well s
+  // Require Stack Auth JWT for GET as well - accept Authorization header or HttpOnly cookie
   try {
-    await verifyStackAuthToken(request.headers.get('authorization') || undefined);
+    const headerAuth = request.headers.get('authorization') || undefined;
+    const cookieToken = request.cookies.get('sa_session')?.value;
+    const bearerFromCookie = cookieToken ? `Bearer ${cookieToken}` : undefined;
+    const authSource = headerAuth || bearerFromCookie;
+    await verifyStackAuthToken(authSource);
   } catch {
     return NextResponse.json(
       { error: 'Unauthorized' },
