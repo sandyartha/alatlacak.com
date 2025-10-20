@@ -168,14 +168,15 @@ export async function POST(request: NextRequest) {
     
     for (const tableName of operatorTables) {
       try {
-        const result = await getDatabase().query(`
+        const result = await getDatabase()`
           SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
           FROM ${tableName}
           WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
           ORDER BY LENGTH(prefix::text) DESC, prefix ASC
-        `);
+        `;
+        const rows = Array.isArray(result) ? result : ((result as any)?.rows ?? []);
         
-        for (const row of result) {
+        for (const row of rows) {
           const prefix = toPrefixString(row.prefix);
           if (!prefix || prefix.length < 3) {
             continue;
@@ -303,14 +304,15 @@ export async function GET(request: NextRequest) {
     
     for (const tableName of operatorTables) {
       try {
-        const result = await getDatabase().query(`
+        const result = await getDatabase()`
           SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
           FROM ${tableName}
           WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
           ORDER BY LENGTH(prefix::text) DESC, prefix ASC
-        `);
+        `;
+        const rows = Array.isArray(result) ? result : ((result as any)?.rows ?? []);
         
-        for (const row of result) {
+        for (const row of rows) {
           const prefix = toPrefixString(row.prefix);
           if (!prefix || prefix.length < 3) {
             continue;
