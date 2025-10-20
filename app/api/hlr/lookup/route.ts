@@ -4,7 +4,7 @@ import { checkRateLimit } from '@/lib/rate-limiter';
 import { verifyCaptcha } from '@/lib/captcha';
 
 // Database connection - lazy initialization
-let sql: any = null;
+let sql: ReturnType<typeof neon> | null = null;
 
 function getDatabase() {
   if (!sql) {
