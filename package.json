@@ -30,7 +30,6 @@
     "dotenv": "^17.2.3",
     "gray-matter": "^4.0.3",
     "lucide-react": "^0.475.0",
-    "jose": "^5.9.6",
     "motion": "^12.4.7",
     "next": "15.1.7",
     "next-mdx-remote": "^5.0.0",

@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { neon } from '@neondatabase/serverless';
 import { checkRateLimit } from '@/lib/rate-limiter';
 import { verifyCaptcha } from '@/lib/captcha';
-import { verifyStackAuthToken } from '@/lib/verifyStackAuth';
+// Stack Auth removed
 
 // Database connection - lazy initialization
 let sql: ReturnType<typeof neon> | null = null;
@@ -78,19 +78,7 @@ export async function OPTIONS(request: NextRequest) {
 
 export async function POST(request: NextRequest) {
   try {
-    // Require Stack Auth JWT - accept Authorization header or HttpOnly cookie
-    try {
-      const headerAuth = request.headers.get('authorization') || undefined;
-      const cookieToken = request.cookies.get('sa_session')?.value;
-      const bearerFromCookie = cookieToken ? `Bearer ${cookieToken}` : undefined;
-      const authSource = headerAuth || bearerFromCookie;
-      await verifyStackAuthToken(authSource);
-    } catch {
-      return NextResponse.json(
-        { error: 'Unauthorized' },
-        { status: 401, headers: getCorsHeaders(request) }
-      );
-    }
+    // Auth removed: public access (rate limited + captcha in production)
 
     // Check database connection
     try {
@@ -276,19 +264,7 @@ export async function POST(request: NextRequest) {
 }
 
 export async function GET(request: NextRequest) {
-  // Require Stack Auth JWT for GET as well - accept Authorization header or HttpOnly cookie
-  try {
-    const headerAuth = request.headers.get('authorization') || undefined;
-    const cookieToken = request.cookies.get('sa_session')?.value;
-    const bearerFromCookie = cookieToken ? `Bearer ${cookieToken}` : undefined;
-    const authSource = headerAuth || bearerFromCookie;
-    await verifyStackAuthToken(authSource);
-  } catch {
-    return NextResponse.json(
-      { error: 'Unauthorized' },
-      { status: 401, headers: getCorsHeaders(request) }
-    );
-  }
+  // Auth removed: public access for GET
 
   const { searchParams } = new URL(request.url);
   const number = searchParams.get('number');
