@@ -4,7 +4,7 @@ import { checkRateLimit } from '@/lib/rate-limiter';
 import { verifyCaptcha } from '@/lib/captcha';
 
 // Database connection
-const sql = neon(process.env.DATABASE_URL!);
+const sql = neon(process.env.DATABASE_URL || '');
 
 // Utility functions
 function toPrefixString(value: unknown): string {
@@ -64,6 +64,15 @@ export async function OPTIONS(request: NextRequest) {
 
 export async function POST(request: NextRequest) {
   try {
+    // Check database connection
+    if (!process.env.DATABASE_URL) {
+      console.error('DATABASE_URL environment variable is not set');
+      return NextResponse.json(
+        { error: 'Database configuration error' },
+        { status: 500, headers: getCorsHeaders(request) }
+      );
+    }
+
     // Rate limiting check
     const rateLimitResult = await checkRateLimit(request, {
       windowMs: 60 * 1000, // 1 minute
@@ -244,6 +253,15 @@ export async function GET(request: NextRequest) {
     return NextResponse.json(
       { error: 'Phone number is required' },
       { status: 400, headers: getCorsHeaders(request) }
+    );
+  }
+
+  // Check database connection
+  if (!process.env.DATABASE_URL) {
+    console.error('DATABASE_URL environment variable is not set');
+    return NextResponse.json(
+      { error: 'Database configuration error' },
+      { status: 500, headers: getCorsHeaders(request) }
     );
   }
 
