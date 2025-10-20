@@ -279,7 +279,7 @@ export default function HLRLookup() {
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
             Masukkan nomor HP untuk mengetahui lokasi dan provider. 
-            Mendukung berbagai format: 08xxx, 62xxx, atau +62xxx
+            Mendukung berbagai format: 08xxx, 62xxx, atau +62xxx.
           </p>
         </div>
 
