@@ -26,7 +26,7 @@ const Navbar = () => {
             className="hidden xs:inline-flex"
             aria-label="Mulai cek nomor"
           >
-            Mulai Cek
+            Cek Lokasi
           </Button>
 
           {/* Mobile Menu */}
