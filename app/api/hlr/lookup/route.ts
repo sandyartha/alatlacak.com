@@ -49,6 +49,7 @@ const getAllowedOrigin = (request: NextRequest): string => {
   const allowedOrigins = [
     'https://www.alatlacak.com',
     'https://alatlacak.com',
+    'https://alatlacak.vercel.app',
     'http://localhost:3000',
     'http://localhost:3001',
     'http://127.0.0.1:3000',

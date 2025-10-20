@@ -5,6 +5,11 @@ export function middleware(request: NextRequest) {
   
   // Check if request is coming from vercel.app domain
   if (hostname === 'alatlacak.vercel.app') {
+    // Skip redirect for API routes to avoid breaking functionality
+    if (request.nextUrl.pathname.startsWith('/api/')) {
+      return NextResponse.next();
+    }
+    
     const url = request.nextUrl.clone();
     url.hostname = 'alatlacak.com';
     url.protocol = 'https:';
