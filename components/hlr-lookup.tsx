@@ -597,7 +597,7 @@ export default function HLRLookup() {
               <li><strong>Batam Bintan Telekomunikasi:</strong> BBT</li>
             </ul>
 
-            <p className="mt-4 text-xs italic text-blue-700 dark:text-blue-400/80">
+            <p className="mt-4 text-xs italic text-blue-800 dark:text-blue-400/80">
               ⚠️ Catatan penting: Informasi yang ditampilkan hanya mencakup data registrasi awal kartu SIM.
               Detail pribadi seperti nama pemilik, alamat, dan lokasi aktual sepenuhnya disimpan oleh masing-masing operator
               dan dijaga kerahasiaannya. Jadi, harap gunakan fitur ini dengan bijak, bukan untuk <em>stalking digital</em> 😇.
