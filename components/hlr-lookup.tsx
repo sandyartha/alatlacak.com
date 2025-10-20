@@ -601,6 +601,7 @@ export default function HLRLookup() {
               ⚠️ Catatan penting: Informasi yang ditampilkan hanya mencakup data registrasi awal kartu SIM.
               Detail pribadi seperti nama pemilik, alamat, dan lokasi aktual sepenuhnya disimpan oleh masing-masing operator
               dan dijaga kerahasiaannya. Jadi, harap gunakan fitur ini dengan bijak, bukan untuk <em>stalking digital</em> 😇.
+            
             </p>
           </div>
         </div>
