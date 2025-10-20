@@ -45,9 +45,6 @@ function normalizeMSISDN(msisdn: string): string {
 }
 
 // Security functions
-function generateCSRFToken(): string {
-  return crypto.randomBytes(32).toString('hex');
-}
 
 function verifyCSRFToken(request: NextRequest): boolean {
   const csrfToken = request.headers.get('x-csrf-token');

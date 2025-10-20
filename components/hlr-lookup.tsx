@@ -266,7 +266,7 @@ export default function HLRLookup() {
       setError("Terjadi kesalahan yang tidak diharapkan");
       setIsLoading(false);
     }
-  }, [phoneNumber, normalizePhoneNumber, validateInput, hlrReady, captchaToken]);
+  }, [phoneNumber, normalizePhoneNumber, validateInput, hlrReady, captchaToken, csrfToken, sessionToken]);
 
   const handleKeyDown = useCallback((e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter" && !isFormDisabled) {
