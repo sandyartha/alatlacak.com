@@ -1,4 +1,4 @@
-# AlatLacak - Next.js 15 + Tailwind CSS 4 Blog & Landing Page
+# AlatLacak - Next.js 15 + Tailwind CSS 4 Blog & Landing Page.
 
 Sebuah website landing page dan blog yang dibangun dengan Next.js 15, Tailwind CSS 4, dan Shadcn UI. Project ini menggunakan App Router dan mendukung MDX untuk konten blog.
 
