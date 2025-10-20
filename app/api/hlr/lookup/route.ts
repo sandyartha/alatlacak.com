@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { neon } from '@neondatabase/serverless';
 import { checkRateLimit } from '@/lib/rate-limiter';
 import { verifyCaptcha } from '@/lib/captcha';
+import { verifyStackAuthToken } from '@/lib/verifyStackAuth';
 
 // Database connection - lazy initialization
 let sql: ReturnType<typeof neon> | null = null;
@@ -77,15 +78,13 @@ export async function OPTIONS(request: NextRequest) {
 
 export async function POST(request: NextRequest) {
   try {
-    // Simplified security check - only block obvious bots
-    const userAgent = request.headers.get('user-agent') || '';
-    const botPatterns = [/curl/i, /wget/i, /python-requests/i, /python-urllib/i, /postman/i, /insomnia/i, /httpie/i];
-    
-    if (botPatterns.some(pattern => pattern.test(userAgent))) {
-      console.warn('Blocked bot access:', { userAgent });
+    // Require Stack Auth JWT
+    try {
+      await verifyStackAuthToken(request.headers.get('authorization') || undefined);
+    } catch {
       return NextResponse.json(
-        { error: 'Access denied' },
-        { status: 403, headers: getCorsHeaders(request) }
+        { error: 'Unauthorized' },
+        { status: 401, headers: getCorsHeaders(request) }
       );
     }
 
@@ -273,15 +272,13 @@ export async function POST(request: NextRequest) {
 }
 
 export async function GET(request: NextRequest) {
-  // Simplified security check - only block obvious bots
-  const userAgent = request.headers.get('user-agent') || '';
-  const botPatterns = [/curl/i, /wget/i, /python-requests/i, /python-urllib/i, /postman/i, /insomnia/i, /httpie/i];
-  
-  if (botPatterns.some(pattern => pattern.test(userAgent))) {
-    console.warn('Blocked bot GET access:', { userAgent });
+  // Require Stack Auth JWT for GET as well
+  try {
+    await verifyStackAuthToken(request.headers.get('authorization') || undefined);
+  } catch {
     return NextResponse.json(
-      { error: 'Access denied' },
-      { status: 403, headers: getCorsHeaders(request) }
+      { error: 'Unauthorized' },
+      { status: 401, headers: getCorsHeaders(request) }
     );
   }
 
