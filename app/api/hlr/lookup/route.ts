@@ -272,7 +272,7 @@ export async function POST(request: NextRequest) {
 }
 
 export async function GET(request: NextRequest) {
-  // Require Stack Auth JWT for GET as well
+  // Require Stack Auth JWT for GET as well s
   try {
     await verifyStackAuthToken(request.headers.get('authorization') || undefined);
   } catch {
