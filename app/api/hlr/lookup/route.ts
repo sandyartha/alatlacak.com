@@ -44,7 +44,30 @@ function normalizeMSISDN(msisdn: string): string {
   return digits;
 }
 
-// Security functions
+// Types for typed Neon query results
+type QueryRow = {
+  prefix: unknown;
+  city?: string | null;
+  provider?: string | null;
+  sim_card?: string | null;
+  province?: string | null;
+  nation?: string | null;
+  latitude?: string | number | null;
+  longitude?: string | number | null;
+};
+
+type NeonQueryResult = QueryRow[] | { rows?: QueryRow[] };
+
+function castRows(result: unknown): Array<Record<string, unknown>> {
+  if (Array.isArray(result)) {
+    return result as Array<Record<string, unknown>>;
+  }
+  if (result && typeof result === 'object' && 'rows' in (result as Record<string, unknown>)) {
+    const rows = (result as { rows?: unknown }).rows;
+    return Array.isArray(rows) ? (rows as Array<Record<string, unknown>>) : [];
+  }
+  return [];
+}
 
 // CORS headers for external usage
 const getAllowedOrigin = (request: NextRequest): string => {
@@ -174,23 +197,23 @@ export async function POST(request: NextRequest) {
           WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
           ORDER BY LENGTH(prefix::text) DESC, prefix ASC
         `;
-        const rows = Array.isArray(result) ? result : ((result as any)?.rows ?? []);
+        const rows = castRows(result);
         
         for (const row of rows) {
-          const prefix = toPrefixString(row.prefix);
+          const prefix = toPrefixString((row as Record<string, unknown>)["prefix"]);
           if (!prefix || prefix.length < 3) {
             continue;
           }
           
           allData.push({
             prefix: prefix,
-            city: row.city ? row.city.trim() : null,
-            provider: row.provider ? row.provider.trim().toUpperCase() : null,
-            sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
-            province: row.province ? row.province.trim() : null,
-            nation: row.nation ? row.nation.trim() : null,
-            latitude: row.latitude ? parseFloat(row.latitude) : null,
-            longitude: row.longitude ? parseFloat(row.longitude) : null,
+            city: typeof (row as any).city === 'string' ? ((row as any).city as string).trim() : null,
+            provider: typeof (row as any).provider === 'string' ? ((row as any).provider as string).trim().toUpperCase() : null,
+            sim_card: typeof (row as any).sim_card === 'string' ? ((row as any).sim_card as string).trim().toUpperCase() : null,
+            province: typeof (row as any).province === 'string' ? ((row as any).province as string).trim() : null,
+            nation: typeof (row as any).nation === 'string' ? ((row as any).nation as string).trim() : null,
+            latitude: (typeof (row as any).latitude === 'string' || typeof (row as any).latitude === 'number') ? Number((row as any).latitude) : null,
+            longitude: (typeof (row as any).longitude === 'string' || typeof (row as any).longitude === 'number') ? Number((row as any).longitude) : null,
             source_file: tableName
           });
         }
@@ -310,23 +333,23 @@ export async function GET(request: NextRequest) {
           WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
           ORDER BY LENGTH(prefix::text) DESC, prefix ASC
         `;
-        const rows = Array.isArray(result) ? result : ((result as any)?.rows ?? []);
+        const rows = castRows(result);
         
         for (const row of rows) {
-          const prefix = toPrefixString(row.prefix);
+          const prefix = toPrefixString((row as Record<string, unknown>)["prefix"]);
           if (!prefix || prefix.length < 3) {
             continue;
           }
           
           allData.push({
             prefix: prefix,
-            city: row.city ? row.city.trim() : null,
-            provider: row.provider ? row.provider.trim().toUpperCase() : null,
-            sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
-            province: row.province ? row.province.trim() : null,
-            nation: row.nation ? row.nation.trim() : null,
-            latitude: row.latitude ? parseFloat(row.latitude) : null,
-            longitude: row.longitude ? parseFloat(row.longitude) : null,
+            city: typeof (row as any).city === 'string' ? ((row as any).city as string).trim() : null,
+            provider: typeof (row as any).provider === 'string' ? ((row as any).provider as string).trim().toUpperCase() : null,
+            sim_card: typeof (row as any).sim_card === 'string' ? ((row as any).sim_card as string).trim().toUpperCase() : null,
+            province: typeof (row as any).province === 'string' ? ((row as any).province as string).trim() : null,
+            nation: typeof (row as any).nation === 'string' ? ((row as any).nation as string).trim() : null,
+            latitude: (typeof (row as any).latitude === 'string' || typeof (row as any).latitude === 'number') ? Number((row as any).latitude) : null,
+            longitude: (typeof (row as any).longitude === 'string' || typeof (row as any).longitude === 'number') ? Number((row as any).longitude) : null,
             source_file: tableName
           });
         }
