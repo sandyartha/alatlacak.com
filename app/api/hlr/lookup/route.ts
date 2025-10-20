@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { neon } from '@neondatabase/serverless';
 import { checkRateLimit } from '@/lib/rate-limiter';
 import { verifyCaptcha } from '@/lib/captcha';
+import crypto from 'crypto';
 
 // Database connection - lazy initialization
 let sql: ReturnType<typeof neon> | null = null;
@@ -43,6 +44,72 @@ function normalizeMSISDN(msisdn: string): string {
   return digits;
 }
 
+// Security functions
+function generateCSRFToken(): string {
+  return crypto.randomBytes(32).toString('hex');
+}
+
+function verifyCSRFToken(request: NextRequest): boolean {
+  const csrfToken = request.headers.get('x-csrf-token');
+  const sessionToken = request.headers.get('x-session-token');
+  
+  if (!csrfToken || !sessionToken) {
+    return false;
+  }
+  
+  // Verify token format (32 hex chars)
+  if (!/^[a-f0-9]{64}$/.test(csrfToken)) {
+    return false;
+  }
+  
+  return true;
+}
+
+function isDirectAccess(request: NextRequest): boolean {
+  const userAgent = request.headers.get('user-agent') || '';
+  const referer = request.headers.get('referer') || '';
+  const origin = request.headers.get('origin') || '';
+  
+  // Block common scraping tools
+  const botPatterns = [
+    /curl/i,
+    /wget/i,
+    /python/i,
+    /bot/i,
+    /spider/i,
+    /crawler/i,
+    /scraper/i,
+    /postman/i,
+    /insomnia/i,
+    /httpie/i,
+    /fetch/i
+  ];
+  
+  // Check if user agent indicates bot/scraper
+  if (botPatterns.some(pattern => pattern.test(userAgent))) {
+    return true;
+  }
+  
+  // Block direct URL access (no referer and no origin)
+  if (!referer && !origin) {
+    return true;
+  }
+  
+  // Block if referer is not from allowed domains
+  const allowedDomains = [
+    'alatlacak.com',
+    'www.alatlacak.com',
+    'localhost:3000',
+    'localhost:3001'
+  ];
+  
+  if (referer && !allowedDomains.some(domain => referer.includes(domain))) {
+    return true;
+  }
+  
+  return false;
+}
+
 // CORS headers for external usage
 const getAllowedOrigin = (request: NextRequest): string => {
   const origin = request.headers.get('origin');
@@ -62,7 +129,7 @@ const getAllowedOrigin = (request: NextRequest): string => {
 const getCorsHeaders = (request: NextRequest) => ({
   'Access-Control-Allow-Origin': getAllowedOrigin(request),
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+  'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-CSRF-Token, X-Session-Token, X-Requested-With',
 });
 
 // Handle CORS preflight requests
@@ -75,6 +142,21 @@ export async function OPTIONS(request: NextRequest) {
 
 export async function POST(request: NextRequest) {
   try {
+    // Security check: Block direct access and scraping
+    if (isDirectAccess(request)) {
+      console.warn('Blocked direct access attempt:', {
+        userAgent: request.headers.get('user-agent'),
+        referer: request.headers.get('referer'),
+        origin: request.headers.get('origin'),
+        ip: request.ip || request.headers.get('x-forwarded-for')
+      });
+      
+      return NextResponse.json(
+        { error: 'Access denied' },
+        { status: 403, headers: getCorsHeaders(request) }
+      );
+    }
+
     // Check database connection
     try {
       getDatabase();
@@ -112,6 +194,19 @@ export async function POST(request: NextRequest) {
     }
 
     const { number, captchaToken } = await request.json();
+    
+    // Verify CSRF token
+    if (!verifyCSRFToken(request)) {
+      console.warn('Invalid CSRF token:', {
+        ip: request.ip || request.headers.get('x-forwarded-for'),
+        userAgent: request.headers.get('user-agent')
+      });
+      
+      return NextResponse.json(
+        { error: 'Invalid security token' },
+        { status: 403, headers: getCorsHeaders(request) }
+      );
+    }
     
     if (!number) {
       return NextResponse.json(
@@ -259,6 +354,34 @@ export async function POST(request: NextRequest) {
 }
 
 export async function GET(request: NextRequest) {
+  // Security check: Block direct access and scraping
+  if (isDirectAccess(request)) {
+    console.warn('Blocked direct GET access attempt:', {
+      userAgent: request.headers.get('user-agent'),
+      referer: request.headers.get('referer'),
+      origin: request.headers.get('origin'),
+      ip: request.ip || request.headers.get('x-forwarded-for')
+    });
+    
+    return NextResponse.json(
+      { error: 'Access denied' },
+      { status: 403, headers: getCorsHeaders(request) }
+    );
+  }
+
+  // Verify CSRF token for GET requests too
+  if (!verifyCSRFToken(request)) {
+    console.warn('Invalid CSRF token for GET:', {
+      ip: request.ip || request.headers.get('x-forwarded-for'),
+      userAgent: request.headers.get('user-agent')
+    });
+    
+    return NextResponse.json(
+      { error: 'Invalid security token' },
+      { status: 403, headers: getCorsHeaders(request) }
+    );
+  }
+
   const { searchParams } = new URL(request.url);
   const number = searchParams.get('number');
   

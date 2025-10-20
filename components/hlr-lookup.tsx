@@ -48,11 +48,33 @@ export default function HLRLookup() {
   const [isFormDisabled, setIsFormDisabled] = useState(false);
   const [showResult, setShowResult] = useState(false);
   const [captchaToken, setCaptchaToken] = useState<string | null>(null);
+  const [csrfToken, setCsrfToken] = useState<string | null>(null);
+  const [sessionToken, setSessionToken] = useState<string | null>(null);
 
   // Prevent hydration mismatch by ensuring component is mounted on client
   useEffect(() => {
     setIsMounted(true);
   }, []);
+
+  // Fetch CSRF token on component mount
+  useEffect(() => {
+    const fetchCSRFToken = async () => {
+      try {
+        const response = await fetch('/api/csrf');
+        if (response.ok) {
+          const data = await response.json();
+          setCsrfToken(data.csrfToken);
+          setSessionToken(data.sessionToken);
+        }
+      } catch (error) {
+        console.error('Failed to fetch CSRF token:', error);
+      }
+    };
+
+    if (isMounted) {
+      fetchCSRFToken();
+    }
+  }, [isMounted]);
 
   // Load Turnstile script only in production
   useEffect(() => {
@@ -200,7 +222,12 @@ export default function HLRLookup() {
       try {
         const resp = await fetch('/api/hlr/lookup', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 
+            'Content-Type': 'application/json',
+            'X-CSRF-Token': csrfToken || '',
+            'X-Session-Token': sessionToken || '',
+            'X-Requested-With': 'XMLHttpRequest'
+          },
           body: JSON.stringify({ 
             number: normalizedNumber,
             captchaToken: captchaToken 
