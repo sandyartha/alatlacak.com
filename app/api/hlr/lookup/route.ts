@@ -156,15 +156,12 @@ export async function OPTIONS(request: NextRequest) {
 
 export async function POST(request: NextRequest) {
   try {
-    // Security check: Block direct access and scraping
-    if (isDirectAccess(request)) {
-      console.warn('Blocked direct access attempt:', {
-        userAgent: request.headers.get('user-agent'),
-        referer: request.headers.get('referer'),
-        origin: request.headers.get('origin'),
-        ip: request.ip || request.headers.get('x-forwarded-for')
-      });
-      
+    // Simplified security check - only block obvious bots
+    const userAgent = request.headers.get('user-agent') || '';
+    const botPatterns = [/curl/i, /wget/i, /python-requests/i, /python-urllib/i, /postman/i, /insomnia/i, /httpie/i];
+    
+    if (botPatterns.some(pattern => pattern.test(userAgent))) {
+      console.warn('Blocked bot access:', { userAgent });
       return NextResponse.json(
         { error: 'Access denied' },
         { status: 403, headers: getCorsHeaders(request) }
@@ -208,19 +205,6 @@ export async function POST(request: NextRequest) {
     }
 
     const { number, captchaToken } = await request.json();
-    
-    // Verify CSRF token
-    if (!verifyCSRFToken(request)) {
-      console.warn('Invalid CSRF token:', {
-        ip: request.ip || request.headers.get('x-forwarded-for'),
-        userAgent: request.headers.get('user-agent')
-      });
-      
-      return NextResponse.json(
-        { error: 'Invalid security token' },
-        { status: 403, headers: getCorsHeaders(request) }
-      );
-    }
     
     if (!number) {
       return NextResponse.json(
@@ -368,30 +352,14 @@ export async function POST(request: NextRequest) {
 }
 
 export async function GET(request: NextRequest) {
-  // Security check: Block direct access and scraping
-  if (isDirectAccess(request)) {
-    console.warn('Blocked direct GET access attempt:', {
-      userAgent: request.headers.get('user-agent'),
-      referer: request.headers.get('referer'),
-      origin: request.headers.get('origin'),
-      ip: request.ip || request.headers.get('x-forwarded-for')
-    });
-    
+  // Simplified security check - only block obvious bots
+  const userAgent = request.headers.get('user-agent') || '';
+  const botPatterns = [/curl/i, /wget/i, /python-requests/i, /python-urllib/i, /postman/i, /insomnia/i, /httpie/i];
+  
+  if (botPatterns.some(pattern => pattern.test(userAgent))) {
+    console.warn('Blocked bot GET access:', { userAgent });
     return NextResponse.json(
       { error: 'Access denied' },
-      { status: 403, headers: getCorsHeaders(request) }
-    );
-  }
-
-  // Verify CSRF token for GET requests too
-  if (!verifyCSRFToken(request)) {
-    console.warn('Invalid CSRF token for GET:', {
-      ip: request.ip || request.headers.get('x-forwarded-for'),
-      userAgent: request.headers.get('user-agent')
-    });
-    
-    return NextResponse.json(
-      { error: 'Invalid security token' },
       { status: 403, headers: getCorsHeaders(request) }
     );
   }
