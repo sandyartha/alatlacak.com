@@ -2,7 +2,6 @@ import { NextRequest, NextResponse } from 'next/server';
 import { neon } from '@neondatabase/serverless';
 import { checkRateLimit } from '@/lib/rate-limiter';
 import { verifyCaptcha } from '@/lib/captcha';
-import crypto from 'crypto';
 
 // Database connection - lazy initialization
 let sql: ReturnType<typeof neon> | null = null;
