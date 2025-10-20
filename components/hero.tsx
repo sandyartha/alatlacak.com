@@ -13,7 +13,7 @@ const Hero = () => {
             Layanan Cek Lokasi Nomor HLR Indonesia 🚩
           </Badge>
           <h1 className="mt-6 text-[2rem] xs:text-[2.5rem] sm:text-[3rem] md:text-[3.5rem] font-bold leading-[1.2] tracking-tight">
-            Lacak Lokasi Nomor Telepon Berdasarkan HLR
+            Lacak Lokasi Nomor Telepon Berdasarkan HLR Indonesia
           </h1>
           <p className="mt-6 max-w-[60ch] xs:text-lg">
             Lacak perkiraan lokasi kartu SIM dan asal operator melalui data HLR.

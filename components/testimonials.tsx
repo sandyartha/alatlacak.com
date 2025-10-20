@@ -64,9 +64,9 @@ const testimonials = [
 const Testimonials = () => (
   <div id="testimonials" className="flex justify-center items-center py-20">
     <div className="h-full w-full">
-      <h3 className="mb-12 text-4xl md:text-5xl font-bold text-center tracking-tight px-6">
+      <h2 className="mb-12 text-4xl md:text-5xl font-bold text-center tracking-tight px-6">
         Testimoni Pengguna
-      </h3>
+      </h2>
       <div className="relative">
         <div className="z-10 absolute left-0 inset-y-0 w-[15%] bg-linear-to-r from-background to-transparent" />
         <div className="z-10 absolute right-0 inset-y-0 w-[15%] bg-linear-to-l from-background to-transparent" />

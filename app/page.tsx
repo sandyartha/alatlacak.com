@@ -11,8 +11,8 @@ export async function generateMetadata({ segment }: { segment: string | undefine
   // If this is home page
   if (!segment) {
     return {
-      title: "AlatLacak.com - Cek Lokasi Nomor & HLR, Operator",
-      description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi alamat lengkap tentang nomor telepon seluler di Indonesia.",
+      title: "Lacak Nomor HP | Cari Lokasi HLR, All Operator | AlatLacak.com",
+      description: "Lacak nomor HP semua operator. Cek lokasi HLR, kode area, dan provider dengan mudah melacak SIM dengan cepat, akurat, dan gratis!",
       alternates: {
         canonical: "https://www.alatlacak.com",
       },
@@ -20,7 +20,7 @@ export async function generateMetadata({ segment }: { segment: string | undefine
         title: "Alat Lacak - Cek Lokasi Nomor & HLR, Operator",
         description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi alamat lengkap tentang nomor telepon seluler di Indonesia.",
         url: "https://alatlacak.com",
-        siteName: "Alat Lacak",
+        siteName: "AlatLacak.com",
         locale: "id_ID",
         type: "website",
       },

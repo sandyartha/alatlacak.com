@@ -20,8 +20,8 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Alat Lacak",
-    url: "https://alatlacak.com",
+    name: "Lacak Nomor HP | Cek Posisi HLR Lookup dengan AlatLacak.com",
+    url: "https://www.alatlacak.com",
     description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi alamat lengkap tentang nomor telepon seluler di Indonesia.",
     potentialAction: {
       "@type": "SearchAction",
@@ -33,8 +33,8 @@ export default function Home() {
     },
     creator: {
       "@type": "Organization",
-      name: "Alat Lacak",
-      url: "https://alatlacak.com",
+      name: "Alat Lacak Lokasi Nomor HLR",
+      url: "https://www.alatlacak.com",
       logo: {
         "@type": "ImageObject",
         url: "https://www.alatlacak.com/android-chrome-512x512.png"
@@ -54,9 +54,9 @@ export default function Home() {
         {/* Artikel Terbaru */}
         <Section id="blog" background="muted">
           <div className="text-center mb-12">
-            <h3 className="text-3xl xs:text-4xl sm:text-5xl font-bold tracking-tight">
+            <h2 className="text-3xl xs:text-4xl sm:text-5xl font-bold tracking-tight">
               Artikel Terbaru
-            </h3>
+            </h2>
             <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
               Dapatkan update seputar cek nomor HLR, cek lokasi nomor, asal operator,
               dan penggunaan layanan yang efektif.

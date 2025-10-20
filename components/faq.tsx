@@ -53,9 +53,9 @@ const FAQ = () => {
       className="min-h-screen flex items-center justify-center px-6 py-12 xs:py-20"
     >
       <div className="max-w-(--breakpoint-lg)">
-        <h3 className="text-3xl xs:text-4xl md:text-5xl leading-[1.15]! font-bold tracking-tight text-center">
+        <h2 className="text-3xl xs:text-4xl md:text-5xl leading-[1.15]! font-bold tracking-tight text-center">
           Pertanyaan yang Sering Diajukan
-        </h3>
+        </h2>
         <p className="mt-3 xs:text-lg text-center text-muted-foreground">
           Jawaban singkat seputar layanan cek nomor HLR dan lokasi kartu SIM.
         </p>
@@ -66,9 +66,9 @@ const FAQ = () => {
               <div className="h-8 w-8 xs:h-10 xs:w-10 flex items-center justify-center rounded-full bg-accent">
                 <Icon className="h-4 w-4 xs:h-6 xs:w-6" />
               </div>
-              <div className="mt-3 mb-2 flex items-start gap-2 text-lg xs:text-[1.35rem] font-semibold tracking-tight">
-                <span>{question}</span>
-              </div>
+              <h3 className="mt-3 mb-2 flex items-start gap-2 text-lg xs:text-[1.35rem] font-semibold tracking-tight">
+                {question}
+              </h3>
               <p className="text-sm xs:text-base">{answer}</p>
             </div>
           ))}

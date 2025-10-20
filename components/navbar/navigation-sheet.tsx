@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle, SheetDescription } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
 import { Logo } from "./logo";
 import { NavMenu } from "./nav-menu";
@@ -19,6 +19,13 @@ export const NavigationSheet = () => {
         </Button>
       </SheetTrigger>
       <SheetContent>
+        <SheetHeader>
+          <SheetTitle className="sr-only">Menu Navigasi</SheetTitle>
+          <SheetDescription className="sr-only">
+            Menu navigasi utama untuk mengakses halaman-halaman website
+          </SheetDescription>
+        </SheetHeader>
+        
         <Logo />
         <NavMenu orientation="vertical" className="mt-12" />
 

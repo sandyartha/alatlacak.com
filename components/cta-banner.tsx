@@ -26,9 +26,9 @@ export default function CTABanner() {
           )}
         />
         <div className="relative z-0 flex flex-col gap-3">
-          <h3 className="text-3xl md:text-4xl font-semibold">
+          <h2 className="text-3xl md:text-4xl font-semibold">
             Mulai cek nomor HLR sekarang 
-          </h3>
+          </h2>
           <p className="mt-2 text-base md:text-lg">
             Dapatkan informasi asal operator dan perkiraan lokasi registrasi SIM.
             Transparan, cepat, dan ramah privasi.

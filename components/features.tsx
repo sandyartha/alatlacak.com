@@ -50,9 +50,9 @@ const features = [
 const Features = () => {
   return (
     <div id="features" className="w-full py-12 xs:py-20 px-6">
-      <h3 className="text-3xl xs:text-4xl sm:text-5xl font-bold tracking-tight text-center">
+      <h2 className="text-3xl xs:text-4xl sm:text-5xl font-bold tracking-tight text-center">
         Keunggulan Layanan Kami
-      </h3>
+      </h2>
       <div className="w-full max-w-(--breakpoint-lg) mx-auto mt-10 sm:mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {features.map((feature) => (
           <div
@@ -62,7 +62,7 @@ const Features = () => {
             <div className="mb-3 h-10 w-10 flex items-center justify-center bg-muted rounded-full">
               <feature.icon className="h-6 w-6" />
             </div>
-            <span className="text-lg font-semibold">{feature.title}</span>
+            <h3 className="text-lg font-semibold">{feature.title}</h3>
             <p className="mt-1 text-foreground/80 text-[15px]">
               {feature.description}
             </p>

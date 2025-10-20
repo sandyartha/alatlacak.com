@@ -1,112 +1,359 @@
-import { NextResponse } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
+import { neon } from '@neondatabase/serverless';
+import { checkRateLimit } from '@/lib/rate-limiter';
+import { verifyCaptcha } from '@/lib/captcha';
 
-type HLREntry = {
-  prefix: number;
-  prefix_2?: number;
-  city: string;
-  province?: string;
-  country: string;
-  sim_card: string;
-  provider: string;
-};
+// Database connection
+const sql = neon(process.env.DATABASE_URL!);
 
-function normalizePhoneNumber(input: string): string {
-  let cleaned = input.replace(/[^\d+]/g, "");
-  if (cleaned.startsWith("+")) cleaned = cleaned.substring(1);
-  if (cleaned.startsWith("62")) cleaned = "0" + cleaned.substring(2);
-  else if (cleaned.startsWith("8")) cleaned = "0" + cleaned;
-  return cleaned;
+// Utility functions
+function toPrefixString(value: unknown): string {
+  let s = String(value).trim();
+  if (/^[0-9]+\.0+$/.test(s)) {
+    s = s.split(".")[0];
+  }
+  return s.replace(/[^0-9]/g, "");
 }
 
-function findHlrInfo(hlrData: Record<string, HLREntry[]>, number: string) {
-  const cleaned = normalizePhoneNumber(number);
-  if (!/^08\d{8,11}$/.test(cleaned)) {
-    return { ok: false as const, reason: 'invalid_format' };
+function normalizeMSISDN(msisdn: string): string {
+  const digits = (msisdn || "").replace(/\D/g, "");
+  if (!digits) {
+    return "";
   }
-  const msisdn = cleaned.substring(1);
-  let bestMatch: HLREntry | null = null;
-  let bestMatchLength = -1;
-  for (const entries of Object.values(hlrData)) {
-    for (const entry of entries) {
-      const startPrefix = String(entry.prefix);
-      const endPrefix = String(entry.prefix_2 ?? entry.prefix);
-      const candidate = msisdn.slice(0, startPrefix.length);
-      if (candidate.length !== startPrefix.length) continue;
-      if (entry.prefix_2 && startPrefix.length === endPrefix.length) {
-        const candNum = Number(candidate);
-        if (candNum >= entry.prefix && candNum <= (entry.prefix_2 as number)) {
-          if (startPrefix.length > bestMatchLength) {
-            bestMatch = entry;
-            bestMatchLength = startPrefix.length;
+  
+  if (digits.startsWith("62")) {
+    return "0" + digits.substring(2);
+  }
+  if (digits.startsWith("0")) {
+    return digits;
+  }
+  if (digits.length >= 9 && digits[0] !== "0") {
+    return "0" + digits;
+  }
+  return digits;
+}
+
+// CORS headers for external usage
+const getAllowedOrigin = (request: NextRequest): string => {
+  const origin = request.headers.get('origin');
+  const allowedOrigins = [
+    'https://www.alatlacak.com',
+    'https://alatlacak.com',
+    'http://localhost:3000',
+    'http://localhost:3001',
+    'http://127.0.0.1:3000',
+    'http://192.168.1.13:3000'
+  ];
+  
+  return allowedOrigins.includes(origin || '') ? (origin || '') : 'null';
+};
+
+const getCorsHeaders = (request: NextRequest) => ({
+  'Access-Control-Allow-Origin': getAllowedOrigin(request),
+  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+});
+
+// Handle CORS preflight requests
+export async function OPTIONS(request: NextRequest) {
+  return new NextResponse(null, {
+    status: 200,
+    headers: getCorsHeaders(request),
+  });
+}
+
+export async function POST(request: NextRequest) {
+  try {
+    // Rate limiting check
+    const rateLimitResult = await checkRateLimit(request, {
+      windowMs: 60 * 1000, // 1 minute
+      maxRequests: 5, // 5 requests per minute for HLR lookup
+    });
+
+    if (!rateLimitResult.allowed) {
+      return NextResponse.json(
+        { 
+          error: 'Too many requests. Please try again later.',
+          retryAfter: Math.ceil((rateLimitResult.resetTime - Date.now()) / 1000)
+        },
+        { 
+          status: 429, 
+          headers: {
+            ...getCorsHeaders(request),
+            'Retry-After': Math.ceil((rateLimitResult.resetTime - Date.now()) / 1000).toString(),
+            'X-RateLimit-Limit': '5',
+            'X-RateLimit-Remaining': '0',
+            'X-RateLimit-Reset': rateLimitResult.resetTime.toString()
           }
         }
-      } else if (candidate === startPrefix) {
-        if (startPrefix.length > bestMatchLength) {
-          bestMatch = entry;
-          bestMatchLength = startPrefix.length;
+      );
+    }
+
+    const { number, captchaToken } = await request.json();
+    
+    if (!number) {
+      return NextResponse.json(
+        { error: 'Phone number is required' },
+        { status: 400, headers: getCorsHeaders(request) }
+      );
+    }
+
+    // Verify captcha only in production
+    const isProduction = process.env.NODE_ENV === 'production';
+    const hasSecretKey = !!process.env.TURNSTILE_SECRET_KEY;
+    
+    // Check if we're in production and have the secret key
+    if (isProduction && hasSecretKey) {
+      // In production, verify captcha token
+      if (!captchaToken) {
+        return NextResponse.json(
+          { error: 'Captcha token is required' },
+          { status: 400, headers: getCorsHeaders(request) }
+        );
+      }
+      
+      if (!(await verifyCaptcha(captchaToken))) {
+        return NextResponse.json(
+          { error: 'Captcha verification failed' },
+          { status: 400, headers: getCorsHeaders(request) }
+        );
+      }
+    } else if (isProduction && !hasSecretKey) {
+      // Production but no secret key - log warning but allow request
+      console.warn('TURNSTILE_SECRET_KEY not set in production - allowing request without captcha');
+    } else {
+      // Development mode - skip captcha verification
+      console.log('Development mode: Skipping captcha verification');
+    }
+
+    // Direct database query without cache
+    const normalized = normalizeMSISDN(number);
+    if (!normalized) {
+      return NextResponse.json(
+        { error: 'Invalid phone number' },
+        { status: 400, headers: getCorsHeaders(request) }
+      );
+    }
+
+    // Get all data from all operator tables (like example.py)
+    const allData = [];
+    const operatorTables = ['axis', 'indosat', 'smartfren', 'telkomsel', 'tri', 'xl'];
+    
+    for (const tableName of operatorTables) {
+      try {
+        const result = await sql.query(`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM ${tableName}
+          WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
+          ORDER BY LENGTH(prefix::text) DESC, prefix ASC
+        `);
+        
+        for (const row of result) {
+          const prefix = toPrefixString(row.prefix);
+          if (!prefix || prefix.length < 3) {
+            continue;
+          }
+          
+          allData.push({
+            prefix: prefix,
+            city: row.city ? row.city.trim() : null,
+            provider: row.provider ? row.provider.trim().toUpperCase() : null,
+            sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+            province: row.province ? row.province.trim() : null,
+            nation: row.nation ? row.nation.trim() : null,
+            latitude: row.latitude ? parseFloat(row.latitude) : null,
+            longitude: row.longitude ? parseFloat(row.longitude) : null,
+            source_file: tableName
+          });
+        }
+      } catch (error) {
+        console.log(`Error querying table ${tableName}:`, error instanceof Error ? error.message : String(error));
+        continue;
+      }
+    }
+    
+    allData.sort((a, b) => b.prefix.length - a.prefix.length);
+
+    // Find best match
+    const candidates = [normalized];
+    if (normalized.startsWith("0")) {
+      candidates.push(normalized.substring(1));
+    }
+
+    let best = null;
+    let bestLen = -1;
+    
+    for (const row of allData) {
+      const p = row.prefix;
+      if (!p) {
+        continue;
+      }
+      
+      for (const cand of candidates) {
+        if (cand.startsWith(p)) {
+          if (p.length > bestLen) {
+            best = row;
+            bestLen = p.length;
+          }
+          break;
         }
       }
     }
-  }
-  if (!bestMatch) return { ok: false as const, reason: 'not_found' };
-  return {
-    ok: true as const,
-    cleaned,
-    provider: bestMatch.provider,
-    location: `${bestMatch.city}, ${bestMatch.province ?? 'Unknown'}`,
-    description: bestMatch.sim_card,
-  };
-}
 
-export async function POST(req: Request) {
-  try {
-    const body = await req.json().catch(() => ({}));
-    const inputNumber = String(body.number ?? '');
-    if (!inputNumber) {
-      return NextResponse.json({ error: 'missing_number' }, { status: 400 });
+    if (!best) {
+      return NextResponse.json(
+        { 
+          error: 'HLR data not found',
+          reason: 'not_found'
+        },
+        { status: 404, headers: getCorsHeaders(request) }
+      );
     }
 
-    // Build HLR data inline from data/hlr/ (non-public folder)
-    const axis = (await import('../../../../data/hlr/axis-1.json')).default as HLREntry[];
-    const indosat = (await import('../../../../data/hlr/indosat-1.json')).default as HLREntry[];
-    const smartfren = [
-      ...(await import('../../../../data/hlr/smartfren-1.json')).default as HLREntry[],
-      ...(await import('../../../../data/hlr/smartfren-2.json')).default as HLREntry[],
-    ];
-    const telkomsel = (await import('../../../../data/hlr/telkomsel-1.json')).default as HLREntry[];
-    const tri = (await import('../../../../data/hlr/tri-1.json')).default as HLREntry[];
-    const xl = (await import('../../../../data/hlr/xl-1.json')).default as HLREntry[];
-
-    const hlrData: Record<string, HLREntry[]> = {
-      axis,
-      indosat,
-      smartfren,
-      telkomsel,
-      tri,
-      xl,
+    const response = {
+      number: number,
+      status: 'active',
+      rawData: {
+        city: best.city,
+        province: best.province,
+        nation: best.nation,
+        provider: best.provider,
+        sim_card: best.sim_card,
+        latitude: best.latitude,
+        longitude: best.longitude
+      }
     };
 
-    const result = findHlrInfo(hlrData, inputNumber);
-    if (!result.ok) {
-      const status = result.reason === 'invalid_format' ? 400 : 404;
-      return NextResponse.json({ status: 'error', reason: result.reason }, { status });
+    return NextResponse.json(response, { headers: getCorsHeaders(request) });
+    
+  } catch (error) {
+    console.error('Error in HLR lookup API:', error);
+    
+    return NextResponse.json(
+      { error: 'Internal server error' },
+      { status: 500, headers: getCorsHeaders(request) }
+    );
+  }
+}
+
+export async function GET(request: NextRequest) {
+  const { searchParams } = new URL(request.url);
+  const number = searchParams.get('number');
+  
+  if (!number) {
+    return NextResponse.json(
+      { error: 'Phone number is required' },
+      { status: 400, headers: getCorsHeaders(request) }
+    );
+  }
+
+  try {
+    // Direct database query without cache
+    const normalized = normalizeMSISDN(number);
+    if (!normalized) {
+      return NextResponse.json(
+        { error: 'Invalid phone number' },
+        { status: 400, headers: getCorsHeaders(request) }
+      );
     }
 
-    return NextResponse.json({
-      status: 'ok',
-      number: result.cleaned,
-      provider: result.provider,
-      location: result.location,
-      description: result.description,
-    });
-  } catch (error: unknown) {
-    const errorMessage = error instanceof Error 
-      ? error.message 
-      : typeof error === 'object' && error !== null && 'message' in error 
-        ? String((error as Record<string, unknown>).message)
-        : String(error);
+    // Get all data from all operator tables (like example.py)
+    const allData = [];
+    const operatorTables = ['axis', 'indosat', 'smartfren', 'telkomsel', 'tri', 'xl'];
     
-    console.error('HLR lookup API error:', errorMessage);
-    return NextResponse.json({ error: 'internal_error' }, { status: 500 });
+    for (const tableName of operatorTables) {
+      try {
+        const result = await sql.query(`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM ${tableName}
+          WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
+          ORDER BY LENGTH(prefix::text) DESC, prefix ASC
+        `);
+        
+        for (const row of result) {
+          const prefix = toPrefixString(row.prefix);
+          if (!prefix || prefix.length < 3) {
+            continue;
+          }
+          
+          allData.push({
+            prefix: prefix,
+            city: row.city ? row.city.trim() : null,
+            provider: row.provider ? row.provider.trim().toUpperCase() : null,
+            sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+            province: row.province ? row.province.trim() : null,
+            nation: row.nation ? row.nation.trim() : null,
+            latitude: row.latitude ? parseFloat(row.latitude) : null,
+            longitude: row.longitude ? parseFloat(row.longitude) : null,
+            source_file: tableName
+          });
+        }
+      } catch (error) {
+        console.log(`Error querying table ${tableName}:`, error instanceof Error ? error.message : String(error));
+        continue;
+      }
+    }
+    
+    allData.sort((a, b) => b.prefix.length - a.prefix.length);
+
+    // Find best match
+    const candidates = [normalized];
+    if (normalized.startsWith("0")) {
+      candidates.push(normalized.substring(1));
+    }
+
+    let best = null;
+    let bestLen = -1;
+    
+    for (const row of allData) {
+      const p = row.prefix;
+      if (!p) {
+        continue;
+      }
+      
+      for (const cand of candidates) {
+        if (cand.startsWith(p)) {
+          if (p.length > bestLen) {
+            best = row;
+            bestLen = p.length;
+          }
+          break;
+        }
+      }
+    }
+
+    if (!best) {
+      return NextResponse.json(
+        { 
+          error: 'HLR data not found',
+          reason: 'not_found'
+        },
+        { status: 404, headers: getCorsHeaders(request) }
+      );
+    }
+
+    const response = {
+      number: number,
+      status: 'active',
+      rawData: {
+        city: best.city,
+        province: best.province,
+        nation: best.nation,
+        provider: best.provider,
+        sim_card: best.sim_card,
+        latitude: best.latitude,
+        longitude: best.longitude
+      }
+    };
+
+    return NextResponse.json(response, { headers: getCorsHeaders(request) });
+    
+  } catch (error) {
+    console.error('Error in HLR lookup API:', error);
+    
+    return NextResponse.json(
+      { error: 'Internal server error' },
+      { status: 500, headers: getCorsHeaders(request) }
+    );
   }
 }
