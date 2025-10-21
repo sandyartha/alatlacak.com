@@ -48,33 +48,13 @@ export default function HLRLookup() {
   const [isFormDisabled, setIsFormDisabled] = useState(false);
   const [showResult, setShowResult] = useState(false);
   const [captchaToken, setCaptchaToken] = useState<string | null>(null);
-  const [csrfToken, setCsrfToken] = useState<string | null>(null);
-  const [sessionToken, setSessionToken] = useState<string | null>(null);
 
   // Prevent hydration mismatch by ensuring component is mounted on client
   useEffect(() => {
     setIsMounted(true);
   }, []);
 
-  // Fetch CSRF token on component mount
-  useEffect(() => {
-    const fetchCSRFToken = async () => {
-      try {
-        const response = await fetch('/api/csrf');
-        if (response.ok) {
-          const data = await response.json();
-          setCsrfToken(data.csrfToken);
-          setSessionToken(data.sessionToken);
-        }
-      } catch (error) {
-        console.error('Failed to fetch CSRF token:', error);
-      }
-    };
-
-    if (isMounted) {
-      fetchCSRFToken();
-    }
-  }, [isMounted]);
+  // CSRF token not needed - removed CSRF API
 
   // Load Turnstile script only in production
   useEffect(() => {
@@ -224,10 +204,8 @@ export default function HLRLookup() {
           method: 'POST',
           headers: { 
             'Content-Type': 'application/json',
-            'X-CSRF-Token': csrfToken || '',
-            'X-Session-Token': sessionToken || '',
             'X-Requested-With': 'XMLHttpRequest',
-            'X-API-Key': process.env.NEXT_PUBLIC_API_SECRET_KEY || ''
+            'X-API-Key': process.env.NEXT_PUBLIC_API_SECRET_KEY || 'dev-key'
           },
           body: JSON.stringify({ 
             number: normalizedNumber,
@@ -267,7 +245,7 @@ export default function HLRLookup() {
       setError("Terjadi kesalahan yang tidak diharapkan");
       setIsLoading(false);
     }
-  }, [phoneNumber, normalizePhoneNumber, validateInput, hlrReady, captchaToken, csrfToken, sessionToken]);
+  }, [phoneNumber, normalizePhoneNumber, validateInput, hlrReady, captchaToken]);
 
   const handleKeyDown = useCallback((e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter" && !isFormDisabled) {

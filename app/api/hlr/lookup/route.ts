@@ -2,7 +2,6 @@ import { NextRequest, NextResponse } from 'next/server';
 import { neon } from '@neondatabase/serverless';
 import { checkRateLimit } from '@/lib/rate-limiter';
 import { verifyCaptcha } from '@/lib/captcha';
-// Stack Auth removed
 
 // Database connection - lazy initialization
 let sql: ReturnType<typeof neon> | null = null;
@@ -44,31 +43,6 @@ function normalizeMSISDN(msisdn: string): string {
   return digits;
 }
 
-// Types for typed Neon query results
-
-function castRows(result: unknown): Array<Record<string, unknown>> {
-  if (Array.isArray(result)) {
-    return result as Array<Record<string, unknown>>;
-  }
-  if (result && typeof result === 'object' && 'rows' in (result as Record<string, unknown>)) {
-    const rows = (result as { rows?: unknown }).rows;
-    return Array.isArray(rows) ? (rows as Array<Record<string, unknown>>) : [];
-  }
-  return [];
-}
-
-function getStr(row: Record<string, unknown>, key: string): string | null {
-  const v = row[key];
-  return typeof v === 'string' ? v : null;
-}
-
-function getNum(row: Record<string, unknown>, key: string): number | null {
-  const v = row[key];
-  if (typeof v === 'number') return v;
-  if (typeof v === 'string' && v.trim() !== '' && !Number.isNaN(Number(v))) return Number(v);
-  return null;
-}
-
 // CORS headers for external usage
 const getAllowedOrigin = (request: NextRequest): string => {
   const origin = request.headers.get('origin');
@@ -91,19 +65,26 @@ const getCorsHeaders = (request: NextRequest) => ({
   'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-CSRF-Token, X-Session-Token, X-Requested-With',
 });
 
+// API Key verification function
+function verifyApiKey(req: NextRequest): boolean {
+  const provided = req.headers.get('x-api-key');
+  const expected = process.env.API_SECRET_KEY;
+  
+  // If no API_SECRET_KEY is set in environment, allow access (development mode)
+  if (!expected) {
+    console.warn('API_SECRET_KEY not set - allowing access in development mode');
+    return true;
+  }
+  
+  return provided === expected;
+}
+
 // Handle CORS preflight requests
 export async function OPTIONS(request: NextRequest) {
   return new NextResponse(null, {
     status: 200,
     headers: getCorsHeaders(request),
   });
-}
-
-// API Key verification function
-function verifyApiKey(req: NextRequest): boolean {
-  const provided = req.headers.get('x-api-key');
-  const expected = process.env.API_SECRET_KEY;
-  return !!expected && provided === expected;
 }
 
 export async function POST(request: NextRequest) {
@@ -191,6 +172,7 @@ export async function POST(request: NextRequest) {
 
     // Direct database query without cache
     const normalized = normalizeMSISDN(number);
+    console.log(`Normalized number: ${normalized}`);
     if (!normalized) {
       return NextResponse.json(
         { error: 'Invalid phone number' },
@@ -198,71 +180,208 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Get all data from all operator tables (like example.py)
-    const allData = [];
-    const operatorTables = ['axis', 'indosat', 'smartfren', 'telkomsel', 'tri', 'xl'];
+    // Find best match using simple approach
+    const normalizedDigits = normalized.replace(/\D/g, '');
+    const prefixLengths = [4, 5, 6, 7, 8]; // Common prefix lengths
     
-    for (const tableName of operatorTables) {
-      try {
-        const result = await getDatabase()`
-          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
-          FROM ${tableName}
-          WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
-          ORDER BY LENGTH(prefix::text) DESC, prefix ASC
-        `;
-        const rows = castRows(result);
-        
-        for (const row of rows) {
-          const rec = row as Record<string, unknown>;
-          const prefix = toPrefixString(rec["prefix"]);
-          if (!prefix || prefix.length < 3) {
-            continue;
-          }
-          
-          allData.push({
-            prefix: prefix,
-            city: getStr(rec, 'city')?.trim() ?? null,
-            provider: getStr(rec, 'provider')?.trim()?.toUpperCase() ?? null,
-            sim_card: getStr(rec, 'sim_card')?.trim()?.toUpperCase() ?? null,
-            province: getStr(rec, 'province')?.trim() ?? null,
-            nation: getStr(rec, 'nation')?.trim() ?? null,
-            latitude: getNum(rec, 'latitude'),
-            longitude: getNum(rec, 'longitude'),
-            source_file: tableName
-          });
-        }
-      } catch (error) {
-        console.log(`Error querying table ${tableName}:`, error instanceof Error ? error.message : String(error));
-        continue;
-      }
-    }
-    
-    allData.sort((a, b) => b.prefix.length - a.prefix.length);
-
-    // Find best match
-    const candidates = [normalized];
-    if (normalized.startsWith("0")) {
-      candidates.push(normalized.substring(1));
-    }
-
     let best = null;
     let bestLen = -1;
     
-    for (const row of allData) {
-      const p = row.prefix;
-      if (!p) {
+    // Try to find exact match first
+    for (const length of prefixLengths) {
+      if (normalizedDigits.length < length) continue;
+      
+      const prefix = normalizedDigits.substring(0, length);
+      console.log(`Trying prefix: ${prefix}`);
+      
+      // Try each table separately with hardcoded queries
+      try {
+        // Try Telkomsel first (most common)
+        const telkomselResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM telkomsel
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (telkomselResult.length > 0) {
+          const row = telkomselResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'telkomsel'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in telkomsel`);
+            break;
+          }
+        }
+        
+        // Try Indosat
+        const indosatResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM indosat
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (indosatResult.length > 0) {
+          const row = indosatResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'indosat'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in indosat`);
+            break;
+          }
+        }
+        
+        // Try XL
+        const xlResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM xl
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (xlResult.length > 0) {
+          const row = xlResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'xl'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in xl`);
+            break;
+          }
+        }
+        
+        // Try Tri
+        const triResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM tri
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (triResult.length > 0) {
+          const row = triResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'tri'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in tri`);
+            break;
+          }
+        }
+        
+        // Try Axis
+        const axisResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM axis
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (axisResult.length > 0) {
+          const row = axisResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'axis'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in axis`);
+            break;
+          }
+        }
+        
+        // Try Smartfren
+        const smartfrenResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM smartfren
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (smartfrenResult.length > 0) {
+          const row = smartfrenResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'smartfren'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in smartfren`);
+            break;
+          }
+        }
+        
+      } catch (error) {
+        console.log(`Error querying with prefix ${prefix}:`, error instanceof Error ? error.message : String(error));
         continue;
       }
       
-      for (const cand of candidates) {
-        if (cand.startsWith(p)) {
-          if (p.length > bestLen) {
-            best = row;
-            bestLen = p.length;
-          }
-          break;
-        }
-      }
+      if (best) break;
     }
 
     if (!best) {
@@ -334,6 +453,7 @@ export async function GET(request: NextRequest) {
   try {
     // Direct database query without cache
     const normalized = normalizeMSISDN(number);
+    console.log(`Normalized number: ${normalized}`);
     if (!normalized) {
       return NextResponse.json(
         { error: 'Invalid phone number' },
@@ -341,71 +461,208 @@ export async function GET(request: NextRequest) {
       );
     }
 
-    // Get all data from all operator tables (like example.py)
-    const allData = [];
-    const operatorTables = ['axis', 'indosat', 'smartfren', 'telkomsel', 'tri', 'xl'];
+    // Find best match using simple approach
+    const normalizedDigits = normalized.replace(/\D/g, '');
+    const prefixLengths = [4, 5, 6, 7, 8]; // Common prefix lengths
     
-    for (const tableName of operatorTables) {
-      try {
-        const result = await getDatabase()`
-          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
-          FROM ${tableName}
-          WHERE prefix IS NOT NULL AND city IS NOT NULL AND city != ''
-          ORDER BY LENGTH(prefix::text) DESC, prefix ASC
-        `;
-        const rows = castRows(result);
-        
-        for (const row of rows) {
-          const rec = row as Record<string, unknown>;
-          const prefix = toPrefixString(rec["prefix"]);
-          if (!prefix || prefix.length < 3) {
-            continue;
-          }
-          
-          allData.push({
-            prefix: prefix,
-            city: getStr(rec, 'city')?.trim() ?? null,
-            provider: getStr(rec, 'provider')?.trim()?.toUpperCase() ?? null,
-            sim_card: getStr(rec, 'sim_card')?.trim()?.toUpperCase() ?? null,
-            province: getStr(rec, 'province')?.trim() ?? null,
-            nation: getStr(rec, 'nation')?.trim() ?? null,
-            latitude: getNum(rec, 'latitude'),
-            longitude: getNum(rec, 'longitude'),
-            source_file: tableName
-          });
-        }
-      } catch (error) {
-        console.log(`Error querying table ${tableName}:`, error instanceof Error ? error.message : String(error));
-        continue;
-      }
-    }
-    
-    allData.sort((a, b) => b.prefix.length - a.prefix.length);
-
-    // Find best match
-    const candidates = [normalized];
-    if (normalized.startsWith("0")) {
-      candidates.push(normalized.substring(1));
-    }
-
     let best = null;
     let bestLen = -1;
     
-    for (const row of allData) {
-      const p = row.prefix;
-      if (!p) {
+    // Try to find exact match first
+    for (const length of prefixLengths) {
+      if (normalizedDigits.length < length) continue;
+      
+      const prefix = normalizedDigits.substring(0, length);
+      console.log(`Trying prefix: ${prefix}`);
+      
+      // Try each table separately with hardcoded queries
+      try {
+        // Try Telkomsel first (most common)
+        const telkomselResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM telkomsel
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (telkomselResult.length > 0) {
+          const row = telkomselResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'telkomsel'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in telkomsel`);
+            break;
+          }
+        }
+        
+        // Try Indosat
+        const indosatResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM indosat
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (indosatResult.length > 0) {
+          const row = indosatResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'indosat'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in indosat`);
+            break;
+          }
+        }
+        
+        // Try XL
+        const xlResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM xl
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (xlResult.length > 0) {
+          const row = xlResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'xl'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in xl`);
+            break;
+          }
+        }
+        
+        // Try Tri
+        const triResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM tri
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (triResult.length > 0) {
+          const row = triResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'tri'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in tri`);
+            break;
+          }
+        }
+        
+        // Try Axis
+        const axisResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM axis
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (axisResult.length > 0) {
+          const row = axisResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'axis'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in axis`);
+            break;
+          }
+        }
+        
+        // Try Smartfren
+        const smartfrenResult = await getDatabase()`
+          SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
+          FROM smartfren
+          WHERE prefix = ${prefix}
+          AND city IS NOT NULL AND city != ''
+          LIMIT 1
+        `;
+        
+        if (smartfrenResult.length > 0) {
+          const row = smartfrenResult[0];
+          const prefixStr = toPrefixString(row.prefix);
+          if (prefixStr && prefixStr.length >= 3) {
+            best = {
+              prefix: prefixStr,
+              city: row.city ? row.city.trim() : null,
+              provider: row.provider ? row.provider.trim().toUpperCase() : null,
+              sim_card: row.sim_card ? row.sim_card.trim().toUpperCase() : null,
+              province: row.province ? row.province.trim() : null,
+              nation: row.nation ? row.nation.trim() : null,
+              latitude: row.latitude ? parseFloat(row.latitude) : null,
+              longitude: row.longitude ? parseFloat(row.longitude) : null,
+              source_file: 'smartfren'
+            };
+            bestLen = prefixStr.length;
+            console.log(`Found match with prefix: ${prefixStr} in smartfren`);
+            break;
+          }
+        }
+        
+      } catch (error) {
+        console.log(`Error querying with prefix ${prefix}:`, error instanceof Error ? error.message : String(error));
         continue;
       }
       
-      for (const cand of candidates) {
-        if (cand.startsWith(p)) {
-          if (p.length > bestLen) {
-            best = row;
-            bestLen = p.length;
-          }
-          break;
-        }
-      }
+      if (best) break;
     }
 
     if (!best) {
