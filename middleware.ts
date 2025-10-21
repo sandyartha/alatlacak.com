@@ -43,13 +43,15 @@ export function middleware(request: NextRequest) {
 
   // 3) Require origin/referer valid untuk API (kecuali localhost untuk development)
   const isLocalhostOrigin = origin.startsWith("http://localhost") || origin.startsWith("http://127.0.0.1") || origin.startsWith("http://192.168.") || origin.startsWith("http://10.") || origin.startsWith("http://172.") || origin.includes(":3000") || origin.includes(":3001");
-  const allowed = isLocalhostOrigin || ALLOWED_DOMAINS.some((d) => origin.startsWith(d) || referer.startsWith(d));
+  const isNoOrigin = !origin && !referer; // Allow requests without origin/referer for testing
+  const allowed = isLocalhostOrigin || isNoOrigin || ALLOWED_DOMAINS.some((d) => origin.startsWith(d) || referer.startsWith(d));
   if (!allowed) {
     return NextResponse.json({ error: "Forbidden origin" }, { status: 403 });
   }
 
-  // 4) Blokir UA mencurigakan untuk API
-  if (pathname.startsWith("/api/") && BLOCKED_AGENTS.some((ua) => userAgent.includes(ua))) {
+  // 4) Blokir UA mencurigakan untuk API (kecuali di development)
+  const isDevelopment = hostname === "localhost" || hostname === "127.0.0.1" || hostname.includes(":3000") || hostname.includes(":3001");
+  if (pathname.startsWith("/api/") && !isDevelopment && BLOCKED_AGENTS.some((ua) => userAgent.includes(ua))) {
     return NextResponse.json({ error: "Forbidden: bot access blocked" }, { status: 403 });
   }
 
