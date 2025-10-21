@@ -177,7 +177,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { number, captchaToken } = requestBody;
+    const { number } = requestBody;
     
     if (!number) {
       return NextResponse.json(
