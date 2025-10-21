@@ -185,7 +185,6 @@ export async function POST(request: NextRequest) {
     const prefixLengths = [4, 5, 6, 7, 8]; // Common prefix lengths
     
     let best = null;
-    let bestLen = -1;
     
     // Try to find exact match first
     for (const length of prefixLengths) {
@@ -220,7 +219,6 @@ export async function POST(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'telkomsel'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in telkomsel`);
             break;
           }
@@ -250,7 +248,6 @@ export async function POST(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'indosat'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in indosat`);
             break;
           }
@@ -280,7 +277,6 @@ export async function POST(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'xl'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in xl`);
             break;
           }
@@ -310,7 +306,6 @@ export async function POST(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'tri'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in tri`);
             break;
           }
@@ -340,7 +335,6 @@ export async function POST(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'axis'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in axis`);
             break;
           }
@@ -370,7 +364,6 @@ export async function POST(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'smartfren'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in smartfren`);
             break;
           }
@@ -466,7 +459,6 @@ export async function GET(request: NextRequest) {
     const prefixLengths = [4, 5, 6, 7, 8]; // Common prefix lengths
     
     let best = null;
-    let bestLen = -1;
     
     // Try to find exact match first
     for (const length of prefixLengths) {
@@ -501,7 +493,6 @@ export async function GET(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'telkomsel'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in telkomsel`);
             break;
           }
@@ -531,7 +522,6 @@ export async function GET(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'indosat'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in indosat`);
             break;
           }
@@ -561,7 +551,6 @@ export async function GET(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'xl'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in xl`);
             break;
           }
@@ -591,7 +580,6 @@ export async function GET(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'tri'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in tri`);
             break;
           }
@@ -621,7 +609,6 @@ export async function GET(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'axis'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in axis`);
             break;
           }
@@ -651,7 +638,6 @@ export async function GET(request: NextRequest) {
               longitude: row.longitude ? parseFloat(row.longitude) : null,
               source_file: 'smartfren'
             };
-            bestLen = prefixStr.length;
             console.log(`Found match with prefix: ${prefixStr} in smartfren`);
             break;
           }

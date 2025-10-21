@@ -1,5 +1,18 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getDb } from '@/utils/db';
+import { neon } from '@neondatabase/serverless';
+
+// Database connection - lazy initialization
+let sql: ReturnType<typeof neon> | null = null;
+
+function getDatabase() {
+  if (!sql) {
+    if (!process.env.DATABASE_URL) {
+      throw new Error('DATABASE_URL environment variable is not set');
+    }
+    sql = neon(process.env.DATABASE_URL);
+  }
+  return sql;
+}
 
 function json(status: number, body: unknown, request: NextRequest) {
   return NextResponse.json(body, { status, headers: {
@@ -50,7 +63,7 @@ export async function GET(request: NextRequest) {
     }
 
     // Example minimal query (adapt to your schema)
-    const db = getDb();
+    const db = getDatabase();
     const rows = await db`
       SELECT prefix, city, provider, sim_card, province, nation, latitude, longitude
       FROM telkomsel
