@@ -70,7 +70,16 @@ function verifyApiKey(req: NextRequest): boolean {
   const provided = req.headers.get('x-api-key');
   const expected = process.env.API_SECRET_KEY;
   
-  // If no API_SECRET_KEY is set in environment, allow access (development mode)
+  // In production, API_SECRET_KEY must be set
+  if (process.env.NODE_ENV === 'production') {
+    if (!expected) {
+      console.error('API_SECRET_KEY not set in production - blocking access');
+      return false;
+    }
+    return provided === expected;
+  }
+  
+  // In development, allow access if no API_SECRET_KEY is set
   if (!expected) {
     console.warn('API_SECRET_KEY not set - allowing access in development mode');
     return true;
