@@ -70,13 +70,26 @@ function verifyApiKey(req: NextRequest): boolean {
   const provided = req.headers.get('x-api-key');
   const expected = process.env.API_SECRET_KEY;
   
+  // Debug logging
+  console.log('API Key verification:', {
+    provided: provided ? 'Present' : 'Missing',
+    expected: expected ? 'Set' : 'Not set',
+    nodeEnv: process.env.NODE_ENV
+  });
+  
   // In production, API_SECRET_KEY must be set
   if (process.env.NODE_ENV === 'production') {
     if (!expected) {
       console.error('API_SECRET_KEY not set in production - blocking access');
       return false;
     }
-    return provided === expected;
+    if (!provided) {
+      console.error('X-API-Key header missing in production');
+      return false;
+    }
+    const isValid = provided === expected;
+    console.log('API key validation result:', isValid);
+    return isValid;
   }
   
   // In development, allow access if no API_SECRET_KEY is set
