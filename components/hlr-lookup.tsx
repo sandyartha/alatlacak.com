@@ -226,7 +226,8 @@ export default function HLRLookup() {
             'Content-Type': 'application/json',
             'X-CSRF-Token': csrfToken || '',
             'X-Session-Token': sessionToken || '',
-            'X-Requested-With': 'XMLHttpRequest'
+            'X-Requested-With': 'XMLHttpRequest',
+            'X-API-Key': process.env.NEXT_PUBLIC_API_SECRET_KEY || ''
           },
           body: JSON.stringify({ 
             number: normalizedNumber,

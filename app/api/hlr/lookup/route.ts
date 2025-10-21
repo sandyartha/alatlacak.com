@@ -99,9 +99,22 @@ export async function OPTIONS(request: NextRequest) {
   });
 }
 
+// API Key verification function
+function verifyApiKey(req: NextRequest): boolean {
+  const provided = req.headers.get('x-api-key');
+  const expected = process.env.API_SECRET_KEY;
+  return !!expected && provided === expected;
+}
+
 export async function POST(request: NextRequest) {
   try {
-    // Auth removed: public access (rate limited + captcha in production)
+    // API key authentication
+    if (!verifyApiKey(request)) {
+      return NextResponse.json(
+        { error: 'Unauthorized - API key required' },
+        { status: 401, headers: getCorsHeaders(request) }
+      );
+    }
 
     // Check database connection
     try {
@@ -289,7 +302,13 @@ export async function POST(request: NextRequest) {
 }
 
 export async function GET(request: NextRequest) {
-  // Auth removed: public access for GET
+  // API key authentication
+  if (!verifyApiKey(request)) {
+    return NextResponse.json(
+      { error: 'Unauthorized - API key required' },
+      { status: 401, headers: getCorsHeaders(request) }
+    );
+  }
 
   const { searchParams } = new URL(request.url);
   const number = searchParams.get('number');
