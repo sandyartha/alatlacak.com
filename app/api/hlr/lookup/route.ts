@@ -111,6 +111,18 @@ export async function OPTIONS(request: NextRequest) {
 
 export async function POST(request: NextRequest) {
   try {
+    // Additional security checks
+    const userAgent = request.headers.get('user-agent')?.toLowerCase() || '';
+    const suspiciousAgents = ['bot', 'crawler', 'spider', 'scraper', 'automation', 'selenium', 'phantom', 'headless'];
+    
+    if (suspiciousAgents.some(agent => userAgent.includes(agent))) {
+      console.log('Blocked suspicious user agent:', userAgent);
+      return NextResponse.json(
+        { error: 'Access denied - suspicious activity detected' },
+        { status: 403, headers: getCorsHeaders(request) }
+      );
+    }
+
     // API key authentication
     if (!verifyApiKey(request)) {
       return NextResponse.json(
@@ -130,10 +142,10 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Rate limiting check
+    // Rate limiting check - 1 request per minute to prevent scraping
     const rateLimitResult = await checkRateLimit(request, {
       windowMs: 60 * 1000, // 1 minute
-      maxRequests: 5, // 5 requests per minute for HLR lookup
+      maxRequests: 1, // 1 request per minute to prevent scraping
     });
 
     if (!rateLimitResult.allowed) {
@@ -147,7 +159,7 @@ export async function POST(request: NextRequest) {
           headers: {
             ...getCorsHeaders(request),
             'Retry-After': Math.ceil((rateLimitResult.resetTime - Date.now()) / 1000).toString(),
-            'X-RateLimit-Limit': '5',
+            'X-RateLimit-Limit': '1',
             'X-RateLimit-Remaining': '0',
             'X-RateLimit-Reset': rateLimitResult.resetTime.toString()
           }

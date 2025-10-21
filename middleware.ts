@@ -10,7 +10,12 @@ const ALLOWED_DOMAINS = [
   "http://192.168.1.10:3001",
 ];
 
-const BLOCKED_AGENTS = ["curl", "wget", "python", "postman", "httpclient", "scrapy"];
+const BLOCKED_AGENTS = [
+  "curl", "wget", "python", "postman", "httpclient", "scrapy",
+  "bot", "crawler", "spider", "scraper", "automation", "selenium",
+  "phantom", "headless", "puppeteer", "playwright", "requests",
+  "urllib", "httpx", "aiohttp", "axios", "fetch", "got"
+];
 
 export function middleware(request: NextRequest) {
   const hostname = request.headers.get("host") || "";
