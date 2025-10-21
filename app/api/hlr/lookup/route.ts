@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { neon } from '@neondatabase/serverless';
 import { checkRateLimit } from '@/lib/rate-limiter';
-import { verifyCaptcha } from '@/lib/captcha';
 
 // Database connection - lazy initialization
 let sql: ReturnType<typeof neon> | null = null;
@@ -111,14 +110,14 @@ export async function OPTIONS(request: NextRequest) {
 
 export async function POST(request: NextRequest) {
   try {
-    // Additional security checks
+    // Basic bot detection - block obvious scrapers only
     const userAgent = request.headers.get('user-agent')?.toLowerCase() || '';
-    const suspiciousAgents = ['bot', 'crawler', 'spider', 'scraper', 'automation', 'selenium', 'phantom', 'headless'];
+    const blockedAgents = ['curl', 'wget', 'python', 'scrapy', 'bot'];
     
-    if (suspiciousAgents.some(agent => userAgent.includes(agent))) {
-      console.log('Blocked suspicious user agent:', userAgent);
+    if (blockedAgents.some(agent => userAgent.includes(agent))) {
+      console.log('Blocked bot user agent:', userAgent);
       return NextResponse.json(
-        { error: 'Access denied - suspicious activity detected' },
+        { error: 'Access denied - bot detected' },
         { status: 403, headers: getCorsHeaders(request) }
       );
     }
@@ -142,10 +141,10 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Rate limiting check - 1 request per minute to prevent scraping
+    // Rate limiting check - 10 requests per minute per IP (user-friendly, anti-scraping)
     const rateLimitResult = await checkRateLimit(request, {
       windowMs: 60 * 1000, // 1 minute
-      maxRequests: 1, // 1 request per minute to prevent scraping
+      maxRequests: 10, // 10 requests per minute per IP (balanced)
     });
 
     if (!rateLimitResult.allowed) {
@@ -159,7 +158,7 @@ export async function POST(request: NextRequest) {
           headers: {
             ...getCorsHeaders(request),
             'Retry-After': Math.ceil((rateLimitResult.resetTime - Date.now()) / 1000).toString(),
-            'X-RateLimit-Limit': '1',
+            'X-RateLimit-Limit': '10',
             'X-RateLimit-Remaining': '0',
             'X-RateLimit-Reset': rateLimitResult.resetTime.toString()
           }
@@ -187,33 +186,8 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Verify captcha only in production
-    const isProduction = process.env.NODE_ENV === 'production';
-    const hasSecretKey = !!process.env.TURNSTILE_SECRET_KEY;
-    
-    // Check if we're in production and have the secret key
-    if (isProduction && hasSecretKey) {
-      // In production, verify captcha token
-      if (!captchaToken) {
-        return NextResponse.json(
-          { error: 'Captcha token is required' },
-          { status: 400, headers: getCorsHeaders(request) }
-        );
-      }
-      
-      if (!(await verifyCaptcha(captchaToken))) {
-        return NextResponse.json(
-          { error: 'Captcha verification failed' },
-          { status: 400, headers: getCorsHeaders(request) }
-        );
-      }
-    } else if (isProduction && !hasSecretKey) {
-      // Production but no secret key - log warning but allow request
-      console.warn('TURNSTILE_SECRET_KEY not set in production - allowing request without captcha');
-    } else {
-      // Development mode - skip captcha verification
-      console.log('Development mode: Skipping captcha verification');
-    }
+    // Captcha verification removed for better UX
+    // Rate limiting and bot detection provide sufficient protection
 
     // Direct database query without cache
     const normalized = normalizeMSISDN(number);
