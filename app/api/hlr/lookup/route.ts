@@ -62,7 +62,7 @@ const getAllowedOrigin = (request: NextRequest): string => {
 const getCorsHeaders = (request: NextRequest) => ({
   'Access-Control-Allow-Origin': getAllowedOrigin(request),
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-CSRF-Token, X-Session-Token, X-Requested-With',
+  'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-CSRF-Token, X-Session-Token, X-Requested-With, X-API-Key',
 });
 
 // API Key verification function
@@ -142,7 +142,18 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { number, captchaToken } = await request.json();
+    let requestBody;
+    try {
+      requestBody = await request.json();
+    } catch (error) {
+      console.error('JSON parse error:', error);
+      return NextResponse.json(
+        { error: 'Invalid JSON in request body' },
+        { status: 400, headers: getCorsHeaders(request) }
+      );
+    }
+
+    const { number, captchaToken } = requestBody;
     
     if (!number) {
       return NextResponse.json(
