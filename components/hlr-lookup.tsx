@@ -47,7 +47,6 @@ export default function HLRLookup() {
   const [isMounted, setIsMounted] = useState(false);
   const [isFormDisabled, setIsFormDisabled] = useState(false);
   const [showResult, setShowResult] = useState(false);
-  const [captchaToken, setCaptchaToken] = useState<string | null>(null);
 
   // Prevent hydration mismatch by ensuring component is mounted on client
   useEffect(() => {
@@ -56,61 +55,7 @@ export default function HLRLookup() {
 
   // CSRF token not needed - removed CSRF API
 
-  // Load Turnstile script only in production
-  useEffect(() => {
-    if (!isMounted) return;
-    
-    // Check if we're in production environment
-    const isProduction = process.env.NODE_ENV === 'production';
-    const isLocalhost = typeof window !== 'undefined' && 
-      (window.location.hostname === 'localhost' || 
-       window.location.hostname === '127.0.0.1' || 
-       window.location.hostname.startsWith('192.168.') ||
-       window.location.hostname.startsWith('10.') ||
-       window.location.hostname.startsWith('172.'));
-    
-    const hasSiteKey = !!process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
-    
-    // Only load Turnstile in production AND not on localhost
-    if (!isProduction || isLocalhost || !hasSiteKey) {
-      // In development or localhost, simulate captcha token for testing
-      console.log('Development/Localhost mode: Skipping Turnstile, using dev token');
-      setCaptchaToken('dev-token');
-      return;
-    }
-
-    const script = document.createElement('script');
-    script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
-    script.async = true;
-    script.defer = true;
-    script.onload = () => {
-      // Initialize Turnstile
-      if (window.turnstile) {
-        window.turnstile.render('#turnstile-container', {
-          sitekey: process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || '',
-          theme: 'light',
-          size: 'normal',
-          callback: (token: string) => {
-            setCaptchaToken(token);
-          },
-          'expired-callback': () => {
-            setCaptchaToken(null);
-          },
-          'error-callback': () => {
-            setCaptchaToken(null);
-          }
-        });
-      }
-    };
-    document.head.appendChild(script);
-
-    return () => {
-      // Cleanup
-      if (document.head.contains(script)) {
-        document.head.removeChild(script);
-      }
-    };
-  }, [isMounted]);
+  // Turnstile captcha disabled for better UX
 
   // Cleanup function untuk mencegah memory leaks
   useEffect(() => {
@@ -208,8 +153,7 @@ export default function HLRLookup() {
             'X-API-Key': process.env.NEXT_PUBLIC_API_SECRET_KEY || 'dev-key'
           },
           body: JSON.stringify({ 
-            number: normalizedNumber,
-            captchaToken: captchaToken 
+            number: normalizedNumber
           }),
         });
         if (!resp.ok) {
@@ -245,7 +189,13 @@ export default function HLRLookup() {
       setError("Terjadi kesalahan yang tidak diharapkan");
       setIsLoading(false);
     }
-  }, [phoneNumber, normalizePhoneNumber, validateInput, hlrReady, captchaToken]);
+  }, [phoneNumber, normalizePhoneNumber, validateInput, hlrReady]);
+
+  const handleExampleClick = useCallback((exampleNumber: string) => {
+    if (isFormDisabled) return;
+    setPhoneNumber(exampleNumber);
+    setError("");
+  }, [isFormDisabled]);
 
   const handleKeyDown = useCallback((e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter" && !isFormDisabled) {
@@ -253,7 +203,6 @@ export default function HLRLookup() {
       handleSearch();
     }
   }, [handleSearch, isFormDisabled]);
-
 
   // Prevent hydration mismatch by not rendering until mounted
   if (!isMounted) {
@@ -292,65 +241,45 @@ export default function HLRLookup() {
         {/* Search Form Section */}
         <h3 className="sr-only">Form Pencarian Nomor HLR</h3>
         <div className="w-full max-w-md mx-auto mb-6 sm:mb-8">
-          <div className="space-y-3 sm:space-y-4">
-            <div className="h-[60px] sm:h-16">
-              <Input
-                type="text"
-                placeholder="Ex: 0812xxxxxxx"
-                value={phoneNumber}
-                onChange={handleChange}
-                onKeyDown={handleKeyDown}
-                disabled={isFormDisabled}
-                className="rounded-full border-input dark:border-gray-700 shadow-sm dark:shadow-none px-6 py-4 text-center text-1xl md:text-2xl h-16 placeholder:text-lg md:placeholder:text-1xl focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-600 dark:bg-gray-900 disabled:opacity-50 disabled:cursor-not-allowed"
-              />
+          {/* Input Section */}
+          <div className="mb-8">
+            <div className="mb-6">
+              <label htmlFor="hlr-phone-input" className="block mb-2 text-center font-medium text-blue-800 dark:text-blue-200 text-lg">
+                📱 Masukkan nomor HP untuk cek posisi
+              </label>
+              <div className="relative">
+                <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                  <span className="text-gray-500 dark:text-gray-400 text-lg">📞</span>
+                </div>
+                <Input
+                  id="hlr-phone-input"
+                  type="text"
+                  placeholder="Contoh: 08123456789"
+                  value={phoneNumber}
+                  onChange={handleChange}
+                  onKeyDown={handleKeyDown}
+                  disabled={isFormDisabled}
+                  aria-label="Input nomor HP untuk cek HLR"
+                  className="pl-12 pr-4 rounded-full border-2 border-blue-500 dark:border-blue-400 focus:border-blue-600 dark:focus:border-blue-300 shadow-lg dark:shadow-blue-900/20 py-4 text-center text-lg md:text-xl h-16 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:ring-2 focus:ring-blue-200 dark:focus:ring-blue-800 transition-all duration-200 outline-none disabled:opacity-50 disabled:cursor-not-allowed bg-white dark:bg-gray-900 hover:border-blue-600 dark:hover:border-blue-300"
+                  style={{ 
+                    boxShadow: "0 4px 12px rgba(59, 130, 246, 0.15)",
+                  }}
+                />
+                <div className="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
+                  <span className="text-gray-400 dark:text-gray-500 text-sm">🇮🇩</span>
+                </div>
+              </div>
+              <p className="text-center text-sm text-gray-600 dark:text-gray-400 mt-2">
+                💡 Format: 08xxx, 62xxx, atau +62xxx
+              </p>
             </div>
-            {/* Turnstile Captcha - Only show in production and not localhost */}
-            {(() => {
-              const isProduction = process.env.NODE_ENV === 'production';
-              const isLocalhost = typeof window !== 'undefined' && 
-                (window.location.hostname === 'localhost' || 
-                 window.location.hostname === '127.0.0.1' || 
-                 window.location.hostname.startsWith('192.168.') ||
-                 window.location.hostname.startsWith('10.') ||
-                 window.location.hostname.startsWith('172.'));
-              const hasSiteKey = !!process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
-              
-              if (isProduction && !isLocalhost && hasSiteKey) {
-                return (
-                  <div className="flex justify-center">
-                    <div id="turnstile-container" className="w-full max-w-[300px]"></div>
-                  </div>
-                );
-              } else {
-                return (
-                  <div className="flex justify-center">
-                    <div className="bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-900 rounded-lg p-3 text-center">
-                      <p className="text-yellow-700 dark:text-yellow-300 text-sm">
-                        🔧 {isLocalhost ? 'Localhost Mode' : 'Development Mode'} - Captcha disabled
-                      </p>
-                    </div>
-                  </div>
-                );
-              }
-            })()}
-            
+          </div>
+
+          {/* Button Section */}
+          <div className="mt-8">
             <Button
               onClick={handleSearch}
-              disabled={(() => {
-                const isProduction = process.env.NODE_ENV === 'production';
-                const isLocalhost = typeof window !== 'undefined' && 
-                  (window.location.hostname === 'localhost' || 
-                   window.location.hostname === '127.0.0.1' || 
-                   window.location.hostname.startsWith('192.168.') ||
-                   window.location.hostname.startsWith('10.') ||
-                   window.location.hostname.startsWith('172.'));
-                const hasSiteKey = !!process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
-                
-                // Only require captcha in production and not on localhost
-                const requiresCaptcha = isProduction && !isLocalhost && hasSiteKey;
-                
-                return isLoading || !hlrReady || isFormDisabled || (requiresCaptcha && !captchaToken);
-              })()}
+              disabled={isLoading || !hlrReady || isFormDisabled}
               className="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-full px-6 py-4 h-16 text-xl font-medium disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isLoading ? (
@@ -483,30 +412,51 @@ export default function HLRLookup() {
         )}
 
         {/* Example Numbers */}
-        <div className="w-full max-w-md mx-auto mt-6 mb-6 sm:mb-8">
-          <div className="bg-background dark:bg-gray-900 rounded-lg p-3 sm:p-4 shadow-sm border dark:border-gray-800">
-            <h4 className="font-medium text-foreground mb-2 sm:mb-3 text-center">Contoh Nomor yang Bisa Dicari</h4>
-            <div className="grid grid-cols-2 gap-2 sm:gap-3 text-sm">
-              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">083121234567</div>
+        <div id="contoh-nomor" className="w-full max-w-md mx-auto mt-6 mb-6 sm:mb-8">
+          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-blue-950/30 dark:to-indigo-950/30 rounded-xl p-4 shadow-sm border border-blue-200 dark:border-blue-800">
+            <h2 className="font-medium text-blue-900 dark:text-blue-300 mb-3 text-center flex items-center justify-center gap-2">
+              📋 Contoh Nomor yang Bisa Dicari
+            </h2>
+            <div className="grid grid-cols-2 gap-3 text-sm">
+              <div 
+                className="text-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-blue-200 dark:border-blue-700 shadow-sm cursor-pointer hover:bg-blue-50 dark:hover:bg-blue-900/20 hover:border-blue-300 dark:hover:border-blue-600 transition-all duration-200"
+                onClick={() => handleExampleClick("083121234567")}
+              >
+                <div className="font-mono text-blue-700 dark:text-blue-400 font-semibold">083121234567</div>
+                <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">Telkomsel</div>
               </div>
-              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">+6281534567890</div>
+              <div 
+                className="text-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-blue-200 dark:border-blue-700 shadow-sm cursor-pointer hover:bg-blue-50 dark:hover:bg-blue-900/20 hover:border-blue-300 dark:hover:border-blue-600 transition-all duration-200"
+                onClick={() => handleExampleClick("+6281534567890")}
+              >
+                <div className="font-mono text-blue-700 dark:text-blue-400 font-semibold">+6281534567890</div>
+                <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">Indosat</div>
               </div>
-              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">085212345678</div>
+              <div 
+                className="text-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-blue-200 dark:border-blue-700 shadow-sm cursor-pointer hover:bg-blue-50 dark:hover:bg-blue-900/20 hover:border-blue-300 dark:hover:border-blue-600 transition-all duration-200"
+                onClick={() => handleExampleClick("085212345678")}
+              >
+                <div className="font-mono text-blue-700 dark:text-blue-400 font-semibold">085212345678</div>
+                <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">XL</div>
               </div>
-              <div className="text-center p-2 bg-muted/80 dark:bg-muted/20 rounded">
-                <div className="font-mono text-blue-700 dark:text-blue-400">628982345678</div>
+              <div 
+                className="text-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-blue-200 dark:border-blue-700 shadow-sm cursor-pointer hover:bg-blue-50 dark:hover:bg-blue-900/20 hover:border-blue-300 dark:hover:border-blue-600 transition-all duration-200"
+                onClick={() => handleExampleClick("628982345678")}
+              >
+                <div className="font-mono text-blue-700 dark:text-blue-400 font-semibold">628982345678</div>
+                <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">Three</div>
               </div>
             </div>
+            <p className="text-center text-xs text-blue-600 dark:text-blue-400 mt-3 italic">
+              💡 Klik salah satu contoh untuk mencoba
+            </p>
           </div>
         </div>        
 
         {/* Info Section */}
         <div className="mt-12 space-y-6">
           <div className="bg-background dark:bg-gray-900 rounded-lg p-6 shadow-sm border dark:border-gray-800">
-            <h4 className="font-medium text-foreground mb-3">Format Nomor yang Didukung</h4>
+            <h2 className="font-medium text-foreground mb-3">Format Nomor yang Didukung</h2>
             <div className="flex flex-wrap justify-center gap-2 text-sm text-muted-foreground mb-4">
               <Badge variant="outline">08xxxxxxxxx</Badge>
               <Badge variant="outline">62xxxxxxxxx</Badge>
@@ -515,14 +465,20 @@ export default function HLRLookup() {
             </div>
             <p className="text-sm text-muted-foreground text-center">
               Sistem akan otomatis mengenali dan menormalkan format nomor yang Anda masukkan, 
-              termasuk format dari WhatsApp dengan tanda hubung
+              termasuk format dari WhatsApp dengan tanda hubung. 
+              <a href="#contoh-nomor" className="text-blue-600 dark:text-blue-400 hover:underline ml-1">
+                Lihat contoh nomor di atas
+              </a> atau 
+              <a href="#tentang-hlr" className="text-blue-600 dark:text-blue-400 hover:underline ml-1">
+                pelajari lebih lanjut tentang HLR
+              </a>.
             </p>
           </div>
 
-          <div className="bg-blue-50 dark:bg-blue-950/50 rounded-xl p-6 border border-blue-200 dark:border-blue-900/50 shadow-sm transition-colors">
-          <h4 className="text-lg font-semibold text-blue-900 dark:text-blue-300 mb-4">
-            Tentang HLR Lookup Indonesia 📱
-          </h4>
+          <div id="tentang-hlr" className="bg-blue-50 dark:bg-blue-950/50 rounded-xl p-6 border border-blue-200 dark:border-blue-900/50 shadow-sm transition-colors">
+            <h2 className="text-lg font-semibold text-blue-900 dark:text-blue-300 mb-4">
+              Tentang HLR Lookup Indonesia 📱
+            </h2>
 
           <div className="text-sm leading-relaxed text-blue-800 dark:text-blue-200 space-y-4">
             <p>
@@ -556,7 +512,10 @@ export default function HLRLookup() {
               Aplikasi web ini bisa digunakan langsung dari browser tanpa perlu menginstal apa pun di Android
               atau iPhone. ✨ Cukup buka situsnya, masukkan nomor, dan hasilnya muncul seketika — bahkan sudah
               terintegrasi dengan peta modern seperti <strong>Google Maps</strong> dan <strong>Mapbox</strong> 🗺️ untuk
-              tampilan wilayah yang lebih interaktif.
+              tampilan wilayah yang lebih interaktif. 
+              <a href="#contoh-nomor" className="text-blue-600 dark:text-blue-400 hover:underline">
+                Coba dengan contoh nomor yang tersedia
+              </a>.
             </p>
 
             <p>
