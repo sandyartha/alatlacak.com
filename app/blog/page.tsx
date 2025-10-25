@@ -7,6 +7,9 @@ import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Search, Tag } from "lucide-react";
 
+// Force static generation for blog page
+export const dynamic = 'force-static';
+
 export const metadata = {
   title: "Blog - AlatLacak.com",
   description: "Artikel seputar cek nomor HLR, cek lokasi nomor, asal operator, dan tips penggunaan.",

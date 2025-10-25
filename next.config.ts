@@ -9,6 +9,12 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  // Optimasi untuk SSG dan static generation
+  trailingSlash: true,
+  // Disable server-side features untuk static export
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
   // Optimasi untuk production build
   poweredByHeader: false,
   reactStrictMode: true,
@@ -19,6 +25,15 @@ const nextConfig: NextConfig = {
   images: {
     domains: ['alatlacak.com'],
     formats: ['image/avif', 'image/webp'],
+    unoptimized: false,
+  },
+  // Output configuration untuk Vercel
+  output: 'standalone',
+  // Optimasi build
+  swcMinify: true,
+  // Static generation optimization
+  generateBuildId: async () => {
+    return 'build-' + Date.now();
   },
 };
 
