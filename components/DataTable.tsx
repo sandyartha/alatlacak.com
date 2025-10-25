@@ -78,7 +78,7 @@ export default function DataTable<T extends GenericRecord>({
     const params = new URLSearchParams();
     params.set("page", nextPage.toString());
     if (enableSearch && query) params.set("q", query);
-    return `/blog/${slug}?${params.toString()}`;
+    return `/blog/${slug}?${params.toString()}#tableid`;
   })();
 
   const nextHref = (() => {
@@ -89,7 +89,7 @@ export default function DataTable<T extends GenericRecord>({
     const params = new URLSearchParams();
     params.set("page", nextPage.toString());
     if (enableSearch && query) params.set("q", query);
-    return `/blog/${slug}?${params.toString()}`;
+    return `/blog/${slug}?${params.toString()}#tableid`;
   })();
 
   return (
@@ -110,12 +110,13 @@ export default function DataTable<T extends GenericRecord>({
         </div>
       )}
 
-      <div className="overflow-x-auto rounded-lg border border-border bg-card">
+      <div id="tableid" className="overflow-x-auto rounded-lg border border-border bg-card">
         {/* Desktop/table view (hidden on small screens) */}
         <div className="hidden sm:block">
           <table className="min-w-full text-sm">
           <thead className="bg-muted/50">
             <tr>
+              <th className="px-4 py-3 text-left font-medium text-foreground/90 w-16">No</th>
               {columns.map((col) => (
                 <th key={col} className="px-4 py-3 text-left font-medium text-foreground/90">
                   {headerLabels && headerLabels[col] ? headerLabels[col] : col}
@@ -126,6 +127,9 @@ export default function DataTable<T extends GenericRecord>({
           <tbody className="divide-y divide-border">
             {paginated.map((row, idx) => (
               <tr key={idx} className="bg-card hover:bg-muted/50 transition-colors">
+                <td className="px-4 py-4 whitespace-nowrap text-foreground font-medium">
+                  {(safePage - 1) * pageSize + idx + 1}
+                </td>
                 {columns.map((col) => (
                   <td key={col} className={`px-4 py-4 whitespace-nowrap text-foreground ${col === 'image' ? 'flex items-center justify-center' : ''}`}>
                     {(() => {
@@ -140,7 +144,7 @@ export default function DataTable<T extends GenericRecord>({
             ))}
             {paginated.length === 0 && (
               <tr>
-                <td className="px-4 py-8 text-center text-foreground/70 bg-card" colSpan={columns.length}>
+                <td className="px-4 py-8 text-center text-foreground/70 bg-card" colSpan={columns.length + 1}>
                   Tidak ada data
                 </td>
               </tr>

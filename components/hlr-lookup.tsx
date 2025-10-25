@@ -251,14 +251,14 @@ export default function HLRLookup() {
                 <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
                   <span className="text-gray-500 dark:text-gray-400 text-lg">📞</span>
                 </div>
-                <Input
+              <Input
                   id="hlr-phone-input"
-                  type="text"
+                type="text"
                   placeholder="Contoh: 08123456789"
-                  value={phoneNumber}
-                  onChange={handleChange}
-                  onKeyDown={handleKeyDown}
-                  disabled={isFormDisabled}
+                value={phoneNumber}
+                onChange={handleChange}
+                onKeyDown={handleKeyDown}
+                disabled={isFormDisabled}
                   aria-label="Input nomor HP untuk cek HLR"
                   className="pl-12 pr-4 rounded-full border-2 border-blue-500 dark:border-blue-400 focus:border-blue-600 dark:focus:border-blue-300 shadow-lg dark:shadow-blue-900/20 py-4 text-center text-lg md:text-xl h-16 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:ring-2 focus:ring-blue-200 dark:focus:ring-blue-800 transition-all duration-200 outline-none disabled:opacity-50 disabled:cursor-not-allowed bg-white dark:bg-gray-900 hover:border-blue-600 dark:hover:border-blue-300"
                   style={{ 
@@ -267,14 +267,14 @@ export default function HLRLookup() {
                 />
                 <div className="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
                   <span className="text-gray-400 dark:text-gray-500 text-sm">🇮🇩</span>
-                </div>
-              </div>
+            </div>
+                  </div>
               <p className="text-center text-sm text-gray-600 dark:text-gray-400 mt-2">
                 💡 Format: 08xxx, 62xxx, atau +62xxx
-              </p>
-            </div>
-          </div>
-
+                      </p>
+                    </div>
+                  </div>
+            
           {/* Button Section */}
           <div className="mt-8">
             <Button
@@ -477,7 +477,7 @@ export default function HLRLookup() {
 
           <div id="tentang-hlr" className="bg-blue-50 dark:bg-blue-950/50 rounded-xl p-6 border border-blue-200 dark:border-blue-900/50 shadow-sm transition-colors">
             <h2 className="text-lg font-semibold text-blue-900 dark:text-blue-300 mb-4">
-              Tentang HLR Lookup Indonesia 📱
+            Tentang HLR Lookup Indonesia 📱
             </h2>
 
           <div className="text-sm leading-relaxed text-blue-800 dark:text-blue-200 space-y-4">
@@ -512,7 +512,7 @@ export default function HLRLookup() {
               Aplikasi web ini bisa digunakan langsung dari browser tanpa perlu menginstal apa pun di Android
               atau iPhone. ✨ Cukup buka situsnya, masukkan nomor, dan hasilnya muncul seketika — bahkan sudah
               terintegrasi dengan peta modern seperti <strong>Google Maps</strong> dan <strong>Mapbox</strong> 🗺️ untuk
-              tampilan wilayah yang lebih interaktif. 
+              tampilan wilayah yang lebih interaktif.
               <a href="#contoh-nomor" className="text-blue-600 dark:text-blue-400 hover:underline">
                 Coba dengan contoh nomor yang tersedia
               </a>.

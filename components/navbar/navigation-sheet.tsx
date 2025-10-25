@@ -30,18 +30,19 @@ export const NavigationSheet = () => {
         <NavMenu orientation="vertical" className="mt-12" />
 
         <div className="mt-8 space-y-4">
-          <Button 
+          {/* <Button 
             variant="outline" 
-            className="w-full sm:hidden"
+            className="w-full"
             aria-label="Masuk ke akun"
           >
             Masuk
-          </Button>
+          </Button> */}
           <Button 
-            className="w-full xs:hidden"
-            aria-label="Mulai cek nomor"
+            className="w-full"
+            aria-label="Cek Lokasi"
+            asChild
           >
-            Mulai Cek
+            <a href="/about">Cek Lokasi</a>
           </Button>
         </div>
       </SheetContent>

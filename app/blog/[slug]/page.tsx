@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { notFound } from "next/navigation";
 import DateFormatter from "@/components/date-formatter";
 import { getReadingStats } from "@/lib/reading-time";
+import { ArticleJsonLd } from "@/components/json-ld";
 
 interface PageProps {
   params: Promise<{
@@ -39,6 +40,12 @@ export async function generateMetadata({ params }: PageProps) {
   }
 
   const canonicalUrl = `https://www.alatlacak.com/blog/${post.slug}`;
+  
+  // Generate OG image URL - only if no manual thumbnail is provided
+  const postWithThumbnail = post as typeof post & { thumbnail?: string };
+  const ogImageUrl = postWithThumbnail.thumbnail 
+    ? postWithThumbnail.thumbnail 
+    : `/api/og?title=${encodeURIComponent(post.title)}`;
 
   return {
     title: `${post.title} - Blog Cek Nomor HLR`,
@@ -54,6 +61,20 @@ export async function generateMetadata({ params }: PageProps) {
       authors: [post.author],
       tags: post.tags,
       url: canonicalUrl,
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: post.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.excerpt,
+      images: [ogImageUrl],
     },
   };
 }
@@ -72,8 +93,23 @@ export default async function BlogPostPage({ params }: PageProps) {
     .filter((p) => p.slug !== post.slug && p.tags.some((t) => post.tags.includes(t)))
     .slice(0, 3);
 
+  // Generate OG image URL for JSON-LD
+  const postWithThumbnail = post as typeof post & { thumbnail?: string };
+  const ogImageUrl = postWithThumbnail.thumbnail 
+    ? postWithThumbnail.thumbnail 
+    : `/api/og?title=${encodeURIComponent(post.title)}`;
+
   return (
     <>
+      <ArticleJsonLd
+        url={`https://www.alatlacak.com/blog/${post.slug}`}
+        title={post.title}
+        description={post.excerpt}
+        publishedTime={post.date}
+        authorName={post.author}
+        images={[ogImageUrl]}
+        keywords={post.tags}
+      />
       <Navbar />
       <main className="pt-16 xs:pt-20 sm:pt-24">
         <Section>
@@ -129,12 +165,8 @@ export default async function BlogPostPage({ params }: PageProps) {
             </div>
 
             {/* Article Content */}
-            <article itemScope itemType="https://schema.org/Article">
-              <meta itemProp="datePublished" content={post.date} />
-              <meta itemProp="author" content={post.author} />
-              <div className="prose prose-lg max-w-none dark:prose-invert" itemProp="articleBody">
-                <MDXContent source={mdxSource} />
-              </div>
+            <article className="prose prose-lg max-w-none dark:prose-invert [&_a]:text-blue-600 [&_a]:dark:text-blue-400 [&_a]:underline [&_a]:decoration-blue-600/30 [&_a]:dark:decoration-blue-400/30 [&_a]:underline-offset-2 [&_a]:hover:text-blue-700 [&_a]:dark:hover:text-blue-300 [&_a]:hover:decoration-blue-600/60 [&_a]:dark:hover:decoration-blue-400/60 [&_a]:transition-all [&_a]:duration-200">
+              <MDXContent source={mdxSource} />
             </article>
 
             {relatedPosts.length > 0 && (

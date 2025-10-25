@@ -13,6 +13,7 @@ export interface Post {
   excerpt: string;
   content: string;
   preserveSlug?: boolean;
+  thumbnail?: string;
 }
 
 export function getAllPosts(): Post[] {
@@ -33,6 +34,7 @@ export function getAllPosts(): Post[] {
         tags: data.tags || [],
         excerpt: data.excerpt,
         content,
+        thumbnail: data.thumbnail,
       };
     });
 
@@ -59,6 +61,7 @@ export function getPostBySlug(slug: string): Post | null {
       excerpt: data.excerpt,
       content,
       preserveSlug: isPaginatedContent,
+      thumbnail: data.thumbnail,
     };
   } catch {
     return null;

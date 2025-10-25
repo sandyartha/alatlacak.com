@@ -6,7 +6,7 @@ import ThemeToggle from "../theme-toggle";
 
 const Navbar = () => {
   return (
-    <nav className="fixed z-10 top-6 inset-x-4 h-14 xs:h-16 bg-background/50 backdrop-blur-xs border-[2px] dark:border-slate-700/70 max-w-(--breakpoint-xl) mx-auto rounded-full">
+    <nav className="fixed z-10 top-6 inset-x-4 h-14 xs:h-16 bg-background/50 backdrop-blur-xs border-[2px] border-gray-200 dark:border-blue-500/60 dark:shadow-blue-500/20 dark:shadow-lg max-w-(--breakpoint-xl) mx-auto rounded-full transition-all duration-300">
       <div className="h-full flex items-center justify-between mx-auto px-4">
         <Logo />
 
@@ -15,18 +15,21 @@ const Navbar = () => {
 
         <div className="flex items-center gap-3">
           <ThemeToggle />
-          <Button 
+          {/* <Button 
             variant="outline" 
             className="hidden sm:inline-flex"
             aria-label="Masuk ke akun"
           >
             Masuk
-          </Button>
-          <Button 
-            className="hidden xs:inline-flex"
+          </Button> */}
+          <Button
+            asChild
+            className="hidden md:inline-flex"
             aria-label="Mulai cek nomor"
           >
-            Cek Lokasi
+            <a href="/about">
+              Cek Lokasi
+            </a>
           </Button>
 
           {/* Mobile Menu */}

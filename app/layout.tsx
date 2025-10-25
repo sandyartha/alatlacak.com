@@ -35,23 +35,29 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "AlatLacak",
     locale: "id_ID",
-    url: "https://alatlacak.com",
+    url: "https://www.alatlacak.com",
     title: "AlatLacak.com - Cek Lokasi Nomor Berdasarkan HLR",
     description:
       "Cek lokasi nomor HLR dan asal operator. Perkiraan lokasi registrasi SIM, bukan GPS real-time.",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/api/og?title=AlatLacak.com%20-%20Cek%20Lokasi%20Nomor%20Berdasarkan%20HLR",
         width: 1200,
         height: 630,
         alt: "AlatLacak - Cek Nomor HLR",
       },
     ],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "AlatLacak.com - Cek Lokasi Nomor Berdasarkan HLR",
+    description: "Cek lokasi nomor HLR dan asal operator. Perkiraan lokasi registrasi SIM, bukan GPS real-time.",
+    images: ["/api/og?title=AlatLacak.com%20-%20Cek%20Lokasi%20Nomor%20Berdasarkan%20HLR"],
+  },
   authors: [
     {
       name: "AlatLacak",
-      url: "https://alatlacak.com",
+      url: "https://www.alatlacak.com",
     },
   ],
   creator: "AlatLacak",

@@ -43,9 +43,9 @@ export default function PageLayout({
             </div>
 
             {/* Page Content */}
-            <div className="prose prose-lg max-w-none dark:prose-invert">
+            <article className="prose prose-lg max-w-none dark:prose-invert [&_a]:text-blue-600 [&_a]:dark:text-blue-400 [&_a]:underline [&_a]:decoration-blue-600/30 [&_a]:dark:decoration-blue-400/30 [&_a]:underline-offset-2 [&_a]:hover:text-blue-700 [&_a]:dark:hover:text-blue-300 [&_a]:hover:decoration-blue-600/60 [&_a]:dark:hover:decoration-blue-400/60 [&_a]:transition-all [&_a]:duration-200">
               {children}
-            </div>
+            </article>
           </div>
         </Section>
       </main>

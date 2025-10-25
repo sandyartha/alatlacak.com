@@ -1,8 +1,7 @@
 import CTABanner from "@/components/cta-banner";
 import FAQ from "@/components/faq";
-import Features from "@/components/features";
+// import Features from "@/components/features";
 import Footer from "@/components/footer";
-import Hero from "@/components/hero";
 import HLRLookup from "@/components/hlr-lookup";
 import { Navbar } from "@/components/navbar";
 import Testimonials from "@/components/testimonials";
@@ -11,8 +10,10 @@ import CardPost from "@/components/card-post";
 import { getAllPosts } from "@/lib/posts";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CirclePlay } from "lucide-react";
 import JsonLd from "@/components/json-ld";
+import { Badge } from "@/components/ui/badge";
+import LogoCloud from "@/components/logo-cloud";
 
 export default function Home() {
   const latestPosts = getAllPosts().slice(0, 3);
@@ -47,9 +48,125 @@ export default function Home() {
       <JsonLd data={jsonLd} />
       <Navbar />
       <main className="pt-16 xs:pt-20 sm:pt-24">
-        <Hero />
+        {/* Static Hero Section */}
+        <div className="min-h-[calc(100vh-6rem)] flex flex-col items-center py-12 xs:py-16 sm:py-20 px-4 xs:px-6">
+          <div className="flex items-center justify-center">
+            <div className="text-center max-w-2xl">
+              <Badge className="bg-primary rounded-full py-1 border-none">
+                Layanan Cek Lokasi Nomor HLRLookup Indonesia 🚩
+              </Badge>
+              <h1 className="mt-6 text-[2rem] xs:text-[2.5rem] sm:text-[3rem] md:text-[3.5rem] font-bold leading-[1.2] tracking-tight">
+                Lacak Lokasi Nomor Telepon Berdasarkan HLR Indonesia
+              </h1>
+              <p className="mt-6 max-w-[60ch] xs:text-lg">
+                Lacak perkiraan lokasi kartu SIM dan asal operator melalui data HLR.
+                Bukan pelacakan GPS real-time. Cocok untuk validasi pelanggan,
+                kebutuhan bisnis, dan pengecekan asal operator. 📍
+              </p>
+              <div className="mt-12 flex flex-col sm:flex-row items-center sm:justify-center gap-4">
+                <Button
+                  size="lg"
+                  className="w-full sm:w-auto rounded-full text-base"
+                >
+                  Mulai Cek <ArrowUpRight className="h-5! w-5!" />
+                </Button>
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="w-full sm:w-auto rounded-full text-base shadow-none"
+                >
+                  <CirclePlay className="h-5! w-5!" /> Cara Kerja
+                </Button>
+              </div>
+            </div>
+          </div>
+          <LogoCloud className="mt-24 max-w-3xl mx-auto" />
+        </div>
+        
+        {/* Dynamic HLR Lookup Component */}
         <HLRLookup />
-        <Features />
+        
+        {/* Static Features Section */}
+        <div id="features" className="w-full py-12 xs:py-20 px-6">
+          <h2 className="text-3xl xs:text-4xl sm:text-5xl font-bold tracking-tight text-center">
+            Keunggulan Layanan Kami
+          </h2>
+          <div className="w-full max-w-(--breakpoint-lg) mx-auto mt-10 sm:mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="flex flex-col bg-background border rounded-xl py-6 px-5">
+              <div className="mb-3 h-10 w-10 flex items-center justify-center bg-muted rounded-full">
+                <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold">Pencarian Cepat & Akurat</h3>
+              <p className="mt-1 text-foreground/80 text-[15px]">
+                Masukkan nomor, sistem menormalkan format otomatis dan menampilkan hasil dalam hitungan detik.
+              </p>
+            </div>
+            
+            <div className="flex flex-col bg-background border rounded-xl py-6 px-5">
+              <div className="mb-3 h-10 w-10 flex items-center justify-center bg-muted rounded-full">
+                <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold">Sumber Data HLR</h3>
+              <p className="mt-1 text-foreground/80 text-[15px]">
+                Informasi berdasarkan HLR operator untuk perkiraan lokasi registrasi kartu SIM.
+              </p>
+            </div>
+            
+            <div className="flex flex-col bg-background border rounded-xl py-6 px-5">
+              <div className="mb-3 h-10 w-10 flex items-center justify-center bg-muted rounded-full">
+                <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold">Deteksi Provider Otomatis</h3>
+              <p className="mt-1 text-foreground/80 text-[15px]">
+                Kenali asal operator (Telkomsel, XL, Indosat, Axis) dari prefix nomor.
+              </p>
+            </div>
+            
+            <div className="flex flex-col bg-background border rounded-xl py-6 px-5">
+              <div className="mb-3 h-10 w-10 flex items-center justify-center bg-muted rounded-full">
+                <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold">Format Nomor Fleksibel</h3>
+              <p className="mt-1 text-foreground/80 text-[15px]">
+                Dukungan 08xxxx, 62xxxx, hingga +62xxxx—termasuk format WhatsApp dengan tanda hubung.
+              </p>
+            </div>
+            
+            <div className="flex flex-col bg-background border rounded-xl py-6 px-5">
+              <div className="mb-3 h-10 w-10 flex items-center justify-center bg-muted rounded-full">
+                <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold">Kegunaan untuk Bisnis</h3>
+              <p className="mt-1 text-foreground/80 text-[15px]">
+                Validasi data pelanggan, analisis asal operator, dan verifikasi nomor secara cepat.
+              </p>
+            </div>
+            
+            <div className="flex flex-col bg-background border rounded-xl py-6 px-5">
+              <div className="mb-3 h-10 w-10 flex items-center justify-center bg-muted rounded-full">
+                <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold">Penjelasan Transparan</h3>
+              <p className="mt-1 text-foreground/80 text-[15px]">
+                Hasil menampilkan perkiraan lokasi HLR, bukan lokasi GPS real-time.
+              </p>
+            </div>
+          </div>
+        </div>
         
         {/* Artikel Terbaru */}
         <Section id="blog" background="muted">
