@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
     ignoreBuildErrors: true,
   },
   // Optimasi untuk SSG dan static generation
-  trailingSlash: true,
+  trailingSlash: false,
   // Disable server-side features untuk static export
   eslint: {
     ignoreDuringBuilds: true,
