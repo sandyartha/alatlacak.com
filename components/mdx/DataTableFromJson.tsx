@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useState, useEffect, Suspense, useMemo } from "react";
-import { useSearchParams, usePathname } from "next/navigation";
+import React, { Suspense, useMemo } from "react";
+import { usePathname } from "next/navigation";
 import DataTable from "@/components/DataTable";
 import samsung from "@/data/samsung.json";
 import tiktok from "@/data/100-tiktok-indonesia.json";
@@ -90,9 +90,7 @@ const makeImageElement = (src?: string, alt?: string) => {
 };
 
 function DataTableContent({ src }: { src: DatasetKey }) {
-  const searchParams = useSearchParams();
   const pathname = usePathname();
-  const [currentPage, setCurrentPage] = useState(1);
   const raw = datasets[src] ?? [];
 
   // Calculate currentPath using useMemo for stability
@@ -183,12 +181,7 @@ function DataTableContent({ src }: { src: DatasetKey }) {
       ? Object.keys(data[0])
       : [];
 
-  useEffect(() => {
-    if (searchParams) {
-      const page = searchParams.get('page');
-      setCurrentPage(page ? parseInt(page, 10) : 1);
-    }
-  }, [searchParams]);
+  // No pagination needed - showing all data statically
 
   const headerLabels: Record<string, string> | undefined =
     src === "tiktok"
@@ -225,9 +218,7 @@ function DataTableContent({ src }: { src: DatasetKey }) {
     <DataTable 
       data={data} 
       columns={columns ?? []} 
-      slug={currentPath || src} // Use currentPath for pagination URLs, fallback to src
-      page={currentPage} 
-      pageSize={61} 
+      slug={currentPath || src} // Use currentPath for URLs, fallback to src
       enableSearch 
       headerLabels={headerLabels}
       platformType={src} // Pass platform type separately for platform-specific logic
