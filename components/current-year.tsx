@@ -1,21 +1,5 @@
-"use client";
-
-import { useEffect, useState } from "react";
-
 export default function CurrentYear() {
-  const [year, setYear] = useState("");
-  const [isMounted, setIsMounted] = useState(false);
-
-  useEffect(() => {
-    setIsMounted(true);
-    setYear(new Date().getFullYear().toString());
-  }, []);
-
-  // Prevent hydration mismatch by not rendering until mounted
-  if (!isMounted) {
-    return <span>2024</span>; // Fallback year
-  }
-
+  const year = new Date().getFullYear().toString();
   return <span>{year}</span>;
 }
 
