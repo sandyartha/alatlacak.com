@@ -33,8 +33,8 @@ export const Logo = () => (
       />
     </svg>
     
-    {/* Logo Text */}
-    <span className="text-xl font-bold text-black dark:text-blue-500">
+    {/* Logo Text - Hidden on mobile */}
+    <span className="hidden sm:block text-xl font-bold text-black dark:text-blue-500">
       AlatLacak.com
     </span>
   </div>
