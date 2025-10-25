@@ -2,11 +2,6 @@ import { getMdxBySlug } from '@/lib/mdx';
 import PageLayout from '@/components/layouts/page-layout';
 import type { Metadata } from 'next';
 
-// Generate static params for SSG
-export async function generateStaticParams() {
-  return [{ slug: 'about' }];
-}
-
 // Generate metadata at build time
 export async function generateMetadata(): Promise<Metadata> {
   const page = await getMdxBySlug('about');
