@@ -34,6 +34,16 @@ export async function getMdxBySlug(slug: string): Promise<Post | null> {
   }
 }
 
+// Function to get all static pages for SSG
+export async function getAllStaticPages(): Promise<string[]> {
+  const contentDir = path.join(process.cwd(), 'content');
+  const files = await fs.readdir(contentDir);
+  
+  return files
+    .filter(file => file.endsWith('.mdx'))
+    .map(file => file.replace('.mdx', ''));
+}
+
 export async function serializeMDX(source: string) {
   return source;
 }

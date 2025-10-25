@@ -2,6 +2,12 @@ import { getMdxBySlug } from '@/lib/mdx';
 import PageLayout from '@/components/layouts/page-layout';
 import type { Metadata } from 'next';
 
+// Generate static params for SSG
+export async function generateStaticParams() {
+  return [{ slug: 'privacy-policy' }];
+}
+
+// Generate metadata at build time
 export async function generateMetadata(): Promise<Metadata> {
   const page = await getMdxBySlug('privacy-policy');
   
@@ -23,6 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
+// Static page component - will be pre-rendered at build time
 export default async function PrivacyPolicyPage() {
   const page = await getMdxBySlug('privacy-policy');
 

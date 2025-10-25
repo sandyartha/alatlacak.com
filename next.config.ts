@@ -27,10 +27,8 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
     unoptimized: false,
   },
-  // Output configuration untuk Vercel
-  output: 'standalone',
-  // Optimasi build
-  swcMinify: true,
+  // Output configuration untuk static generation
+  // output: 'export', // Commented out for now to test SSG
   // Static generation optimization
   generateBuildId: async () => {
     return 'build-' + Date.now();
