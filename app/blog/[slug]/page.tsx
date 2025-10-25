@@ -12,6 +12,9 @@ import DateFormatter from "@/components/date-formatter";
 import { getReadingStats } from "@/lib/reading-time";
 import { ArticleJsonLd } from "@/components/json-ld";
 
+// Force static generation for blog posts
+export const dynamic = 'force-static';
+
 interface PageProps {
   params: Promise<{
     slug: string;
