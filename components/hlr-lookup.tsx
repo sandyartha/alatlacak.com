@@ -260,9 +260,10 @@ export default function HLRLookup() {
                 onKeyDown={handleKeyDown}
                 disabled={isFormDisabled}
                   aria-label="Input nomor HP untuk cek HLR"
-                  className="pl-12 pr-4 rounded-full border-2 border-blue-500 dark:border-blue-400 focus:border-blue-600 dark:focus:border-blue-300 shadow-lg dark:shadow-blue-900/20 py-4 text-center text-lg md:text-xl h-16 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:ring-2 focus:ring-blue-200 dark:focus:ring-blue-800 transition-all duration-200 outline-none disabled:opacity-50 disabled:cursor-not-allowed bg-white dark:bg-gray-900 hover:border-blue-600 dark:hover:border-blue-300"
+                  className="pl-12 pr-12 rounded-full border-2 border-blue-500 dark:border-blue-400 focus:border-blue-600 dark:focus:border-blue-300 shadow-lg dark:shadow-blue-900/20 py-4 text-center text-lg md:text-xl h-16 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:ring-2 focus:ring-blue-200 dark:focus:ring-blue-800 transition-all duration-200 outline-none disabled:opacity-50 disabled:cursor-not-allowed bg-white dark:bg-gray-900 hover:border-blue-600 dark:hover:border-blue-300"
                   style={{ 
                     boxShadow: "0 4px 12px rgba(59, 130, 246, 0.15)",
+                    textAlign: "center"
                   }}
                 />
                 <div className="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
