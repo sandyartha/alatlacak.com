@@ -130,7 +130,12 @@ export default function DataTable<T extends GenericRecord>({
               return (
                 <div key={idx} className="p-4">
                   <div className="flex items-start gap-4">
-                        <div className="shrink-0">{imageNode}</div>
+                        <div className="shrink-0 flex flex-col items-center gap-2">
+                          <div className="w-8 h-8 bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded-full flex items-center justify-center text-sm font-medium">
+                            {idx + 1}
+                          </div>
+                          {imageNode}
+                        </div>
                         <div className="flex-1">
                           {/* For YouTube show name then full_name (if present) */}
                           {platformType === "youtube" ? (
