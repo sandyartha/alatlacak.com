@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: PageProps) {
   const postWithThumbnail = post as typeof post & { thumbnail?: string };
   const ogImageUrl = postWithThumbnail.thumbnail 
     ? postWithThumbnail.thumbnail 
-    : `/api/og?title=${encodeURIComponent(post.title)}`;
+    : `https://www.alatlacak.com/api/og?url=${encodeURIComponent(`/blog/${post.slug}`)}`;
 
   return {
     title: `${post.title} - Blog Cek Nomor HLR`,
@@ -97,7 +97,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   const postWithThumbnail = post as typeof post & { thumbnail?: string };
   const ogImageUrl = postWithThumbnail.thumbnail 
     ? postWithThumbnail.thumbnail 
-    : `/api/og?title=${encodeURIComponent(post.title)}`;
+    : `https://www.alatlacak.com/api/og?url=${encodeURIComponent(`/blog/${post.slug}`)}`;
 
   return (
     <>
