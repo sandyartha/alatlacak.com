@@ -2,12 +2,12 @@ import { NextRequest, NextResponse } from "next/server";
 
 const ALLOWED_DOMAINS = [
   "https://www.alatlacak.com",
-  "https://alatlacak.com",
-  "http://localhost:3000",
-  "http://localhost:3001",
-  "http://127.0.0.1:3000",
-  "http://127.0.0.1:3001",
-  "http://192.168.1.10:3001",
+  // "https://alatlacak.com",
+  // "http://localhost:3000",
+  // "http://localhost:3001",
+  // "http://127.0.0.1:3000",
+  // "http://127.0.0.1:3001",
+  // "http://192.168.1.10:3001",
 ];
 
 const BLOCKED_AGENTS = ["curl", "wget", "python", "scrapy", "bot"];

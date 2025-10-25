@@ -244,7 +244,7 @@ export default function HLRLookup() {
           {/* Input Section */}
           <div className="mb-8">
             <div className="mb-6">
-              <label htmlFor="hlr-phone-input" className="block mb-2 text-center font-medium text-blue-800 dark:text-blue-200 text-lg">
+              <label id="hlr-tracker" htmlFor="hlr-phone-input" className="block mb-2 text-center font-medium text-blue-800 dark:text-blue-200 text-lg">
                 📱 Masukkan nomor HP untuk cek posisi
               </label>
               <div className="relative">

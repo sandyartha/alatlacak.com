@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: PageProps) {
     : `https://www.alatlacak.com/api/og?url=${encodeURIComponent(`/blog/${post.slug}`)}`;
 
   return {
-    title: `${post.title} - Blog Cek Nomor HLR`,
+    title: `${post.title}`,
     description: post.excerpt,
     alternates: {
       canonical: canonicalUrl,

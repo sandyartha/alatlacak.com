@@ -67,15 +67,21 @@ export default function Home() {
                 <Button
                   size="lg"
                   className="w-full sm:w-auto rounded-full text-base"
+                  asChild
                 >
-                  Mulai Cek <ArrowUpRight className="h-5! w-5!" />
+                  <a href="#hlr-tracker">
+                    Mulai Cek <ArrowUpRight className="h-5! w-5!" />
+                  </a>
                 </Button>
                 <Button
                   variant="outline"
                   size="lg"
                   className="w-full sm:w-auto rounded-full text-base shadow-none"
+                  asChild
                 >
-                  <CirclePlay className="h-5! w-5!" /> Cara Kerja
+                  <a href="#hlr-tracker">
+                    <CirclePlay className="h-5! w-5!" /> Cara Kerja
+                  </a>
                 </Button>
               </div>
             </div>
