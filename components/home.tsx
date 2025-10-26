@@ -14,16 +14,20 @@ import { ArrowRight, ArrowUpRight, CirclePlay } from "lucide-react";
 import JsonLd from "@/components/json-ld";
 import { Badge } from "@/components/ui/badge";
 import LogoCloud from "@/components/logo-cloud";
+import { getMdxBySlug } from "@/lib/mdx";
 
-export default function Home() {
+export default async function Home() {
   const latestPosts = getAllPosts().slice(0, 3);
+  
+  // Get MDX content for index
+  const indexContent = await getMdxBySlug('index');
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Lacak Nomor HP | Cek Posisi HLR Lookup dengan AlatLacak.com",
+    name: indexContent?.title ?? "Lacak Nomor HP | Cek Posisi HLR Lookup dengan AlatLacak.com",
     url: "https://www.alatlacak.com",
-    description: "Cek nomor HLR, lokasi, dan operator dengan mudah. Dapatkan informasi alamat lengkap tentang nomor telepon seluler di Indonesia.",
+    description: indexContent?.description ?? "Lacak nomor HP semua operator. Cek lokasi HLR, kode area, dan provider dengan mudah melacak SIM dengan cepat, akurat, dan gratis!",
     potentialAction: {
       "@type": "SearchAction",
       target: {
@@ -38,7 +42,7 @@ export default function Home() {
       url: "https://www.alatlacak.com",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.alatlacak.com/android-chrome-512x512.png"
+        url: "https://www.alatlacak.com/logo.png"
       }
     }
   };
@@ -91,6 +95,37 @@ export default function Home() {
         
         {/* Dynamic HLR Lookup Component */}
         <HLRLookup />
+
+        {/* HLR Lookup Info Section */}
+        {indexContent && (
+          <div id="tentang-hlr" className="relative w-full py-20">
+            {/* Grid Lines Background with Radial Mask */}
+            <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-blue-950/20 dark:via-indigo-950/20 dark:to-purple-950/20">
+              {/* Grid Pattern */}
+              <div className="absolute inset-0 bg-grid-pattern opacity-40 dark:opacity-20" 
+                   style={{
+                     backgroundImage: 'linear-gradient(to right, rgba(59, 130, 246, 0.1) 1px, transparent 1px), linear-gradient(to bottom, rgba(59, 130, 246, 0.1) 1px, transparent 1px)',
+                     backgroundSize: '40px 40px'
+                   }}
+              />
+              {/* Radial Gradient Mask */}
+              <div className="absolute inset-0 bg-gradient-radial from-transparent via-transparent to-white/60 dark:to-black/60" />
+            </div>
+            
+            {/* Content */}
+            <div className="relative z-10">
+              <div className="prose prose-lg max-w-4xl mx-auto px-6 dark:prose-invert 
+                            [&_a]:text-primary [&_a]:underline [&_a]:decoration-primary/30 [&_a]:underline-offset-2 
+                            [&_a]:hover:text-primary [&_a]:hover:decoration-primary/60 [&_a]:transition-all [&_a]:duration-200
+                            [&_h1]:text-gray-900 dark:[&_h1]:text-gray-100
+                            [&_h2]:text-gray-900 dark:[&_h2]:text-gray-100
+                            [&_h3]:text-gray-900 dark:[&_h3]:text-gray-100
+                            [&_p]:text-gray-700 dark:[&_p]:text-gray-300">
+                {indexContent.content}
+              </div>
+            </div>
+          </div>
+        )}
         
         {/* Static Features Section */}
         <div id="features" className="w-full py-12 xs:py-20 px-6">
@@ -173,6 +208,8 @@ export default function Home() {
             </div>
           </div>
         </div>
+        
+        
         
         {/* Artikel Terbaru */}
         <Section id="blog" background="muted">

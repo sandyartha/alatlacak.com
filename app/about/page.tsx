@@ -8,8 +8,8 @@ export async function generateMetadata(): Promise<Metadata> {
   
   if (!page) {
     return {
-      title: 'About Us - AlatLacak.com',
-      description: 'About page not found',
+      title: page.title,
+      description: page.description,
     };
   }
 

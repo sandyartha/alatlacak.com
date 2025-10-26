@@ -9,8 +9,8 @@ export async function generateMetadata(): Promise<Metadata> {
   
   if (!page) {
     return {
-      title: 'Privacy Policy - AlatLacak.com',
-      description: 'Privacy Policy page not found',
+      title: page.title,
+      description: page.description,
     };
   }
 

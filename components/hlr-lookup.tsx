@@ -176,7 +176,7 @@ export default function HLRLookup() {
         // Add 6 second delay before showing result
         setTimeout(() => {
           setShowResult(true);
-        }, 6000);
+        }, 2000);
         
       } catch (error) {
         console.error('Error calling API /api/hlr/lookup:', error);
@@ -476,101 +476,7 @@ export default function HLRLookup() {
             </p>
           </div>
 
-          <div id="tentang-hlr" className="bg-blue-50 dark:bg-blue-950/50 rounded-xl p-6 border border-blue-200 dark:border-blue-900/50 shadow-sm transition-colors">
-            <h2 className="text-lg font-semibold text-blue-900 dark:text-blue-300 mb-4">
-            Tentang HLR Lookup Indonesia 📱
-            </h2>
-
-          <div className="text-sm leading-relaxed text-blue-800 dark:text-blue-200 space-y-4">
-            <p>
-              <strong>HLR (Home Location Register)</strong> bukan alat pelacak nomor, ya 😅 — melainkan sistem
-              sederhana yang membantu Anda mengetahui <em>asal area</em> sebuah nomor, khususnya nomor GSM.
-              Ibaratnya, HLR ini seperti “akte lahir” untuk nomor ponsel Anda: walaupun Anda sudah pindah ke
-              mana pun, tempat lahirnya tetap sama!
-            </p>
-
-            <p>
-              Kalau pada telepon rumah (PSTN) kita mengenal istilah “kode area” — seperti <code>021</code> untuk
-              Jakarta atau <code>022</code> untuk Bandung — maka di dunia GSM, kode area ini serupa tapi tak sama:
-              disebut HLR, dan cara mendeteksinya sedikit berbeda.
-            </p>
-
-            <h5 className="font-medium text-blue-900 dark:text-blue-300">Cara membaca HLR nomor GSM:</h5>
-            <ul className="list-decimal list-inside ml-4 space-y-1">
-              <li>Nomor GSM umumnya terdiri dari 10–12 digit, misalnya: <code>0812 1234 5678</code>.</li>
-              <li>Empat digit pertama (<code>0812</code>) menunjukkan kode operator.</li>
-              <li>Dua hingga empat digit berikutnya adalah kode HLR (bergantung operator).</li>
-              <li>Sisanya merupakan nomor pelanggan.</li>
-            </ul>
-
-            <p>
-              Dalam contoh di atas, <code>0812</code> menandakan operator <strong>Telkomsel</strong>, dan tiga digit
-              berikutnya <code>123</code> menunjukkan bahwa nomor tersebut <em>terdaftar</em> di wilayah Jakarta.
-              Jadi, baik Anda berada di Bali, Bandung, atau bahkan Bekasi — hasil HLR-nya tetap: Telkomsel Jakarta 📍.
-            </p>
-
-            <p>
-              Aplikasi web ini bisa digunakan langsung dari browser tanpa perlu menginstal apa pun di Android
-              atau iPhone. ✨ Cukup buka situsnya, masukkan nomor, dan hasilnya muncul seketika — bahkan sudah
-              terintegrasi dengan peta modern seperti <strong>Google Maps</strong> dan <strong>Mapbox</strong> 🗺️ untuk
-              tampilan wilayah yang lebih interaktif.
-              <a href="#contoh-nomor" className="text-blue-600 dark:text-blue-400 hover:underline">
-                Coba dengan contoh nomor yang tersedia
-              </a>.
-            </p>
-
-            <p>
-              Perlu digarisbawahi, fitur ini bukan alat untuk melacak posisi HP, tablet, atau laptop yang hilang
-              secara akurat — apalagi “melacak keberadaan mantan atau pacar yang hilang sinyal” 💔😆. Tujuannya
-              murni untuk membantu pengguna memahami area asal nomor GSM, bukan melakukan pelacakan pribadi.
-            </p>
-
-            <p>
-              Menariknya, banyak yang mencari <em>cara mengetahui dari mana asal nomor WhatsApp seseorang, baik dari nomor tidak dikenal atau nomor <strong>penipu</strong></em> —
-              bukan untuk kepo, tapi sekadar ingin tahu apakah nomor itu benar berasal dari area yang sama.
-              Nah, konsepnya mirip dengan <strong>pencarian HLR</strong>: kita tidak benar-benar tahu lokasi fisiknya,
-              tapi bisa menebak “tempat lahir digital”-nya. Jadi kalau penasaran “asal usul nomor misterius”,
-              fitur <strong>cek HLR online</strong> ini bisa jadi cara yang aman dan etis untuk menjawab rasa ingin tahu.
-            </p>
-
-            <p>
-              Selain itu, sistem HLR Lookup ini juga cocok bagi yang ingin melakukan <strong>cek asal nomor GSM online</strong>,
-              <strong>verifikasi provider kartu</strong>, atau sekadar menelusuri <strong>peta registrasi nomor seluler Indonesia</strong>.
-              Dengan peta HLR interaktif, pengguna dapat melihat persebaran wilayah asal nomor secara visual 📡😉.
-            </p>
-
-            <p>
-              Dengan kata lain, Cek posisi dengan HLR Lookup menggambarkan <em>asal registrasi</em> kartu SIM, bukan lokasi fisik orang lain saat ini.
-              Jadi jangan khawatir 😉.
-            </p>
-
-
-
-            <h5 className="font-medium text-blue-900 dark:text-blue-300">
-              Operator yang saat ini terdeteksi oleh sistem HLR Lookup:
-            </h5>
-            <ul className="list-disc list-inside ml-4 space-y-1">
-              <li><strong>Telkomsel:</strong> Kartu Halo, Simpati, Kartu AS</li>
-              <li><strong>Indosat:</strong> IM3, Mentari, Matrix, StarOne</li>
-              <li><strong>XL Axiata:</strong> XL, Axis</li>
-              <li><strong>Three (Hutchison):</strong> 3</li>
-              <li><strong>Smartfren Telecom:</strong> Smartfren</li>
-              <li><strong>Bakrie Telecom:</strong> Esia</li>
-              <li><strong>Mobile-8:</strong> Fren, Hepi</li>
-              <li><strong>Telekomunikasi Indonesia:</strong> PSTN, Flexi</li>
-              <li><strong>Sampoerna Telecom:</strong> Ceria</li>
-              <li><strong>Pasifik Satelit Nusantara:</strong> Byru</li>
-              <li><strong>Batam Bintan Telekomunikasi:</strong> BBT</li>
-            </ul>
-
-            <p className="mt-4 text-xs italic text-blue-800 dark:text-blue-400/80">
-              ⚠️ Catatan penting: Informasi yang ditampilkan hanya mencakup data registrasi awal kartu SIM.
-              Detail pribadi seperti nama pemilik, alamat, dan lokasi aktual sepenuhnya disimpan oleh masing-masing operator
-              dan dijaga kerahasiaannya. Jadi, harap gunakan fitur ini dengan bijak, bukan untuk <em>stalking digital</em> 😇.
-            
-            </p>
-          </div>
-        </div>
+          
 
         </div>
       </div>

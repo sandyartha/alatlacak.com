@@ -220,6 +220,10 @@
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
+  
+  .bg-gradient-radial {
+    background: radial-gradient(circle at center, var(--tw-gradient-from), var(--tw-gradient-via), var(--tw-gradient-to));
+  }
 }
 
 /* Prose styling for blog content */

@@ -12,10 +12,10 @@ export const dynamic = 'force-static';
 
 export const metadata = {
   title: "Blog - AlatLacak.com",
-  description: "Artikel seputar cek nomor HLR, cek lokasi nomor, asal operator, dan tips penggunaan.",
+  description: "Analisis data 100 akun dengan follower terbanyak di YouTube, TikTok, Instagram, dan X. Temukan tren dan strategi di balik popularitas mereka.",
   openGraph: {
     title: "Blog - AlatLacak.com",
-    description: "Artikel seputar cek nomor HLR, cek lokasi nomor, asal operator, dan tips penggunaan.",
+    description: "Analisis data 100 akun dengan follower terbanyak di YouTube, TikTok, Instagram, dan X. Temukan tren dan strategi di balik popularitas mereka.",
     url: "https://www.alatlacak.com/blog",
   },
 };

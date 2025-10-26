@@ -9,8 +9,8 @@ export async function generateMetadata(): Promise<Metadata> {
   
   if (!page) {
     return {
-      title: 'Contact Us - AlatLacak.com',
-      description: 'Contact page not found',
+      title: page.title,
+      description: page.description,
     };
   }
 
