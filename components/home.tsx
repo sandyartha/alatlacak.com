@@ -218,8 +218,7 @@ export default async function Home() {
               Artikel Terbaru
             </h2>
             <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-              Dapatkan update seputar cek nomor HLR, cek lokasi nomor, asal operator,
-              dan penggunaan layanan yang efektif.
+              Semua hal tentang dunia digital — teknologi, AI, internet, media sosial, dan inovasi terbaru dalam satu tempat. Temukan insight dan tips digital terbaik di sini! 🚀
             </p>
           </div>
           
