@@ -2,7 +2,6 @@
 
 import { useMemo, useState } from "react";
 import { Input } from "@/components/ui/input";
-import { Button } from "@/components/ui/button";
 
 export interface PhoneRecord {
   id: number;
@@ -21,8 +20,6 @@ function formatIDR(value: number): string {
 
 export default function PhoneTable({ data }: { data: PhoneRecord[] }) {
   const [query, setQuery] = useState("");
-  const [page, setPage] = useState(1);
-  const pageSize = 30;
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -30,21 +27,9 @@ export default function PhoneTable({ data }: { data: PhoneRecord[] }) {
     return data.filter((p) => p.nama.toLowerCase().includes(q));
   }, [query, data]);
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
-  const currentPage = Math.min(page, totalPages);
-
-  const paginated = useMemo(() => {
-    const start = (currentPage - 1) * pageSize;
-    return filtered.slice(start, start + pageSize);
-  }, [filtered, currentPage]);
-
   const handleSearchChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setQuery(e.target.value);
-    setPage(1);
   };
-
-  const goPrev = () => setPage((p) => Math.max(1, p - 1));
-  const goNext = () => setPage((p) => Math.min(totalPages, p + 1));
 
   return (
     <div className="mt-4">
@@ -58,7 +43,7 @@ export default function PhoneTable({ data }: { data: PhoneRecord[] }) {
           />
         </div>
         <div className="text-sm text-muted-foreground">
-          Menampilkan {paginated.length} dari {filtered.length} item
+          Menampilkan {filtered.length} item
         </div>
       </div>
 
@@ -73,7 +58,7 @@ export default function PhoneTable({ data }: { data: PhoneRecord[] }) {
             </tr>
           </thead>
           <tbody>
-            {paginated.map((p) => (
+            {filtered.map((p) => (
               <tr key={p.id} className="border-t">
                 <td className="px-4 py-3 whitespace-nowrap">{p.id}</td>
                 <td className="px-4 py-3 whitespace-nowrap font-medium text-foreground">{p.nama}</td>
@@ -81,7 +66,7 @@ export default function PhoneTable({ data }: { data: PhoneRecord[] }) {
                 <td className="px-4 py-3 whitespace-nowrap">{formatIDR(p.harga)}</td>
               </tr>
             ))}
-            {paginated.length === 0 && (
+            {filtered.length === 0 && (
               <tr>
                 <td className="px-4 py-8 text-center text-muted-foreground" colSpan={4}>
                   Tidak ada hasil untuk &quot;{query}&quot;
@@ -90,16 +75,6 @@ export default function PhoneTable({ data }: { data: PhoneRecord[] }) {
             )}
           </tbody>
         </table>
-      </div>
-
-      <div className="mt-4 flex items-center justify-between gap-3">
-        <div className="text-sm text-muted-foreground">
-          Halaman {currentPage} dari {totalPages}
-        </div>
-        <div className="flex gap-2">
-          <Button variant="outline" onClick={goPrev} disabled={currentPage === 1}>Sebelumnya</Button>
-          <Button onClick={goNext} disabled={currentPage === totalPages}>Berikutnya</Button>
-        </div>
       </div>
     </div>
   );

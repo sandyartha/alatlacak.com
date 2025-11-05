@@ -53,19 +53,42 @@ export default async function Home() {
       <Navbar />
       <main className="pt-16 xs:pt-20 sm:pt-24">
         {/* Static Hero Section */}
-        <div className="min-h-[calc(100vh-6rem)] flex flex-col items-center py-12 xs:py-16 sm:py-20 px-4 xs:px-6">
-          <div className="flex items-center justify-center">
-            <div className="text-center max-w-2xl">
+        <div className="relative min-h-[calc(100vh-6rem)] flex flex-col items-center py-12 xs:py-16 sm:py-20 px-4 xs:px-6 overflow-hidden isolate">
+          {/* Grid Lines Background with Gradient Fade */}
+          <div className="absolute inset-0 -z-10 pointer-events-none">
+            {/* Grid Pattern */}
+            <div className="absolute inset-0 dark:hidden" 
+                 style={{
+                   backgroundImage: 'linear-gradient(to right, rgba(59, 130, 246, 0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(59, 130, 246, 0.05) 1px, transparent 1px)',
+                   backgroundSize: '60px 60px',
+                   maskImage: 'linear-gradient(to bottom, transparent, rgba(0,0,0,0.1) 20%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.8) 80%, transparent)',
+                   WebkitMaskImage: 'linear-gradient(to bottom, transparent, rgba(0,0,0,0.1) 20%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.8) 80%, transparent)'
+                 }}
+            />
+            {/* Grid Pattern Dark Mode */}
+            <div className="absolute inset-0 hidden dark:block" 
+                 style={{
+                   backgroundImage: 'linear-gradient(to right, rgba(99, 102, 241, 0.08) 1px, transparent 1px), linear-gradient(to bottom, rgba(99, 102, 241, 0.08) 1px, transparent 1px)',
+                   backgroundSize: '60px 60px',
+                   maskImage: 'linear-gradient(to bottom, transparent, rgba(0,0,0,0.1) 20%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.8) 80%, transparent)',
+                   WebkitMaskImage: 'linear-gradient(to bottom, transparent, rgba(0,0,0,0.1) 20%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.8) 80%, transparent)'
+                 }}
+            />
+            {/* Gradient Overlay */}
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background" />
+          </div>
+          
+          <div className="relative z-10 flex flex-col items-center">
+            <div className="flex items-center justify-center">
+              <div className="text-center max-w-2xl">
               <Badge className="bg-primary rounded-full py-1 border-none">
-                Layanan Cek Lokasi Nomor HLRLookup Indonesia 🚩
+                Layanan Cek Posisi Lokasi Nomor HLR Lookup Indonesia 🚩
               </Badge>
               <h1 className="mt-6 text-[2rem] xs:text-[2.5rem] sm:text-[3rem] md:text-[3.5rem] font-bold leading-[1.2] tracking-tight">
-                Lacak Lokasi Nomor Telepon Berdasarkan HLR Indonesia
+                Cek Posisi Lokasi Nomor HLR Lookup dengan Alat Lacak Gratis
               </h1>
               <p className="mt-6 max-w-[60ch] xs:text-lg">
-                Lacak perkiraan lokasi kartu SIM dan asal operator melalui data HLR.
-                Bukan pelacakan GPS real-time. Cocok untuk validasi pelanggan,
-                kebutuhan bisnis, dan pengecekan asal operator. 📍
+              Lacak perkiraan wilayah dan operator kartu SIM melalui data prefix/HLR lookup. Perlu dicatat: ini memberikan indikasi operator/area. Cocok untuk validasi pelanggan dan keperluan bisnis. 📍
               </p>
               <div className="mt-12 flex flex-col sm:flex-row items-center sm:justify-center gap-4">
                 <Button
@@ -91,6 +114,7 @@ export default async function Home() {
             </div>
           </div>
           <LogoCloud className="mt-24 max-w-3xl mx-auto" />
+          </div>
         </div>
         
         {/* Dynamic HLR Lookup Component */}
@@ -98,9 +122,9 @@ export default async function Home() {
 
         {/* HLR Lookup Info Section */}
         {indexContent && (
-          <div id="tentang-hlr" className="relative w-full py-20">
+          <div id="tentang-hlr" className="relative w-full py-20 scroll-mt-28 isolate">
             {/* Grid Lines Background with Radial Mask */}
-            <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-blue-950/20 dark:via-indigo-950/20 dark:to-purple-950/20">
+            <div className="absolute inset-0 -z-10 pointer-events-none bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-blue-950/20 dark:via-indigo-950/20 dark:to-purple-950/20">
               {/* Grid Pattern */}
               <div className="absolute inset-0 bg-grid-pattern opacity-40 dark:opacity-20" 
                    style={{
@@ -224,7 +248,7 @@ export default async function Home() {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
             {latestPosts.map((post) => (
-              <CardPost key={post.slug} post={post} />
+              <CardPost key={`${post.slug}-${post.lang}`} post={post} />
             ))}
           </div>
           

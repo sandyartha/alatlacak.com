@@ -4,6 +4,27 @@
 Sumber: https://www.shadcnui-blocks.com/templates
 
 
+
+
+
+---------------------------
+
+1. Cloudnary (TikTok)
+
+Email: ponselpintar7382@gmail.com
+Nama: Aariz Amat
+
+api secret: jQAg9bOkkXheIkT-8gJIHLdALNI
+api key: 963485757371993
+
+
+EXAMPLE:
+https://res.cloudinary.com/dauxogjv3/image/upload/t_profile/cld-sample.jpg
+
+
+---------------------------
+
+
 Sebuah website landing page dan blog yang dibangun dengan Next.js 15, Tailwind CSS 4, dan Shadcn UI. Project ini menggunakan App Router dan mendukung MDX untuk konten blog.
 
 ## 🚀 Fitur

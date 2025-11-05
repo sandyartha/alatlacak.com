@@ -12,6 +12,8 @@ interface CardPostProps {
 }
 
 const CardPost: React.FC<CardPostProps> = ({ post, className }) => {
+  // Construct the correct URL based on language
+  const postUrl = post.lang === 'en' ? `/blog/${post.slug}/en` : `/blog/${post.slug}`;
 
   return (
     <Card className={`h-full transition-all duration-300 hover:shadow-lg ${className}`}>
@@ -24,7 +26,7 @@ const CardPost: React.FC<CardPostProps> = ({ post, className }) => {
         </div>
         <CardTitle className="line-clamp-2">
           <Link 
-            href={`/blog/${post.slug}`}
+            href={postUrl}
             className="hover:text-primary transition-colors"
           >
             {post.title}

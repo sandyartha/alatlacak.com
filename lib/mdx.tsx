@@ -8,12 +8,14 @@ import matter from 'gray-matter';
 import PhoneTable from '@/components/PhoneTable';
 import PhoneTableFromJson from '@/components/mdx/PhoneTableFromJson';
 import DataTableFromJson from '@/components/mdx/DataTableFromJson';
+import TikTokTableFromJson from '@/components/mdx/TikTokTableFromJson';
 import type { Post } from '@/types/post';
 
 const components = {
   PhoneTable,
   PhoneTableFromJson,
   DataTableFromJson,
+  TikTokTableFromJson,
 };
 
 export async function getMdxBySlug(slug: string): Promise<Post | null> {

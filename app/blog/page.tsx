@@ -34,8 +34,7 @@ export default function Blog() {
               Blog
             </h1>
             <p className="text-xl text-muted-foreground mb-8">
-              Baca artikel terkait cek nomor HLR, cek lokasi nomor, asal operator,
-              dan praktik terbaik penggunaan layanan.
+              Blog ini membahas segala hal tentang dunia digital — mulai dari teknologi terbaru, internet, media sosial, keamanan siber, hingga tren digital marketing. Dapatkan wawasan, tips, dan panduan praktis untuk mengikuti perkembangan era digital yang terus berubah.
             </p>
           </div>
         </Section>
@@ -73,7 +72,7 @@ export default function Blog() {
             {posts.length > 0 ? (
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {posts.map((post) => (
-                  <CardPost key={post.slug} post={post} />
+                  <CardPost key={`${post.slug}-${post.lang}`} post={post} />
                 ))}
               </div>
             ) : (
