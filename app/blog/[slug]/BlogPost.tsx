@@ -52,7 +52,7 @@ export default async function BlogPost({ slug, locale }: BlogPostProps) {
         <Section>
           <div className="max-w-4xl mx-auto">
             <Button variant="ghost" asChild className="mb-6">
-              <Link href={locale === 'en' ? '/blog/en' : '/blog'}>
+              <Link href={'/blog'}>
                 <ArrowLeft className="h-4 w-4 mr-2" />
                 {locale === 'en' ? 'Back to Blog' : 'Kembali ke Blog'}
               </Link>
