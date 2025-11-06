@@ -27,6 +27,8 @@ export async function generateMetadata({ params }: PageProps) {
   }
 
   const canonicalUrl = `https://www.alatlacak.com/blog/${post.slug}/en`;
+  const enUrl = canonicalUrl;
+  const idUrl = `https://www.alatlacak.com/blog/${post.slug}`;
   const postWithThumbnail = post as typeof post & { thumbnail?: string };
   const ogImageUrl = postWithThumbnail.thumbnail
     ? postWithThumbnail.thumbnail
@@ -35,7 +37,14 @@ export async function generateMetadata({ params }: PageProps) {
   return {
     title: post.title,
     description: post.excerpt,
-    alternates: { canonical: canonicalUrl },
+    alternates: {
+      canonical: canonicalUrl,
+      languages: {
+        id: idUrl,
+        en: enUrl,
+        'x-default': idUrl,
+      },
+    },
     openGraph: {
       title: post.title,
       description: post.excerpt,

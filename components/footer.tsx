@@ -82,7 +82,7 @@ const Footer = () => {
         <div className="py-8 flex flex-col-reverse sm:flex-row items-center justify-between gap-x-2 gap-y-5 px-6 xl:px-0">
           {/* Copyright */}
           <span className="text-muted-foreground text-center sm:text-start">
-            &copy; <CurrentYear /> HLR Lookup Indonesia © AlatLacak.com – Layanan pengecekan asal nomor telepon seluler Indonesia.
+            &copy; <CurrentYear /> HLR Lookup Indonesia – AlatLacak.com – Layanan pengecekan asal nomor telepon seluler Indonesia.
           </span>
 
           <div className="flex items-center gap-5 text-muted-foreground">
