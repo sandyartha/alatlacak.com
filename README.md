@@ -149,6 +149,111 @@ Project menggunakan Shadcn UI yang dapat dikustomisasi melalui:
 - Dark mode support dengan next-themes
 - Responsive design dengan mobile-first approach
 
+## 📊 Struktur Komponen Home Page
+
+Home page (`components/home.tsx`) terdiri dari beberapa section berikut:
+
+```
+Home Page Structure
+├── JsonLd (Schema.org Structured Data)
+├── Navbar (Fixed/Scroll-aware Navigation)
+│   └── Logo, NavMenu, ThemeToggle, NavigationSheet
+│
+├── Main Content
+│   ├── 1. Hero Section
+│   │   ├── Badge (Service tagline)
+│   │   ├── H1 (Main headline)
+│   │   ├── P (Description text)
+│   │   └── Action Buttons
+│   │       ├── "Mulai Cek" → Link to #hlr-tracker
+│   │       └── Scroll indicator
+│   │
+│   ├── LogoCloud (Partner/Operator logos)
+│   │
+│   ├── 2. HLR Lookup Component
+│   │   ├── Input form untuk nomor HP
+│   │   ├── Form validation & normalization
+│   │   ├── Search button dengan loading state
+│   │   ├── Results display section
+│   │   ├── Example phone numbers
+│   │   └── Info boxes (disclaimer, features)
+│   │
+│   ├── 3. HLR Info Section (MDX Content)
+│   │   ├── Dynamic background grid
+│   │   └── Prose content dari content/index.mdx
+│   │
+│   ├── 4. Features Section
+│   │   └── 6 Feature cards:
+│   │       ├── Pencarian Cepat & Akurat
+│   │       ├── Sumber Data HLR
+│   │       ├── Deteksi Provider Otomatis
+│   │       ├── Format Nomor Fleksibel
+│   │       ├── Kegunaan untuk Bisnis
+│   │       └── Penjelasan Transparan
+│   │
+│   ├── 5. Latest Blog Articles Section
+│   │   ├── Section header & description
+│   │   ├── CardPost grid (3 articles)
+│   │   │   ├── Post image
+│   │   │   ├── Post title
+│   │   │   ├── Post date & author
+│   │   │   └── Post excerpt
+│   │   └── "Lihat Semua Artikel" button
+│   │
+│   ├── FAQ Component
+│   │   └── Accordion list Q&A
+│   │
+│   ├── Testimonials Component
+│   │   └── User reviews/testimonials
+│   │
+│   └── CTABanner Component
+│       ├── Animated grid pattern background
+│       ├── Heading & description
+│       └── Action buttons:
+│           ├── "Mulai Cek" → Home page (/)
+│           └── "Hubungi Kami" → WhatsApp contact
+│
+├── Footer (Global footer)
+│
+└── WhatsAppButton (Floating button)
+    ├── Animated pulse background
+    ├── Badge indicator (!)
+    ├── Green icon button
+    ├── Text & phone number display
+    └── Floating animation on hover
+```
+
+### Component Details
+
+#### Key Components Import
+| Component | Path | Purpose |
+|-----------|------|---------|
+| **Navbar** | `@/components/navbar` | Navigation with scroll-aware hide |
+| **HLRLookup** | `@/components/hlr-lookup` | Phone number lookup form |
+| **LogoCloud** | `@/components/logo-cloud` | Operator logos display |
+| **Section** | `@/components/section` | Reusable section wrapper |
+| **CardPost** | `@/components/card-post` | Blog post card component |
+| **FAQ** | `@/components/faq` | Accordion FAQ section |
+| **Testimonials** | `@/components/testimonials` | User testimonials section |
+| **CTABanner** | `@/components/cta-banner` | Call-to-action banner |
+| **Footer** | `@/components/footer` | Global footer |
+| **WhatsAppButton** | `@/components/whatsapp-button` | Floating WhatsApp button |
+| **JsonLd** | `@/components/json-ld` | Schema.org structured data |
+
+#### Component Communication
+- **Global Config**: `lib/config.ts` mengatur WhatsApp phone & messaging
+- **MDX Content**: `content/index.mdx` untuk HLR info section
+- **Blog Posts**: `lib/posts.ts` untuk fetch & filter articles
+- **Meta Tags**: Dynamic meta dari `getMdxBySlug('index')`
+
+#### Styling Approach
+- **Hero Section**: Custom grid background + gradient overlay
+- **Feature Cards**: Grid layout (sm:2, lg:3) dengan border & bg
+- **Blog Grid**: Responsive (md:2, lg:3) dengan gap-6
+- **Animations**: Prose styling, hover effects, scroll-aware navbar
+- **Dark Mode**: Supported di semua sections dengan `dark:` prefix
+
+
 ### SEO
 - Edit `components/seo.tsx` untuk kustomisasi meta tags
 - Update `next-sitemap.config.js` untuk konfigurasi sitemap
