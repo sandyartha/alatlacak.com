@@ -22,7 +22,7 @@ export default function PageLayout({
 }: PageLayoutProps) {
   return (
     <>
-      <Navbar />
+      <Navbar variant="fixed" />
       <main className="pt-16 xs:pt-20 sm:pt-24">
         <Section>
           <div className="max-w-4xl mx-auto">

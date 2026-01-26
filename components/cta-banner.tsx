@@ -2,6 +2,7 @@ import { ArrowUpRight, Forward } from "lucide-react";
 import { Button } from "./ui/button";
 import { AnimatedGridPattern } from "./ui/animated-grid-pattern";
 import { cn } from "@/lib/utils";
+import { config } from "@/lib/config";
 
 export default function CTABanner() {
   return (
@@ -35,8 +36,10 @@ export default function CTABanner() {
           </p>
         </div>
         <div className="relative z-0 mt-14 flex flex-col sm:flex-row gap-4">
-          <Button size="lg">
-            Mulai Cek <ArrowUpRight className="h-5! w-5!" />
+          <Button size="lg" asChild>
+            <a href={config.whatsapp.link("Saya ingin cek nomor HLR sekarang")}>
+              Mulai Cek <ArrowUpRight className="h-5! w-5!" />
+            </a>
           </Button>
           <Button size="lg" variant="outline">
             Pelajari Lebih Lanjut <Forward className="h-5! w-5!" />

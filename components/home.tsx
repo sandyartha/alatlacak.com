@@ -1,4 +1,3 @@
-import CTABanner from "@/components/cta-banner";
 import FAQ from "@/components/faq";
 // import Features from "@/components/features";
 import Footer from "@/components/footer";
@@ -7,6 +6,7 @@ import { Navbar } from "@/components/navbar";
 import Testimonials from "@/components/testimonials";
 import Section from "@/components/section";
 import CardPost from "@/components/card-post";
+import WhatsAppButton from "@/components/whatsapp-button";
 import { getAllPosts } from "@/lib/posts";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
@@ -264,8 +264,8 @@ export default async function Home() {
         {/* <Pricing /> */}
         <FAQ />
         <Testimonials />
-        <CTABanner />
         <Footer />
+        <WhatsAppButton />
       </main>
     </>
   );
