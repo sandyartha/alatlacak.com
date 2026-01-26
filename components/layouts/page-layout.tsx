@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/navbar"
 import Footer from "@/components/footer"
+import CTABanner from "@/components/cta-banner"
 import Section from "@/components/section"
 import { ArrowLeft } from "lucide-react"
 import Link from "next/link"
@@ -49,6 +50,7 @@ export default function PageLayout({
           </div>
         </Section>
       </main>
+      <CTABanner />
       <Footer />
     </>
   )

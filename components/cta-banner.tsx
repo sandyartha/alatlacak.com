@@ -1,4 +1,4 @@
-import { ArrowUpRight, Forward } from "lucide-react";
+import { ArrowUpRight, MessageCircle } from "lucide-react";
 import { Button } from "./ui/button";
 import { AnimatedGridPattern } from "./ui/animated-grid-pattern";
 import { cn } from "@/lib/utils";
@@ -41,8 +41,10 @@ export default function CTABanner() {
               Mulai Cek <ArrowUpRight className="h-5! w-5!" />
             </a>
           </Button>
-          <Button size="lg" variant="outline">
-            Pelajari Lebih Lanjut <Forward className="h-5! w-5!" />
+          <Button size="lg" variant="outline" asChild>
+            <a href={config.whatsapp.link("Saya ingin menghubungi AlatLacak")}>
+              Hubungi Kami <MessageCircle className="h-5! w-5!" />
+            </a>
           </Button>
         </div>
       </div>
