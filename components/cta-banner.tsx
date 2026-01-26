@@ -3,6 +3,7 @@ import { Button } from "./ui/button";
 import { AnimatedGridPattern } from "./ui/animated-grid-pattern";
 import { cn } from "@/lib/utils";
 import { config } from "@/lib/config";
+import Link from "next/link";
 
 export default function CTABanner() {
   return (
@@ -37,9 +38,9 @@ export default function CTABanner() {
         </div>
         <div className="relative z-0 mt-14 flex flex-col sm:flex-row gap-4">
           <Button size="lg" asChild>
-            <a href={config.whatsapp.link("Saya ingin cek nomor HLR sekarang")}>
+            <Link href="/">
               Mulai Cek <ArrowUpRight className="h-5! w-5!" />
-            </a>
+            </Link>
           </Button>
           <Button size="lg" variant="outline" asChild>
             <a href={config.whatsapp.link("Saya ingin menghubungi AlatLacak")}>
