@@ -43,7 +43,7 @@ export default function CTABanner() {
             </Link>
           </Button>
           <Button size="lg" variant="outline" asChild>
-            <a href={config.whatsapp.link("Saya ingin menghubungi AlatLacak")}>
+            <a href={config.whatsapp.link("Saya ingin menghubungi AlatLacak.com")}>
               Hubungi Kami <MessageCircle className="h-5! w-5!" />
             </a>
           </Button>
