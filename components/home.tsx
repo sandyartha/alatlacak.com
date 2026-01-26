@@ -1,3 +1,4 @@
+import CTABanner from "@/components/cta-banner";
 import FAQ from "@/components/faq";
 // import Features from "@/components/features";
 import Footer from "@/components/footer";
@@ -264,6 +265,7 @@ export default async function Home() {
         {/* <Pricing /> */}
         <FAQ />
         <Testimonials />
+        <CTABanner />
         <Footer />
         <WhatsAppButton />
       </main>
