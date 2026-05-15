@@ -38,8 +38,8 @@ export default function CTABanner() {
         </div>
         <div className="relative z-0 mt-14 flex flex-col sm:flex-row gap-4">
           <Button size="lg" asChild>
-            <Link href="/">
-              Mulai Cek <ArrowUpRight className="h-5! w-5!" />
+            <Link href="https://track.alatlacak.com">
+              Mulai Cek Lokasi <ArrowUpRight className="h-5! w-5!" />
             </Link>
           </Button>
           <Button size="lg" variant="outline" asChild>

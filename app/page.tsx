@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
   // Get content from MDX for consistent metadata
   const indexContent = await getMdxBySlug('index');
 
-  const title = indexContent?.title ?? "Lacak Nomor HP | Cari Lokasi HLR, All Operator | AlatLacak.com";
+  const title = indexContent?.title ?? "Jasa Lacak Nomor HP | Cari Lokasi HLR, All Operator | AlatLacak.com";
   const description = indexContent?.description ?? "Lacak nomor HP semua operator. Cek lokasi HLR, kode area, dan provider dengan mudah melacak SIM dengan cepat, akurat, dan gratis!";
 
   return {

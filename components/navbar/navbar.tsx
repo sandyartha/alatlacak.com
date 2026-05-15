@@ -64,8 +64,8 @@ const Navbar = ({ variant = "fixed" }: NavbarProps) => {
             className="hidden md:inline-flex"
             aria-label="Mulai cek nomor"
           >
-            <a href="/about">
-              Cek Lokasi
+            <a href="https://track.alatlacak.com">
+              Lacak Lokasi
             </a>
           </Button>
 

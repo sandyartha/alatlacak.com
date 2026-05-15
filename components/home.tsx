@@ -97,8 +97,8 @@ export default async function Home() {
                   className="w-full sm:w-auto rounded-full text-base"
                   asChild
                 >
-                  <a href="#hlr-tracker">
-                    Mulai Cek <ArrowUpRight className="h-5! w-5!" />
+                  <a href="https://track.alatlacak.com">
+                    Mulai Cek Lokasi <ArrowUpRight className="h-5! w-5!" />
                   </a>
                 </Button>
                 <Button
