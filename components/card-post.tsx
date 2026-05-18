@@ -16,7 +16,7 @@ const CardPost: React.FC<CardPostProps> = ({ post, className }) => {
   const postUrl = post.lang === 'en' ? `/blog/${post.slug}/en` : `/blog/${post.slug}`;
 
   return (
-    <Card className={`h-full transition-all duration-300 hover:shadow-lg ${className}`}>
+    <Card className={`group h-full transition-all duration-300 hover:shadow-lg ${className}`}>
       <CardHeader>
         <div className="flex items-center gap-2 text-sm text-muted-foreground mb-2">
           <Calendar className="h-4 w-4" />
@@ -27,7 +27,7 @@ const CardPost: React.FC<CardPostProps> = ({ post, className }) => {
         <CardTitle className="line-clamp-2">
           <Link 
             href={postUrl}
-            className="hover:text-primary hover:underline underline-offset-4 decoration-primary/70 transition-all duration-200"
+            className="hover:text-primary hover:underline group-hover:underline underline-offset-4 decoration-primary/70 transition-all duration-200"
           >
             {post.title}
           </Link>
