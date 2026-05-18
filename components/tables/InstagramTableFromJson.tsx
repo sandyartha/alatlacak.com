@@ -131,7 +131,7 @@ export default function InstagramTableFromJson({ data, lang = "id" }: InstagramT
             return (
               <li key={key} className="list-none">
                 <article className="relative rounded-xl border border-gray-200 dark:border-white/5 bg-white dark:bg-gradient-to-b dark:from-neutral-900 dark:to-black pt-8 px-4 pb-4 shadow-lg shadow-black/10">
-                  <div className="absolute top-2 left-2 bg-black/5 text-gray-600 dark:bg-white/10 dark:text-gray-300 text-xs px-2 py-1 rounded-full font-medium z-10">#{idx + 1}</div>
+                  <div className="absolute top-2 left-2 bg-white text-gray-900 dark:bg-white/10 dark:text-white text-xs px-2 py-1 rounded-full font-medium z-20 shadow">#{idx + 1}</div>
                   <header className="flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0">
                       <figure className="relative m-0 p-0 leading-none shrink-0">
