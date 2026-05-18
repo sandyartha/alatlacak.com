@@ -40,11 +40,19 @@ export function makeProfileImage(
       </div>
     );
   }
+  // Normalize relative local paths to start with `/` so browser resolves from site root
+  let resolvedSrc = src;
+  try {
+    const s = String(src);
+    if (!/^https?:\/\//i.test(s) && !s.startsWith("/") && !s.startsWith("data:")) {
+      resolvedSrc = "/" + s.replace(/^\/+/, "");
+    }
+  } catch {}
 
   return (
     <div className={profileClassName} style={style}>
       <img
-        src={src}
+        src={resolvedSrc}
         alt={alt || "profile"}
         loading="lazy"
         width={sizePx}
