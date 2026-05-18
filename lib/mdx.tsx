@@ -9,6 +9,8 @@ import PhoneTable from '@/components/PhoneTable';
 import PhoneTableFromJson from '@/components/mdx/PhoneTableFromJson';
 import DataTableFromJson from '@/components/mdx/DataTableFromJson';
 import TikTokTableFromJson from '@/components/mdx/TikTokTableFromJson';
+import YouTubeTableFromJson from '@/components/mdx/YouTubeTableFromJson';
+import InstagramTableFromJson from '@/components/mdx/InstagramTableFromJson';
 import type { Post } from '@/types/post';
 
 const components = {
@@ -16,6 +18,8 @@ const components = {
   PhoneTableFromJson,
   DataTableFromJson,
   TikTokTableFromJson,
+  YouTubeTableFromJson,
+  InstagramTableFromJson,
 };
 
 export async function getMdxBySlug(slug: string): Promise<Post | null> {

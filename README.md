@@ -4,7 +4,61 @@
 Sumber: https://www.shadcnui-blocks.com/templates
 
 
+---------------------------
+IDE KONTEN
 
+1. 10 Penyedia API Untuk HLR LOOKUP Indonesia, Untuk buat Aplikasi Sendiri
+2. 10 Pelacak Lokasi HP Hilang / Dicuri, Tapi Tidak Bisa Login Gmail
+3. 10 Aplikasi Lacak Ponsel, Untuk Cek Posisi (Cekpos) Nomor Ponsel Tidak Dikenal
+4. 10 Cara Mengetahui Lokasi Seseorang Lewat WhatsApp (Akurat & Real-Time)
+5. 10 Cara Cek Pemilik Nomor HP Misterius Menggunakan Database Publik OpenCell ID
+6. 10 API Whatsapp Gateway Terbaik untuk Developer Indonesia (Mudah Integrasi)
+7. HP Hilang dalam Keadaan Mati? Ini 5 Cara Melacaknya yang Paling Memungkinkan
+8. Mengenal Jenis-Jenis Lacak Lokasi: Bedanya Lacak via GPS vs Base Transceiver Station (BTS)
+9. 10 Aplikasi "Find My Device" Alternatif Jika Fitur Bawaan Android/iOS Gagal
+10. 10 Cara Mengatasi Nomor HP yang Terlanjur Tersebar dan Diteror Pinjol/Spam
+11. 10 Cara Mengamankan HP Android agar Tidak Bisa Dimatikan Pencuri Saat Layar Terkunci
+12. Cara Melacak HP Hilang Menggunakan IMEI, Apakah Bisa Dilakukan Sendiri? (Mitos vs Fakta)
+13. 10 Tanda Nomor HP Anda Sedang "Dikloning" atau Disadap Orang Lain
+14. 10 API Masking Number (Anonymizer) untuk Menjaga Privasi Pengguna Aplikasi
+15. Cara Menghapus Data Ponsel dari Jarak Jauh (Remote Wipe) Saat HP Benar-Benar Mustahil Kembali (Hilang/Dicuri)
+
+----
+
+1. 12 Aplikasi Pantau Anak Remaja, Mengawasi WA Jarak Jauh Alternatif Sadap
+2. 11 Aplikasi Pengawas HP Anak, Sadap HP Remaja Dari Jarak Jauh
+3. 10 Aplikasi Pengawasan Remaja, Sadap WhatsApp Jarak Jauh
+4. 10 Aplikasi Kontrol, Sadap/Rekam Panggilan Telepon Jarak Jauh
+5. 10 Aplikasi Parental Control, Merekam Suara Sekitar HP Secara Jarak Jauh
+6. 10 Aplikasi Pantau HP Anak, Bajak Ponsel Secara Jarak Jauh
+7. 9 Aplikasi Pengawas HP Anak, Akses Galeri Foto/Video Jarak Jauh
+8. 8 Aplikasi Pengawas HP Anak Remaja, Bajak WA Jarak Jauh
+
+9. 10 Aplikasi Pengawas HP Anak Jarak Jauh, Orang Tua Wajib Tahu!
+10. 10 Aplikasi Blokir Aplikasi Pada HP Anak Biar Gak Kecanduan Game
+
+
+11. Fitur Tersembunyi WA: Cara Cek Siapa Saja yang Sering Dihubungi Anak
+12. Review Jujur: Google Family Link vs Aplikasi Parental Control Berbayar
+13. Tanda-Tanda WA Anak Sedang Diintip Orang Lain & Cara Mengatasinya
+
+
+---------------------------
+1. SUBDOMAIN ALATLACAK
+
+track.ALATLACAK.COM:
+
+- Server vercel dengan alamat email sandyartha@hotmail.com / dengan github @sandyartha
+
+
+game-iq.netlify.app:
+
+- Server netlify dengan alamat ponselpintar143@gmail.com (Firli Bahuri) / dengan username github @pocopixel
+
+
+https://permainan-iq.netlify.app:
+
+- Server netlify dengan alamat ponselpintar7382@gmail.com (Aariz Amat) / dengan github toolspy
 
 
 ---------------------------
