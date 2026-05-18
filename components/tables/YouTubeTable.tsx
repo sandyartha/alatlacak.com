@@ -101,16 +101,17 @@ export default function YouTubeTable({ data, lang = "id" }: YouTubeTableProps) {
 
       <div className="overflow-x-auto rounded-lg border bg-background hidden sm:block">
         <table className="min-w-full text-sm">
+          <caption className="sr-only">{lang === 'id' ? 'Daftar channel YouTube teratas' : 'Top YouTube channels'}</caption>
           <thead className="bg-muted/50">
             <tr>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground w-16">{t.no}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">Profile</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.name}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.username}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.subscribers}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.videos}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.views}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.joined}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground w-16">{t.no}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">Profile</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.name}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.username}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.subscribers}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.videos}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.views}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.joined}</th>
             </tr>
           </thead>
           <tbody>

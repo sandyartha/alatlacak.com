@@ -35,6 +35,36 @@ export default function DataTableFromJson({ src, lang = "id" }: { src: DatasetKe
       {src === "youtube" && <YouTubeTable data={data} lang={lang} />}
       {src === "tiktok" && <TikTokTableFromJson data={data} lang={lang} />}
       {src === "instagram" && <InstagramTableFromJson data={data} lang={lang} />}
+
+      {/* JSON-LD ItemList for SEO */}
+      {data && data.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "ItemList",
+              name:
+                src === "youtube"
+                  ? lang === "id"
+                    ? "Daftar channel YouTube teratas"
+                    : "Top YouTube channels"
+                  : src === "tiktok"
+                  ? lang === "id"
+                    ? "Daftar akun TikTok teratas"
+                    : "Top TikTok accounts"
+                  : lang === "id"
+                  ? "Daftar akun Instagram teratas"
+                  : "Top Instagram accounts",
+              itemListElement: data.slice(0, 100).map((d, i) => ({
+                "@type": "ListItem",
+                position: i + 1,
+                name: String((d as any).full_name ?? (d as any).name ?? (d as any).title ?? ""),
+              })),
+            }),
+          }}
+        />
+      )}
     </Suspense>
   );
 }

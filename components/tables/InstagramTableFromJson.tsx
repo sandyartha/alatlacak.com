@@ -85,15 +85,16 @@ export default function InstagramTableFromJson({ data, lang = "id" }: InstagramT
 
       <div className="overflow-x-auto rounded-lg border bg-background hidden sm:block">
         <table className="min-w-full text-sm">
+          <caption className="sr-only">{lang === 'id' ? 'Daftar akun Instagram teratas' : 'Top Instagram accounts'}</caption>
           <thead className="bg-muted/50">
             <tr>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground w-16">{t.no}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">Profile</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.name}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.username}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.followers}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.posts}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.following}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground w-16">{t.no}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">Profile</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.name}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.username}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.followers}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.posts}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.following}</th>
             </tr>
           </thead>
           <tbody>

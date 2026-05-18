@@ -94,15 +94,16 @@ export default function TikTokTableFromJson({ data, lang = 'id' }: TikTokTableFr
 
       <div className="overflow-x-auto rounded-lg border bg-background hidden sm:block">
         <table className="min-w-full text-sm">
+          <caption className="sr-only">{lang === 'id' ? 'Daftar akun TikTok teratas' : 'Top TikTok accounts'}</caption>
           <thead className="bg-muted/50">
             <tr>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground w-16">{t.no}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground w-20">Profile</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.name}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.username}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.followers}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.following}</th>
-              <th className="px-4 py-3 text-left font-medium text-muted-foreground">{t.likes}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground w-16">{t.no}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground w-20">Profile</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.name}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.username}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.followers}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.following}</th>
+              <th scope="col" className="px-4 py-3 text-left font-medium text-muted-foreground">{t.likes}</th>
             </tr>
           </thead>
           <tbody>

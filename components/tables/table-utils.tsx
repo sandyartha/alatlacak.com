@@ -49,8 +49,11 @@ export function makeProfileImage(
     }
   } catch {}
 
+  // ensure images do not get extra bottom margin from global prose styles
+  const imgStyle: React.CSSProperties = { marginBottom: 0 };
+
   return (
-    <div className={profileClassName} style={style}>
+    <div className={profileClassName} style={{ ...style, marginBottom: 0 }}>
       <img
         src={resolvedSrc}
         alt={alt || "profile"}
@@ -58,6 +61,7 @@ export function makeProfileImage(
         width={sizePx}
         height={sizePx}
         className="block w-full h-full object-cover"
+        style={imgStyle}
         onError={(e) => {
           const target = e.currentTarget as HTMLImageElement;
           if (target.src !== defaultFallback) target.src = defaultFallback;
