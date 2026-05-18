@@ -143,7 +143,7 @@ export default function TikTokTableFromJson({ data, lang = 'id' }: TikTokTableFr
             const stableKey = record.name || record.full_name || `item-${idx}`;
             return (
             <li key={stableKey} value={idx + 1} className="list-none">
-              <article className="relative rounded-xl border border-gray-200 dark:border-white/5 bg-white dark:bg-gradient-to-b dark:from-neutral-900 dark:to-black p-4 shadow-lg shadow-black/10">
+              <article className="relative rounded-xl border border-gray-200 dark:border-white/5 bg-white dark:bg-gradient-to-b dark:from-neutral-900 dark:to-black pt-8 px-4 pb-4 shadow-lg shadow-black/10 overflow-hidden">
                 <div className="absolute -top-2 -left-2 bg-black/5 text-gray-600 dark:bg-white/10 dark:text-gray-300 text-xs px-2 py-1 rounded-full font-medium">
                   #{idx + 1}
                 </div>
