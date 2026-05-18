@@ -27,7 +27,7 @@ const CardPost: React.FC<CardPostProps> = ({ post, className }) => {
         <CardTitle className="line-clamp-2">
           <Link 
             href={postUrl}
-            className="hover:text-primary transition-colors"
+            className="hover:text-primary hover:underline underline-offset-4 decoration-primary/70 transition-all duration-200"
           >
             {post.title}
           </Link>

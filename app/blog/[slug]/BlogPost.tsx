@@ -141,7 +141,9 @@ export default async function BlogPost({ slug, locale }: BlogPostProps) {
                         </div>
 
                         <h3 className="text-lg font-semibold mb-3 line-clamp-2 group-hover:text-blue-500 transition-colors">
-                          <Link href={`/blog/${rp.slug}${rp.lang === 'en' ? '/en' : ''}`}>{rp.title}</Link>
+                          <Link href={`/blog/${rp.slug}${rp.lang === 'en' ? '/en' : ''}`} className="hover:underline underline-offset-2 decoration-blue-500/70 transition-all duration-200">
+                            {rp.title}
+                          </Link>
                         </h3>
 
                         {rp.excerpt && (
